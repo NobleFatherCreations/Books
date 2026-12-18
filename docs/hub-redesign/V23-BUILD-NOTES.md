@@ -32,3 +32,33 @@ no horizontal overflow; the only opacity-0 elements are the cover sheen layers (
 ## Not done
 - Other ~20 sites still carry the Cloudflare beacon until each is rebuilt and redeployed (release-check now fails them).
 - A second agent's design critique of this round (owner rule) was not run: subagent capacity ran out earlier.
+
+## 2026-12-18, order 11 (v23.2 / v23.3, still v21 in sites.json, not deployed)
+
+Owner order: one-line hero statement under each book, the full Noble Father Creations logo on the main screen, 10 more high-end effects, the best easy-reading sophisticated font.
+
+- **Font:** Newsreader (Production Type, OFL, variable opsz 6–72, wght 250–600) replaces Fraunces for display and reading. Chosen from specimens against Literata, EB Garamond, Crimson Pro, Fraunces and Source Serif 4. The candidates are kept with their licences in tools/fonts/. Public Sans stays for UI text. About, Sources and Topics keep Gloock (unchanged).
+- **Shelf lines:** `shelfLine` in BOOK-COPY.json, ≤10 words, Newsreader italic under each title and in the sheet.
+- **Logo:** design/hub-v23/img/wordmark-900.webp (from design/brand/wordmark-white.png, specks removed), used as a CSS mask with an ivory-to-brass gradient. It is the hero crest top-left and the bar mark. The crest hands off to the bar on scroll.
+- **10 effects** (all with reduced-motion fallbacks, verified in Playwright with both settings):
+  1. gold-leaf sweep on the crest
+  2. crest-to-bar handoff
+  3. cover tilt toward the pointer
+  4. magnetic primary button
+  5. brass rule drawn under headings
+  6. hero drifts out on scroll
+  7. page steps back when a sheet opens
+  8. sheet cover swings in
+  9. footer signature ink reveal
+  10. brass arrival pulse on in-page jumps, with an animated focus ring
+- **Found and fixed:** the footer index, the note form and the social links had no CSS at all since the first v23 commit. Nothing had checked the footer.
+- **Independent critique** (Sonnet, impeccable-finish-reviewer). Fixed after checking each claim:
+  - the bar mark used a different logo
+  - phone CTA below the fold (722 > 659 on iPhone 15, now 657)
+  - shelf and sheet lines looked like captions
+  - the sheet top grazed the bar
+  - dead column under the sheet cover (now sticky)
+  - faint form fields
+- **Rejected:** hiding the bar while a sheet is open. "Leave now" must stay reachable.
+- **Not acted on:** Newsreader weight on category rows (taste call); a hero parallax.
+- **The reviewer's honest point:** only about four of the ten effects are obvious to a visitor. The rest are finishing polish.

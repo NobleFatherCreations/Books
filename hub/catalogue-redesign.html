@@ -24,15 +24,15 @@
 <meta name="description" content="Free books and a Pattern Decoder on manipulation, narcissistic abuse, gaslighting and coercive control. Name the pattern, take a safe next step.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2713%27%20fill%3D%27%23141019%27%2F%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%2724%27%20fill%3D%27none%27%20stroke%3D%27%23C9A35B%27%20stroke-width%3D%272%27%2F%3E%3Crect%20x%3D%2724%27%20y%3D%2720%27%20width%3D%2716%27%20height%3D%273%27%20fill%3D%27%23E8C879%27%2F%3E%3Crect%20x%3D%2726%27%20y%3D%2712%27%20width%3D%2712%27%20height%3D%278%27%20fill%3D%27%23E8C879%27%2F%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%274.6%27%20fill%3D%27%23E8C879%27%2F%3E%3Cpath%20d%3D%27M22%2047c0-6%204.6-9.5%2010-9.5S42%2041%2042%2047%27%20stroke%3D%27%23E8C879%27%20stroke-width%3D%272.6%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M46%2030v18%27%20stroke%3D%27%23C9A35B%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M46%2030c3%200%203%203%200%203%27%20stroke%3D%27%23C9A35B%27%20stroke-width%3D%272%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E" />
 <link rel="preload" href="/media/v23/brand-figure-900.webp" as="image" type="image/webp" fetchpriority="high">
-<link rel="preload" href="/f/nf23-fraunces.woff2" as="font" type="font/woff2" crossorigin fetchpriority="high">
-<style>@font-face{font-family:'Fraunces';src:url(/f/nf23-fraunces.woff2) format('woff2');font-weight:300 600;font-style:normal;font-display:swap}@font-face{font-family:'Fraunces';src:url(/f/nf23-fraunces-italic.woff2) format('woff2');font-weight:300 500;font-style:italic;font-display:swap}@font-face{font-family:'Public Sans';src:url(/f/nf23-public-sans.woff2) format('woff2');font-weight:400 700;font-style:normal;font-display:swap}@font-face{font-family:'Fraunces fb';src:local('Georgia');size-adjust:104%;ascent-override:94%;descent-override:24%;line-gap-override:0%}@font-face{font-family:'Public Sans fb';src:local('Arial'),local('Helvetica');size-adjust:101%;ascent-override:95%;descent-override:22%;line-gap-override:0%}
+<link rel="preload" href="/f/nf23-newsreader.woff2" as="font" type="font/woff2" crossorigin fetchpriority="high">
+<style>@font-face{font-family:'Newsreader';src:url(/f/nf23-newsreader.woff2) format('woff2');font-weight:250 600;font-style:normal;font-display:swap}@font-face{font-family:'Newsreader';src:url(/f/nf23-newsreader-italic.woff2) format('woff2');font-weight:300 500;font-style:italic;font-display:swap}@font-face{font-family:'Public Sans';src:url(/f/nf23-public-sans.woff2) format('woff2');font-weight:400 700;font-style:normal;font-display:swap}@font-face{font-family:'Newsreader fb';src:local('Georgia');size-adjust:92%;ascent-override:80%;descent-override:29%;line-gap-override:0%}@font-face{font-family:'Public Sans fb';src:local('Arial'),local('Helvetica');size-adjust:101%;ascent-override:95%;descent-override:22%;line-gap-override:0%}
 @property --k{syntax:"<number>";inherits:true;initial-value:0}
 
 /* ---------- tokens: one ground, one accent, an 8px grid, one scale ---------- */
 :root{
   --bg:#0d0a08; --raise:#15100c; --raise2:#1c1610; --line:#2b2219; --hair:#ffffff14;
   --paper:#ece2cf; --muted:#b9ac96; --brass:#c9a35b; --brass-hi:#e8c879; --wax:#b23a33;
-  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:"Public Sans",system-ui,-apple-system,sans-serif;
+  --serif:"Newsreader","Newsreader fb",Georgia,"Times New Roman",serif; --sans:"Public Sans",system-ui,-apple-system,sans-serif;
   --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:40px;--s6:48px;--s8:64px;--s10:80px;--s12:96px;--s16:128px;
   --gut:24px; --bar:64px; --r:20px; --rc:4px; --ctl-h:132px;
   /* type scale */
@@ -70,7 +70,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:360;font-optical-sizing:auto}
 .bar.is-scrolled::before{opacity:1}
 .bar>*{pointer-events:auto}
 .mark{display:block;text-decoration:none;line-height:1;padding:10px 0;min-height:44px}
-.mark i{display:block;font:italic 400 22px/1 var(--serif);font-variation-settings:"opsz" 72,"SOFT" 30;letter-spacing:.005em}
+.mark i{display:block;font:italic 400 22px/1 var(--serif);letter-spacing:.005em}
 .mark b{display:block;margin-top:7px;font:500 11px/1 var(--sans);letter-spacing:.32em;color:var(--brass);text-transform:uppercase}
 .leave{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--wax);color:#fff;text-decoration:none;font:600 14px/1 var(--sans);letter-spacing:.01em;transition:transform var(--t-press) var(--ease),background-color var(--t-hover) var(--ease)}
 .leave:active{transform:scale(.96)}
@@ -88,7 +88,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:360;font-optical-sizing:auto}
 @keyframes bloom{0%{opacity:0;scale:.35}60%{opacity:1}100%{opacity:.92;scale:1}}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(0deg,var(--bg) 4%,#0d0a0800 52%)}
 .hero-copy{padding:0 max(var(--gut),env(safe-area-inset-right)) var(--s6) max(var(--gut),env(safe-area-inset-left));width:100%;max-width:1200px;margin:0 auto;position:relative}
-h1{font-size:var(--t-display);line-height:.98;font-weight:340;font-variation-settings:"opsz" 144,"SOFT" 30;letter-spacing:-.026em;word-spacing:.07em;max-width:9.5ch;text-wrap:balance}
+h1{font-size:var(--t-display);line-height:.98;font-weight:340;letter-spacing:-.026em;word-spacing:.07em;max-width:9.5ch;text-wrap:balance}
 .lede{margin-top:var(--s3);max-width:34ch;color:var(--muted);font-size:17px;line-height:1.5}
 .cta{margin-top:var(--s4);display:flex;gap:var(--s2);flex-wrap:wrap}
 .cta .btn{padding:0 22px}
@@ -123,7 +123,7 @@ h1{font-size:var(--t-display);line-height:.98;font-weight:340;font-variation-set
 section{position:relative}
 .sec{padding:var(--s12) 0 0}
 @media(min-width:900px){.sec{padding-top:var(--s16)}}
-h2{font-size:var(--t-h2);line-height:1.04;letter-spacing:-.024em;font-variation-settings:"opsz" 120,"SOFT" 30;font-weight:350;text-wrap:balance}
+h2{font-size:var(--t-h2);line-height:1.04;letter-spacing:-.024em;font-weight:350;text-wrap:balance}
 .sec-lede{margin-top:var(--s2);max-width:42ch;color:var(--muted)}
 
 /* ---------- library: the question, then the lit shelf ---------- */
@@ -135,7 +135,7 @@ h2{font-size:var(--t-h2);line-height:1.04;letter-spacing:-.024em;font-variation-
 .ask li{border-bottom:1px solid var(--line)}
 .ask button{display:grid;grid-template-columns:1fr auto;column-gap:var(--s2);align-items:baseline;width:100%;min-height:72px;padding:var(--s2) 0;text-align:left;color:#aa9e89;
   transition:color var(--t-hover) var(--ease),padding var(--t-ui) var(--ease)}
-.ask .q{font:350 var(--t-row)/1.1 var(--serif);font-variation-settings:"opsz" 96,"SOFT" 30;letter-spacing:-.018em}
+.ask .q{font:350 var(--t-row)/1.1 var(--serif);letter-spacing:-.018em}
 .ask .n{display:inline-flex;align-items:center;gap:var(--s2);font:500 var(--t-small)/1 var(--sans);font-variant-numeric:tabular-nums;color:#a39783;transition:color var(--t-hover) var(--ease)}
 .ask .n::after{content:"";width:7px;height:7px;margin:-3px 2px 0 0;border:solid var(--brass);border-width:0 1.5px 1.5px 0;rotate:45deg;opacity:.7;transition:rotate var(--t-ui) var(--ease),opacity var(--t-hover) var(--ease),translate var(--t-ui) var(--ease)}
 .ask button[aria-pressed=true] .n::after{rotate:225deg;margin-top:3px;opacity:1}
@@ -166,7 +166,7 @@ h2{font-size:var(--t-h2);line-height:1.04;letter-spacing:-.024em;font-variation-
 .cov::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 28px #0000008c}
 .cov img{transform:scale(var(--crop,1))}
 .bk:active .cov{transform:translateY(calc(var(--lit)*var(--k)*-8px)) scale(.985)}
-.book h3{margin-top:var(--s2);font:420 var(--t-h3)/1.2 var(--serif);font-variation-settings:"opsz" 28,"SOFT" 30;letter-spacing:-.004em;text-wrap:balance}
+.book h3{margin-top:var(--s2);font:420 var(--t-h3)/1.2 var(--serif);letter-spacing:-.004em;text-wrap:balance}
 .book p{margin-top:4px;font-size:var(--t-small);line-height:1.4;color:var(--muted)}
 .book.is-away .cov{visibility:hidden}
 .bk:focus-visible{outline-offset:6px}
@@ -185,19 +185,19 @@ h2{font-size:var(--t-h2);line-height:1.04;letter-spacing:-.024em;font-variation-
 .card:active{transform:scale(.988)}
 @media(hover:hover){.card:hover,.src:hover{box-shadow:inset 0 0 0 1px #c9a35bb3}}
 .src{position:relative;margin-top:0;padding:var(--s4) var(--s3) var(--s3);min-height:0;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(120% 80% at 80% 0,#c9a35b14,#0000 60%),var(--raise);box-shadow:inset 0 0 0 1px #c9a35b4d}
-.src-t{font:350 28px/1 var(--serif);font-variation-settings:"opsz" 72,"SOFT" 30;letter-spacing:-.012em}
-.src-n{font:300 clamp(88px,30vw,208px)/.86 var(--serif);font-variation-settings:"opsz" 144,"SOFT" 30;letter-spacing:-.04em;font-variant-numeric:lining-nums;color:var(--brass-hi);margin:var(--s4) 0 var(--s1);padding-bottom:.14em}
+.src-t{font:350 28px/1 var(--serif);letter-spacing:-.012em}
+.src-n{font:300 clamp(88px,30vw,208px)/.86 var(--serif);letter-spacing:-.04em;font-variant-numeric:lining-nums;color:var(--brass-hi);margin:var(--s4) 0 var(--s1);padding-bottom:.14em}
 .src-k{font-size:18px;color:var(--paper)}
 .src-f{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s1);margin-top:var(--s4);color:var(--muted);font-size:16px;line-height:1.5;max-width:36ch}
 .src-f b{font-weight:600;color:var(--brass);white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;gap:8px}
 @media(min-width:900px){.src{margin-top:0;padding:var(--s6);min-height:0;display:grid;grid-template-columns:1fr 1fr;align-items:end;column-gap:var(--s8)}.src-n{margin:var(--s5) 0 var(--s2)}.src-f{margin:0;flex-direction:column;align-items:flex-start;max-width:40ch;font-size:17px}}
-.sub{font:italic 350 24px/1.2 var(--serif);font-variation-settings:"opsz" 48,"SOFT" 30;color:var(--muted);margin-bottom:var(--s3)}
+.sub{font:italic 350 24px/1.2 var(--serif);color:var(--muted);margin-bottom:var(--s3)}
 .tools{margin-top:var(--s8);display:grid;gap:var(--s2)}
 @media(min-width:900px){.tools{grid-template-columns:1fr 1fr}}
 .tool{display:grid;grid-template-columns:88px 1fr;gap:var(--s3);align-items:center;padding:var(--s2)}
 .tool .tc{border-radius:var(--rc);overflow:hidden;box-shadow:0 12px 20px -12px #000,inset 0 0 0 1px #ffffff22;aspect-ratio:2/3}
 .tool .tc img{width:100%;height:100%;object-fit:cover}
-.tool h3{font:420 22px/1.15 var(--serif);font-variation-settings:"opsz" 36,"SOFT" 30}
+.tool h3{font:420 22px/1.15 var(--serif)}
 .tool p{margin-top:6px;font-size:var(--t-small);line-height:1.45;color:var(--muted)}
 .more{display:inline-flex;align-items:center;min-height:44px;margin-top:var(--s2);font-size:var(--t-small);font-weight:600;color:var(--brass);text-decoration:none}
 @media(hover:hover){.more:hover{color:var(--brass-hi)}}
@@ -213,7 +213,7 @@ h2{font-size:var(--t-h2);line-height:1.04;letter-spacing:-.024em;font-variation-
   .p-text{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:var(--ctl-h)}
   .p-grid .slider{--sw:clamp(320px,calc((100svh - var(--bar) - var(--s3) - var(--s5) - var(--ctl-h)) * .8),520px);width:var(--sw);max-width:none;margin:0}
 }
-.p-brand{margin-top:var(--s2);font:italic 350 24px/1.3 var(--serif);font-variation-settings:"opsz" 48,"SOFT" 30;color:var(--brass-hi)}
+.p-brand{margin-top:var(--s2);font:italic 350 24px/1.3 var(--serif);color:var(--brass-hi)}
 .p-copy{margin-top:var(--s3);max-width:40ch;color:var(--muted)}
 .slider{position:relative;max-width:520px;width:100%;margin:0 auto}
 .track{list-style:none;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;border-radius:var(--r);background:#000;box-shadow:inset 0 0 0 1px var(--hair)}
@@ -224,7 +224,7 @@ h2{font-size:var(--t-h2);line-height:1.04;letter-spacing:-.024em;font-variation-
 .fig img.night{opacity:var(--c,0)}
 .fig::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 55%,#e8f6ff29,#0000 60%);opacity:var(--c,0)}
 .fig-cap{position:absolute;left:0;right:0;bottom:0;padding:var(--s6) var(--s3) var(--s2);background:linear-gradient(0deg,#000000b8,#0000);pointer-events:none}
-.fig-cap h3{font:380 28px/1.1 var(--serif);font-variation-settings:"opsz" 72,"SOFT" 30;letter-spacing:-.012em}
+.fig-cap h3{font:380 28px/1.1 var(--serif);letter-spacing:-.012em}
 .ctl{display:flex;align-items:center;justify-content:center;gap:var(--s2);margin-top:var(--s2)}
 .pager{display:flex;align-items:center}
 .pager button{width:44px;height:44px;display:grid;place-items:center}
@@ -253,13 +253,13 @@ h2{font-size:var(--t-h2);line-height:1.04;letter-spacing:-.024em;font-variation-
 @media(min-width:900px){.nfc .pic::after{background:linear-gradient(270deg,var(--raise),#15100c00 34%)}}
 .nfc .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
 .nfc .tx{padding:var(--s4) var(--s3) var(--s4)}
-.nfc h3{font:380 clamp(28px,6vw,40px)/1.08 var(--serif);font-variation-settings:"opsz" 96,"SOFT" 30;letter-spacing:-.016em}
+.nfc h3{font:380 clamp(28px,6vw,40px)/1.08 var(--serif);letter-spacing:-.016em}
 .nfc p{margin-top:var(--s2);max-width:36ch;color:var(--muted)}
 .nfc .btn{margin-top:var(--s3)}
 @media(min-width:900px){.nfc{grid-template-columns:1.1fr 1fr;align-items:stretch}.nfc .tx{padding:var(--s6);align-self:center}}
 .about{margin-top:var(--s12)}
 .about a{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);min-height:88px;padding:var(--s3) 0;text-decoration:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0}
-.about b{display:block;font:italic 350 24px/1.2 var(--serif);font-variation-settings:"opsz" 48,"SOFT" 30;letter-spacing:-.005em}
+.about b{display:block;font:italic 350 24px/1.2 var(--serif);letter-spacing:-.005em}
 .about span span{display:block;margin-top:4px;font-size:var(--t-small);color:var(--muted)}
 .about i{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;color:var(--brass);box-shadow:inset 0 0 0 1px #c9a35b66;transition:background-color var(--t-ui) var(--ease),color var(--t-ui) var(--ease),box-shadow var(--t-ui) var(--ease)}
 .about svg{width:20px;height:20px;transition:transform var(--t-ui) var(--ease)}
@@ -271,7 +271,7 @@ footer{margin-top:var(--s10);padding:var(--s8) 0 calc(var(--s6) + env(safe-area-
 .f-top{display:grid;gap:var(--s5)}
 @media(min-width:900px){.f-top{grid-template-columns:1fr 1fr;align-items:start;gap:var(--s8)}}
 footer .sig{width:176px;height:auto;opacity:.85}
-footer .free{margin-top:var(--s3);font:350 24px/1.25 var(--serif);font-variation-settings:"opsz" 48,"SOFT" 30;color:var(--paper);max-width:18ch;text-wrap:balance}
+footer .free{margin-top:var(--s3);font:350 24px/1.25 var(--serif);color:var(--paper);max-width:18ch;text-wrap:balance}
 .f-give{display:flex;flex-wrap:wrap;gap:0 var(--s4)}
 @media(min-width:900px){.f-give{flex-direction:column;align-items:flex-end;text-align:right;gap:0}}
 footer .f-give a,.f-sm a{color:var(--paper);text-decoration:underline;text-decoration-color:#c9a35b73;text-decoration-thickness:1px;text-underline-offset:.28em;transition:text-decoration-color var(--t-hover) var(--ease),color var(--t-hover) var(--ease)}
@@ -283,8 +283,27 @@ footer .f-give a{display:inline-flex;align-items:center;min-height:44px}
 @media(min-width:720px){.f-help a{display:block;border:0;padding:0;min-height:0}}
 .f-help a{border-radius:var(--rc)}.f-help a:focus-visible{outline-offset:8px}
 .f-help small{display:block;font-size:var(--t-small);color:var(--muted)}
-.f-help b{display:block;white-space:nowrap;font:350 22px/1.3 var(--serif);font-variation-settings:"opsz" 36,"SOFT" 30;font-variant-numeric:lining-nums tabular-nums;transition:color var(--t-hover) var(--ease)}
+.f-help b{display:block;white-space:nowrap;font:350 22px/1.3 var(--serif);font-variant-numeric:lining-nums tabular-nums;transition:color var(--t-hover) var(--ease)}
 @media(hover:hover){.f-help a:hover b{color:var(--brass-hi)}}
+/* footer index, note form, social: the quiet end of the house */
+.f-index{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s3);margin-top:var(--s8);padding-top:var(--s3);border-top:1px solid var(--line)}
+@media(min-width:720px){.f-index{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1100px){.f-index{display:flex;flex-wrap:wrap;column-gap:var(--s4)}}
+.f-index a{display:flex;align-items:center;min-height:44px;color:var(--paper);text-decoration:none;font-size:15px;transition:color var(--t-hover) var(--ease)}
+@media(hover:hover){.f-index a:hover{color:var(--brass-hi)}}
+.fb{margin-top:var(--s8);padding-top:var(--s4);border-top:1px solid var(--line);display:grid;gap:var(--s2)}
+@media(min-width:900px){.fb{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;column-gap:var(--s8);align-items:start}.fb h2,.fb .fb-why{grid-column:1}.fb-form{grid-column:2;grid-row:1 / span 2}}
+.fb h2{font-size:28px;line-height:1.15;color:var(--paper)}
+.fb-why{max-width:44ch}
+.fb-form{display:grid;gap:var(--s1);max-width:560px}
+.fb-form label{color:var(--muted);font-size:var(--t-small);margin-top:var(--s1)}
+.fb-form textarea,.fb-form input[type=email]{width:100%;font:400 16px/1.5 var(--sans);color:var(--paper);background:var(--raise);border:1px solid var(--line);border-radius:var(--rc);padding:12px var(--s2);min-height:48px;transition:border-color var(--t-hover) var(--ease),background-color var(--t-hover) var(--ease)}
+.fb-form textarea{resize:vertical;min-height:120px}
+.fb-form textarea:focus,.fb-form input[type=email]:focus{outline:none;border-color:var(--brass);background:var(--raise2)}
+.fb-form textarea:focus-visible,.fb-form input[type=email]:focus-visible{outline:var(--ring);outline-offset:2px}
+.fb-form .btn{justify-self:start;margin-top:var(--s2)}
+.f-social{display:flex;flex-wrap:wrap;column-gap:var(--s3)}
+.f-social a{display:inline-flex;align-items:center;min-height:44px}
 .f-sm{margin-top:var(--s4);color:#a39783;max-width:64ch}
 .f-sm p+p{margin-top:var(--s1)}
 .f-sm a{padding:12px 0}
@@ -310,7 +329,7 @@ footer .f-give a{display:inline-flex;align-items:center;min-height:44px}
 .sh-cover img{width:100%;height:100%;object-fit:cover;transform:scale(var(--crop,1))}
 .sh-cover::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 28px #0000008c}
 .sh-head{grid-area:head;align-self:center}
-.sh-t{font:380 clamp(24px,6.4vw,28px)/1.1 var(--serif);font-variation-settings:"opsz" 72,"SOFT" 30;letter-spacing:-.014em;outline:none;text-wrap:balance}
+.sh-t{font:380 clamp(24px,6.4vw,28px)/1.1 var(--serif);letter-spacing:-.014em;outline:none;text-wrap:balance}
 .sh-l{margin-top:var(--s1);font-size:var(--t-small);color:var(--brass);font-weight:500;line-height:1.4}
 .sh-act{grid-area:act;margin-top:var(--s3)}
 .sh-act .btn{width:100%}
@@ -378,7 +397,7 @@ html.sheet-on{overflow:hidden}
 @media(max-width:719px){.sh-in{--cw:min(112px,30vw)}}
 .sh-in{grid-template-rows:calc(var(--cw)*1.5) auto auto auto;grid-template-areas:"cover head" "lead lead" "act act" "desc desc"}
 .sh-lead{grid-area:lead;margin-top:var(--s3)}
-.sh-s{font:360 clamp(18px,4.8vw,20px)/1.4 var(--serif);font-variation-settings:"opsz" 36,"SOFT" 40;letter-spacing:-.006em;color:var(--paper);text-wrap:pretty}
+.sh-s{font:360 clamp(18px,4.8vw,20px)/1.4 var(--serif);letter-spacing:-.006em;color:var(--paper);text-wrap:pretty}
 .sh-f{margin-top:var(--s2)}
 .sh-more{border-top:0;padding-top:var(--s3)}
 .sh-in-facts{list-style:none;margin:0;padding:0}
@@ -386,7 +405,7 @@ html.sheet-on{overflow:hidden}
 .sh-in-facts li{position:relative;padding:12px 0 12px 24px;border-top:1px solid var(--line);font-size:var(--t-small);line-height:1.45;color:var(--paper);font-variant-numeric:lining-nums tabular-nums}
 .sh-in-facts li:last-child{border-bottom:1px solid var(--line)}
 .sh-in-facts li::before{content:"";position:absolute;left:0;top:calc(12px + .72em);width:12px;height:1px;background:var(--brass)}
-.sh-q{margin:var(--s4) 0 0;padding:0 0 0 var(--s2);border-left:1px solid var(--brass);font:italic 340 clamp(19px,4.8vw,22px)/1.38 var(--serif);font-variation-settings:"opsz" 36;color:var(--brass-hi);quotes:"\201C" "\201D"}
+.sh-q{margin:var(--s4) 0 0;padding:0 0 0 var(--s2);border-left:1px solid var(--brass);font:italic 340 clamp(19px,4.8vw,22px)/1.38 var(--serif);color:var(--brass-hi);quotes:"\201C" "\201D"}
 .sh-q::before{content:open-quote}.sh-q::after{content:close-quote}
 @media(min-width:720px){
   .sh-in{grid-template-rows:auto auto auto 1fr;grid-template-areas:"cover head" "cover lead" "cover act" "cover desc"}
@@ -441,7 +460,7 @@ html.sheet-on{overflow:hidden}
 
 /* ---- 6 + 7. entrances driven by scroll; headings whose ink settles as they arrive ---- */
 @keyframes nf-enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-@keyframes nf-ink{from{font-variation-settings:"opsz" 144,"SOFT" 100;letter-spacing:.012em;opacity:.0}}
+@keyframes nf-ink{from{font-weight:250;letter-spacing:.012em;opacity:0}}
 @supports (animation-timeline:view()){
   .rv{animation:nf-enter linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
   h2.ink{animation:nf-ink linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
@@ -449,8 +468,8 @@ html.sheet-on{overflow:hidden}
 @supports not (animation-timeline:view()){
   .js-rv .rv:not(.in){opacity:0;transform:translateY(18px)}
   .js-rv .rv{transition:opacity .7s var(--ease),transform .7s var(--ease)}
-  .js-rv h2.ink:not(.in){font-variation-settings:"opsz" 144,"SOFT" 100;letter-spacing:.012em}
-  .js-rv h2.ink{transition:font-variation-settings 1.1s var(--ease),letter-spacing 1.1s var(--ease)}
+  .js-rv h2.ink:not(.in){font-weight:250;letter-spacing:.012em}
+  .js-rv h2.ink{transition:font-weight 1.1s var(--ease),letter-spacing 1.1s var(--ease)}
 }
 
 /* ---- 8. the Sources figure counts up once (tabular, so nothing shifts) ---- */
@@ -511,6 +530,116 @@ h1,h2{word-spacing:.06em}
   .sh-body.scrolls{-webkit-mask-image:linear-gradient(#000 calc(100% - 56px),#0000);mask-image:linear-gradient(#000 calc(100% - 56px),#0000);padding-bottom:56px}
 }
 @media(prefers-reduced-motion:reduce){.words a,.words a::after{transition:none}}
+
+
+/* =====================================================================
+   v23.2: the crest, and ten more effects (owner order 11, 2026-12-18)
+   ===================================================================== */
+
+/* the full logo on the opening screen: the owner's calligraphic wordmark, filled ivory to brass */
+.crest{--cw:128px;position:absolute;z-index:2;pointer-events:none;
+  top:calc(env(safe-area-inset-top) + 14px);left:max(var(--gut),env(safe-area-inset-left),calc((100% - 1200px)/2 + var(--gut)));
+  width:var(--cw);aspect-ratio:900/579;
+  background:linear-gradient(105deg,#0000 38%,#fff8e6e6 50%,#0000 62%) 160% 0/280% 100% no-repeat,linear-gradient(172deg,#f7efe0 0%,#eadcbc 46%,#c9a35b 100%);
+  -webkit-mask:url(/media/v23/wordmark-900.webp) 0 0/contain no-repeat;mask:url(/media/v23/wordmark-900.webp) 0 0/contain no-repeat;
+  transform-origin:0 0;
+  /* the scroll hand-off uses filter:opacity, translate and scale, so the entrance animation (opacity, transform) never fights it */
+  filter:opacity(calc(1 - var(--cp,0))) drop-shadow(0 2px 10px #00000080);translate:0 calc(var(--cp,0) * -14px);scale:calc(1 - var(--cp,0) * .22);
+  animation:nf-settle 1s .1s var(--ease) both}
+@media(min-width:600px){.crest{--cw:176px}}
+@media(min-width:900px){.crest{--cw:236px;top:18px}}
+/* 1. gold-leaf catch: one sweep of light across the letters */
+.crest.lit{animation:nf-settle 1s .1s var(--ease) both,nf-leaf 1.9s var(--ease) both}
+@keyframes nf-leaf{from{background-position:160% 0,0 0}to{background-position:-60% 0,0 0}}
+/* 2. the hand-off: the small name in the bar waits until the crest has gone */
+.bar .mark{filter:opacity(var(--cp,0))}
+.bar .mark:focus-visible{filter:none}
+/* on the opening screen the crest sits where the bar's name would be, so the art and headline make room */
+@media(max-width:899px){.hero{padding-top:calc(var(--bar) + env(safe-area-inset-top) - 16px + var(--h) * .9 + var(--crest-room,0px))}}
+@media(max-width:599px){.hero{--crest-room:40px}.art{top:calc(var(--bar) + env(safe-area-inset-top) + 24px)}}
+@media(min-width:600px) and (max-width:899px){.hero{--crest-room:56px}.art{top:calc(var(--bar) + env(safe-area-inset-top) + 48px)}}
+
+/* 3. covers turn toward your hand */
+.seat{perspective:1100px}
+.cov{transform:translateY(calc(var(--lit)*var(--k)*-8px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.bk:active .cov{transform:translateY(calc(var(--lit)*var(--k)*-8px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(.985)}
+
+/* 4. magnetic buttons */
+.btn-pri{translate:var(--mx,0px) var(--my,0px);transition:transform .5s var(--spring),translate .7s var(--spring),background-color .2s var(--ease),color .2s var(--ease)}
+
+/* 5. a brass hairline draws in under each section heading */
+h2.ink::after{content:"";display:block;width:56px;height:1px;margin-top:var(--s2);background:var(--brass);transform-origin:0 50%}
+@keyframes nf-rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@supports (animation-timeline:view()){
+  h2.ink::after{animation:nf-rule linear both;animation-timeline:view();animation-range:entry 30% entry 100%}
+}
+@supports not (animation-timeline:view()){
+  .js-rv h2.ink:not(.in)::after{transform:scaleX(0)}
+  .js-rv h2.ink::after{transition:transform .9s var(--ease) .25s}
+}
+
+/* 6. the opening screen recedes as you leave it */
+@keyframes nf-exit-copy{to{opacity:.12;transform:translate3d(0,-36px,0)}}
+@keyframes nf-exit-art{to{opacity:.3}}
+@supports (animation-timeline:scroll()){
+  .hero-copy{animation:nf-exit-copy linear both;animation-timeline:scroll(root);animation-range:20vh 95vh}
+  .art{animation:nf-exit-art linear both;animation-timeline:scroll(root);animation-range:10vh 100vh}
+}
+
+/* 7. when a book opens, the page behind it steps back (it follows your finger as you drag the sheet) */
+.sheet-on #main,.sheet-on footer{transform:scale(calc(1 - var(--sp,0) * .045));will-change:transform}
+
+/* 8. (home.js) the cover in the sheet is presented with a slight turn, like a book handed across a desk */
+
+/* 9. the signature signs itself */
+@keyframes nf-sign{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@supports (animation-timeline:view()){
+  footer .sign{animation:nf-sign linear both;animation-timeline:view();animation-range:entry 40% cover 45%}
+}
+@supports not (animation-timeline:view()){
+  .js-rv footer .sign:not(.in){clip-path:inset(0 100% 0 0)}
+  .js-rv footer .sign{transition:clip-path 1.6s cubic-bezier(.45,.05,.25,1)}
+}
+
+/* 10. a brass focus ring that springs into place, and smooth arrival with a mark where you landed */
+html{scroll-behavior:smooth}
+:focus-visible{animation:nf-ring .45s var(--spring)}
+@keyframes nf-ring{from{outline-offset:10px;outline-color:#c9a35b00}}
+h2.arrive{animation:nf-arrive 1.6s var(--ease)}
+h2.arrive::after{animation:nf-rule .9s var(--ease) both}
+@keyframes nf-arrive{0%,30%{color:var(--brass-hi)}}
+
+@media(prefers-reduced-motion:reduce){
+  .crest,.crest.lit{animation:none;translate:none;scale:none}
+  .cov{transform:none}
+  .btn-pri{translate:none}
+  h2.ink::after,footer .sign,.hero-copy,.art,h2.arrive,h2.arrive::after,:focus-visible{animation:none}
+  .sheet-on #main,.sheet-on footer{transform:none}
+  html{scroll-behavior:auto}
+}
+/* desktop: Newsreader sets wider than Fraunces, so give the headline its three lines back, and keep the crest's room clear */
+@media(min-width:900px){
+  .hero-copy h1{max-width:12.5ch}
+  .hero-copy{padding-top:calc(18px + var(--cw-d,236px) * .643 + 40px)}
+}
+
+/* v23.3: from the independent critique, each claim checked against a screenshot first */
+/* the bar carries the same logo as the hero crest, so the handoff is one mark shrinking, not two brands */
+.bar .mark{width:84px;aspect-ratio:900/579;min-height:0;padding:0;background:linear-gradient(172deg,#f7efe0 10%,#e3cf9f 52%,#c9a35b 96%);-webkit-mask:url(/media/v23/wordmark-900.webp) left center/contain no-repeat;mask:url(/media/v23/wordmark-900.webp) left center/contain no-repeat}
+.bar .mark i,.bar .mark b{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(min-width:900px){.bar .mark{width:98px}}
+/* shelf line and sheet line read as statements, not captions */
+.book p{margin-top:6px;font:italic 400 16px/1.38 var(--serif);color:#d3c8b2;letter-spacing:.003em;text-wrap:pretty}
+.sh-l{font:italic 400 clamp(19px,2vw,22px)/1.3 var(--serif);color:var(--brass-hi);letter-spacing:0;text-wrap:balance}
+/* phone: keep the call to action inside the first screen now that the crest sits above the art */
+@media(max-width:599px){.hero{--h:min(35svh,320px)}}
+@media(min-width:900px){
+  /* the sheet clears the bar top and bottom, and its cover stays put while the text scrolls */
+  .sheet{max-height:calc(100dvh - 2 * var(--bar) - 32px)}
+  .sh-cover{position:sticky;top:0}
+}
+/* note form: fields you can find */
+.fb-form textarea,.fb-form input[type=email]{background:#17130f;border-color:#3a3226}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -525,6 +654,7 @@ h1,h2{word-spacing:.06em}
 <main id="main">
 <section class="hero" id="top" aria-labelledby="hero-h">
   <span class="anchor" id="welcome"></span>
+  <div class="crest" id="crest" role="img" aria-label="Noble Father Creations"></div>
   <div class="art" id="art-stage" aria-hidden="true">
     <div class="art-deep" id="art-deep"><img src="/media/v23/brand-figure-900.webp" alt="" width="900" height="800" fetchpriority="high" decoding="async"></div>
     <div class="art-fig" id="art-fig"><img src="/media/v23/brand-figure-900.webp" alt="" width="900" height="800" decoding="async"></div>
@@ -557,20 +687,20 @@ h1,h2{word-spacing:.06em}
       <p class="vh" id="ask-status" role="status" aria-live="polite"></p>
     </div>
     <ul class="shelf" id="shelf">
-      <li class="book" data-slug="feminine" data-group="close" style="--crop:1"><a class="bk" href="/feminine"><span class="seat"><span class="cov"><img src="/media/v23/feminine-480.webp" alt="" width="480" height="694" loading="eager" decoding="async"><i class="sheen"></i></span></span><h3>The Sovereign Divine Feminine</h3><p>Words that still work at 2 a.m.</p></a></li>
-      <li class="book" data-slug="longafter" data-group="close" style="--crop:1"><a class="bk" href="/longafter"><span class="seat"><span class="cov"><img src="/media/v23/longafter-480.webp" alt="" width="480" height="715" loading="eager" decoding="async"><i class="sheen"></i></span></span><h3>The Long After</h3><p>What happens once you have left</p></a></li>
-      <li class="book" data-slug="silence" data-group="close" style="--crop:1"><a class="bk" href="/silence"><span class="seat"><span class="cov"><img src="/media/v23/silence-480.webp" alt="" width="480" height="715" loading="eager" decoding="async"><i class="sheen"></i></span></span><h3>The Silence</h3><p>For men nobody thought to ask</p></a></li>
-      <li class="book" data-slug="repair" data-group="close" style="--crop:1"><a class="bk" href="/repair"><span class="seat"><span class="cov"><img src="/media/v23/repair-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Repair</h3><p>For the one who did the harm</p></a></li>
-      <li class="book" data-slug="atwill" data-group="work" style="--crop:1"><a class="bk" href="/atwill"><span class="seat"><span class="cov"><img src="/media/v23/atwill-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>At Will</h3><p>The coercive workplace, named</p></a></li>
-      <li class="book" data-slug="slowtake" data-group="work" style="--crop:1"><a class="bk" href="/slowtake"><span class="seat"><span class="cov"><img src="/media/v23/slowtake-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Slow Take</h3><p>Elder exploitation, for the adult child</p></a></li>
-      <li class="book" data-slug="children" data-group="work" style="--crop:1.04"><a class="bk" href="/children"><span class="seat"><span class="cov"><img src="/media/v23/children-480.webp" alt="" width="480" height="720" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>Playground Protectors</h3><p>For kids, and the grown-ups beside them</p></a></li>
-      <li class="book" data-slug="loop" data-group="screens" style="--crop:1"><a class="bk" href="/loop"><span class="seat"><span class="cov"><img src="/media/v23/loop-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Loop</h3><p>The machine that learns you</p></a></li>
-      <li class="book" data-slug="scale" data-group="screens" style="--crop:1"><a class="bk" href="/scale"><span class="seat"><span class="cov"><img src="/media/v23/scale-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Weighing</h3><p>How to be right about people</p></a></li>
-      <li class="book" data-slug="wook" data-group="festival" style="--crop:1.03"><a class="bk" href="/wook"><span class="seat"><span class="cov"><img src="/media/v23/wook-480.webp" alt="" width="480" height="643" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Festie Codex</h3><p>The pattern, handed over at the gate</p></a></li>
-      <li class="book" data-slug="festival" data-group="festival" style="--crop:1.1"><a class="bk" href="/festival"><span class="seat"><span class="cov"><img src="/media/v23/festival-480.webp" alt="" width="480" height="643" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Festie Bible</h3><p>One safety language for the scene</p></a></li>
-      <li class="book" data-slug="fractal" data-group="big" style="--crop:1"><a class="bk" href="/fractal"><span class="seat"><span class="cov"><img src="/media/v23/fractal-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Fractal</h3><p>One pattern, at every scale</p></a></li>
-      <li class="book" data-slug="fracture" data-group="big" style="--crop:1"><a class="bk" href="/fracture"><span class="seat"><span class="cov"><img src="/media/v23/fracture-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Fracture</h3><p>Who received $50 trillion</p></a></li>
-      <li class="book" data-slug="faith" data-group="big" style="--crop:1"><a class="bk" href="/faith"><span class="seat"><span class="cov"><img src="/media/v23/faith-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Sacred Divide</h3><p>Honor the faith, name the machinery</p></a></li>
+      <li class="book" data-slug="feminine" data-group="close" style="--crop:1"><a class="bk" href="/feminine"><span class="seat"><span class="cov"><img src="/media/v23/feminine-480.webp" alt="" width="480" height="694" loading="eager" decoding="async"><i class="sheen"></i></span></span><h3>The Sovereign Divine Feminine</h3><p>Name the move, answer it, and take your power back.</p></a></li>
+      <li class="book" data-slug="longafter" data-group="close" style="--crop:1"><a class="bk" href="/longafter"><span class="seat"><span class="cov"><img src="/media/v23/longafter-480.webp" alt="" width="480" height="715" loading="eager" decoding="async"><i class="sheen"></i></span></span><h3>The Long After</h3><p>For the years after leaving, at your own pace.</p></a></li>
+      <li class="book" data-slug="silence" data-group="close" style="--crop:1"><a class="bk" href="/silence"><span class="seat"><span class="cov"><img src="/media/v23/silence-480.webp" alt="" width="480" height="715" loading="eager" decoding="async"><i class="sheen"></i></span></span><h3>The Silence</h3><p>It happens to men, too. Here is the way out.</p></a></li>
+      <li class="book" data-slug="repair" data-group="close" style="--crop:1"><a class="bk" href="/repair"><span class="seat"><span class="cov"><img src="/media/v23/repair-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Repair</h3><p>Stop the harm. Become someone people can trust again.</p></a></li>
+      <li class="book" data-slug="atwill" data-group="work" style="--crop:1"><a class="bk" href="/atwill"><span class="seat"><span class="cov"><img src="/media/v23/atwill-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>At Will</h3><p>Know when work crosses the line, and what you&#x27;re owed.</p></a></li>
+      <li class="book" data-slug="slowtake" data-group="work" style="--crop:1"><a class="bk" href="/slowtake"><span class="seat"><span class="cov"><img src="/media/v23/slowtake-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Slow Take</h3><p>Protect your parent&#x27;s money, and their dignity.</p></a></li>
+      <li class="book" data-slug="children" data-group="work" style="--crop:1.04"><a class="bk" href="/children"><span class="seat"><span class="cov"><img src="/media/v23/children-480.webp" alt="" width="480" height="720" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>Playground Protectors</h3><p>The protective words most of us learned too late.</p></a></li>
+      <li class="book" data-slug="loop" data-group="screens" style="--crop:1"><a class="bk" href="/loop"><span class="seat"><span class="cov"><img src="/media/v23/loop-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Loop</h3><p>Win back what the feed was engineered to take.</p></a></li>
+      <li class="book" data-slug="scale" data-group="screens" style="--crop:1"><a class="bk" href="/scale"><span class="seat"><span class="cov"><img src="/media/v23/scale-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Weighing</h3><p>Never be fooled. Never wrongly accuse.</p></a></li>
+      <li class="book" data-slug="wook" data-group="festival" style="--crop:1.03"><a class="bk" href="/wook"><span class="seat"><span class="cov"><img src="/media/v23/wook-480.webp" alt="" width="480" height="643" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Festie Codex</h3><p>Spot the predator&#x27;s pattern before it reaches your camp.</p></a></li>
+      <li class="book" data-slug="festival" data-group="festival" style="--crop:1.1"><a class="bk" href="/festival"><span class="seat"><span class="cov"><img src="/media/v23/festival-480.webp" alt="" width="480" height="643" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Festie Bible</h3><p>Everything the scene knew about safety, finally written down.</p></a></li>
+      <li class="book" data-slug="fractal" data-group="big" style="--crop:1"><a class="bk" href="/fractal"><span class="seat"><span class="cov"><img src="/media/v23/fractal-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Fractal</h3><p>Once you see the pattern, it stops catching you.</p></a></li>
+      <li class="book" data-slug="fracture" data-group="big" style="--crop:1"><a class="bk" href="/fracture"><span class="seat"><span class="cov"><img src="/media/v23/fracture-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Fracture</h3><p>Fifty trillion dollars moved. This is the receipt.</p></a></li>
+      <li class="book" data-slug="faith" data-group="big" style="--crop:1"><a class="bk" href="/faith"><span class="seat"><span class="cov"><img src="/media/v23/faith-480.webp" alt="" width="480" height="715" loading="lazy" decoding="async"><i class="sheen"></i></span></span><h3>The Sacred Divide</h3><p>Keep your faith, and see clearly who uses it.</p></a></li>
     </ul>
   </div>
 </section>
@@ -675,7 +805,7 @@ h1,h2{word-spacing:.06em}
 <footer>
   <div class="wrap">
     <div class="f-top" id="support">
-      <div id="manifesto"><img class="sig" src="/media/v23/signature.png" alt="Shae Stovell" width="440" height="109" loading="lazy" decoding="async"><p class="free">Every book is free, and always will be.</p></div>
+      <div id="manifesto"><img class="sig sign" src="/media/v23/signature.png" alt="Shae Stovell" width="440" height="109" loading="lazy" decoding="async"><p class="free">Every book is free, and always will be.</p></div>
       <div class="f-give"><a href="https://venmo.com/u/NobleFather" target="_blank" rel="noopener">Venmo @NobleFather</a><a href="https://cash.app/$ShaeStovell" target="_blank" rel="noopener">Cash App $ShaeStovell</a><a href="#feedback">Send a note</a></div>
     </div>
     <nav class="f-index" aria-label="Site">
@@ -731,7 +861,7 @@ h1,h2{word-spacing:.06em}
 </div>
 <div id="sab" aria-hidden="true"></div>
 
-<script type="application/json" id="data">{"books": [{"slug": "feminine", "group": "close", "title": "The Sovereign Divine Feminine", "statement": "Precise words that still work at 2 a.m. Forty-two chapters name the moves used to control women at home, at work and inside institutions, then hand you the counter-move, the script, and the language that HR, courts and doctors actually respond to. Power reclaimed, without making men the enemy.", "forWhom": "For women who know something is wrong and need it named, now.", "inside": ["42 chapters, each from a real scene to a counter-move", "The 30-Minute Rescue, for the worst nights", "A translator from what happened to what systems hear", "Safety planning and the long work of healing"], "quote": "", "shelfLine": "Words that still work at 2 a.m.", "readHref": "/feminine", "crop": 1, "img": "/media/v23/feminine-480.webp", "lg": "/media/v23/feminine-760.webp"}, {"slug": "longafter", "group": "close", "title": "The Long After", "statement": "Leaving was not the end of it. This is the patient companion for the years after: the contact that continues, the courts, the children, the body that will not stand down, and the slow, real rebuilding, with no timeline telling you that you should be over it by now.", "forWhom": "For anyone who has left and is still living with what follows.", "inside": ["83 chapters in 10 parts", "Staying safe after you leave", "Courts, contact and children", "Rebuilding, at your pace"], "quote": "", "shelfLine": "What happens once you have left", "readHref": "/longafter", "crop": 1, "img": "/media/v23/longafter-480.webp", "lg": "/media/v23/longafter-760.webp"}, {"slug": "silence", "group": "close", "title": "The Silence", "statement": "The question nobody asked you, finally asked. A plain, unflinching book for men in coercive relationships: what partner abuse looks like when it happens to a man, why it is so hard to say out loud, what the law says, and where real help is. It stands beside the book for women, never against it.", "forWhom": "For men in the US living with a controlling partner, and the people who worry about them.", "inside": ["81 chapters in 10 parts", "Help and safety, first", "Police, courts and the law", "Leaving, and the children"], "quote": "", "shelfLine": "For men nobody thought to ask", "readHref": "/silence", "crop": 1, "img": "/media/v23/silence-480.webp", "lg": "/media/v23/silence-760.webp"}, {"slug": "repair", "group": "close", "title": "The Repair", "statement": "For the person on the other side of it. No absolution and no self-hatred: it closes both exits, “I’m a monster” and “I’m actually fine”, and holds you in the third position, where you take an honest inventory of the harm and change in ways the people you hurt can measure. Something real to do by Thursday.", "forWhom": "For anyone who wants their abusive behavior to stop.", "inside": ["The third position, between shame and denial", "An honest inventory of the harm", "Change measured by the people affected"], "quote": "", "shelfLine": "For the one who did the harm", "readHref": "/repair", "crop": 1, "img": "/media/v23/repair-480.webp", "lg": "/media/v23/repair-760.webp"}, {"slug": "atwill", "group": "work", "title": "At Will", "statement": "When work itself becomes the abuser. The pressure, the performance plan, the slow isolation, the algorithm that runs your shifts: named move by move, with what is legal, what is not, what you are owed in your state, and the record-keeping habit to start long before you ever need a lawyer.", "forWhom": "For US workers who feel squeezed and cannot tell whether it is illegal.", "inside": ["83 chapters in 8 parts", "Your rights, by state", "What you are owed, and your options"], "quote": "", "shelfLine": "The coercive workplace, named", "readHref": "/atwill", "crop": 1, "img": "/media/v23/atwill-480.webp", "lg": "/media/v23/atwill-760.webp"}, {"slug": "slowtake", "group": "work", "title": "The Slow Take", "statement": "Protect your parent without taking their life from them. For the son or daughter watching a parent's money drain away, to scams, family, new romance or caregivers: what to look for in the paper trail, what to say in the hard conversation, who to call, and how to keep their dignity intact.", "forWhom": "For adult children in the US worried about a parent's money.", "inside": ["76 chapters in 10 parts", "Scams, family, caregivers and care homes", "The paper trail, and who to call"], "quote": "", "shelfLine": "Elder exploitation, for the adult child", "readHref": "/slowtake", "crop": 1, "img": "/media/v23/slowtake-480.webp", "lg": "/media/v23/slowtake-760.webp"}, {"slug": "children", "group": "work", "title": "Playground Protectors", "statement": "The words most of us only found as adults, given to children while they can still protect them. Twenty-eight illustrated missions turn tricky people and playground hurt into something a child can spot, name and answer, as the hero of the story, never its victim.", "forWhom": "For children 5 and up, read together with a parent, carer or teacher.", "inside": ["28 missions", "Wait-a-Minute Feelings: the signal that something is off", "Power-Ups: what to say and do", "Notes for parents and teachers"], "quote": "", "shelfLine": "For kids, and the grown-ups beside them", "readHref": "/children", "crop": 1.04, "img": "/media/v23/children-480.webp", "lg": "/media/v23/children-760.webp"}, {"slug": "loop", "group": "screens", "title": "The Loop", "statement": "You are not weak. You are up against a machine built to learn you. This book takes the shame out of the scroll: how feeds, apps, ads and now chatbots are engineered to hold attention, who profits from your data, what it does to belief and to kids, and the counter-moves that give your time and your data back.", "forWhom": "For anyone who has lost an evening to a feed and blamed themselves for it.", "inside": ["10 parts, from the mechanics to getting your data back", "Dark patterns and data brokers, named", "AI chatbots and kids online"], "quote": "", "shelfLine": "The machine that learns you", "readHref": "/loop", "crop": 1, "img": "/media/v23/loop-480.webp", "lg": "/media/v23/loop-760.webp"}, {"slug": "scale", "group": "screens", "title": "The Weighing", "statement": "The hardest skill in the library: being right about people. It guards against both failures at once, being fooled and wrongly calling someone a manipulator, with tests that hold up, a check on your own read, and a way back to trusting again.", "forWhom": "For anyone who has started to see manipulation everywhere and wants to be sure.", "inside": ["6 movements", "Nine tools to keep", "Worksheets you can use"], "quote": "", "shelfLine": "How to be right about people", "readHref": "/scale", "crop": 1, "img": "/media/v23/scale-480.webp", "lg": "/media/v23/scale-760.webp"}, {"slug": "wook", "group": "festival", "title": "The Festie Codex", "statement": "The pattern, handed to you at the gate, before anyone gets close enough to use it. Written in the scene's own voice and never a lecture, it names how predators work a crowd, a camp and a group chat, and shows you how to step in when it is happening to someone else.", "forWhom": "For festival-goers, ravers and the friends who look out for them.", "inside": ["33 chapters, set like a setlist: Know the Pattern, Read the Room, Encore", "Consent, bad trips, drug checking and aftercare", "What a bystander can actually do"], "quote": "", "shelfLine": "The pattern, handed over at the gate", "readHref": "/wook", "crop": 1.03, "img": "/media/v23/wook-480.webp", "lg": "/media/v23/wook-760.webp"}, {"slug": "festival", "group": "festival", "title": "The Festie Bible", "statement": "The whole festival world, finally speaking one safety language. Twenty-one field guides and 270 real scenarios take what the scene only ever passed around by word of mouth and make it something a first-timer, a medic and a volunteer can all act on.", "forWhom": "For everyone who makes or attends a festival: women, first-timers, sober attendees, LGBTQ+ folks, artists, vendors and crew.", "inside": ["21 field guides", "270 scenarios, each with the tells and what to say", "Crowd and physical risk, alongside the psychological"], "quote": "", "shelfLine": "One safety language for the scene", "readHref": "/festival", "crop": 1.1, "img": "/media/v23/festival-480.webp", "lg": "/media/v23/festival-760.webp"}, {"slug": "fractal", "group": "big", "title": "The Fractal", "statement": "It was never about one person. The cycle you survived at the kitchen table runs, stage for stage, through churches, workplaces, hospitals, housing and governments. See it once and you stop blaming yourself for being caught, because the pattern was built to catch people.", "forWhom": "For anyone who keeps meeting the same shape in different places.", "inside": ["8 stages, from Idealize to Replace", "30 techniques, named", "30 sectors of life", "3 altitudes: a person, an institution, a civilization"], "quote": "A pattern you can see is a pattern you can exit.", "shelfLine": "One pattern, at every scale", "readHref": "/fractal", "crop": 1, "img": "/media/v23/fractal-480.webp", "lg": "/media/v23/fractal-760.webp"}, {"slug": "fracture", "group": "big", "title": "The Fracture", "statement": "Not a theory. A receipt. About fifty trillion dollars moved over forty-three years, traced through thirty pipelines and six self-sustaining loops, every figure from the public record. It shows why the structure survives every change of faces, and where it can actually be moved.", "forWhom": "For workers, organizers, legal-aid lawyers and anyone told it is just the economy.", "inside": ["About $50 trillion over 43 years", "30 pipelines, 6 loops", "195 public sources"], "quote": "", "shelfLine": "Who received $50 trillion", "readHref": "/fracture", "crop": 1, "img": "/media/v23/fracture-480.webp", "lg": "/media/v23/fracture-760.webp"}, {"slug": "faith", "group": "big", "title": "The Sacred Divide", "statement": "Honor the faith. Name the machinery. Thirty-four religious traditions, each held to the same evidence standard, so no faith is singled out and none is spared. For believers it shows where the leverage is inside; for those leaving, what control costs and how people get out.", "forWhom": "For believers, doubters, those leaving and those who love them.", "inside": ["34 traditions in 10 families", "One standard for every tradition", "Every claim sourced", "PDFs to keep"], "quote": "", "shelfLine": "Honor the faith, name the machinery", "readHref": "/faith", "crop": 1, "img": "/media/v23/faith-480.webp", "lg": "/media/v23/faith-760.webp"}]}</script>
+<script type="application/json" id="data">{"books": [{"slug": "feminine", "group": "close", "title": "The Sovereign Divine Feminine", "statement": "Precise words that still work at 2 a.m. Forty-two chapters name the moves used to control women at home, at work and inside institutions, then hand you the counter-move, the script, and the language that HR, courts and doctors actually respond to. Power reclaimed, without making men the enemy.", "forWhom": "For women who know something is wrong and need it named, now.", "inside": ["42 chapters, each from a real scene to a counter-move", "The 30-Minute Rescue, for the worst nights", "A translator from what happened to what systems hear", "Safety planning and the long work of healing"], "quote": "", "shelfLine": "Name the move, answer it, and take your power back.", "readHref": "/feminine", "crop": 1, "img": "/media/v23/feminine-480.webp", "lg": "/media/v23/feminine-760.webp"}, {"slug": "longafter", "group": "close", "title": "The Long After", "statement": "Leaving was not the end of it. This is the patient companion for the years after: the contact that continues, the courts, the children, the body that will not stand down, and the slow, real rebuilding, with no timeline telling you that you should be over it by now.", "forWhom": "For anyone who has left and is still living with what follows.", "inside": ["83 chapters in 10 parts", "Staying safe after you leave", "Courts, contact and children", "Rebuilding, at your pace"], "quote": "", "shelfLine": "For the years after leaving, at your own pace.", "readHref": "/longafter", "crop": 1, "img": "/media/v23/longafter-480.webp", "lg": "/media/v23/longafter-760.webp"}, {"slug": "silence", "group": "close", "title": "The Silence", "statement": "The question nobody asked you, finally asked. A plain, unflinching book for men in coercive relationships: what partner abuse looks like when it happens to a man, why it is so hard to say out loud, what the law says, and where real help is. It stands beside the book for women, never against it.", "forWhom": "For men in the US living with a controlling partner, and the people who worry about them.", "inside": ["81 chapters in 10 parts", "Help and safety, first", "Police, courts and the law", "Leaving, and the children"], "quote": "", "shelfLine": "It happens to men, too. Here is the way out.", "readHref": "/silence", "crop": 1, "img": "/media/v23/silence-480.webp", "lg": "/media/v23/silence-760.webp"}, {"slug": "repair", "group": "close", "title": "The Repair", "statement": "For the person on the other side of it. No absolution and no self-hatred: it closes both exits, “I’m a monster” and “I’m actually fine”, and holds you in the third position, where you take an honest inventory of the harm and change in ways the people you hurt can measure. Something real to do by Thursday.", "forWhom": "For anyone who wants their abusive behavior to stop.", "inside": ["The third position, between shame and denial", "An honest inventory of the harm", "Change measured by the people affected"], "quote": "", "shelfLine": "Stop the harm. Become someone people can trust again.", "readHref": "/repair", "crop": 1, "img": "/media/v23/repair-480.webp", "lg": "/media/v23/repair-760.webp"}, {"slug": "atwill", "group": "work", "title": "At Will", "statement": "When work itself becomes the abuser. The pressure, the performance plan, the slow isolation, the algorithm that runs your shifts: named move by move, with what is legal, what is not, what you are owed in your state, and the record-keeping habit to start long before you ever need a lawyer.", "forWhom": "For US workers who feel squeezed and cannot tell whether it is illegal.", "inside": ["83 chapters in 8 parts", "Your rights, by state", "What you are owed, and your options"], "quote": "", "shelfLine": "Know when work crosses the line, and what you're owed.", "readHref": "/atwill", "crop": 1, "img": "/media/v23/atwill-480.webp", "lg": "/media/v23/atwill-760.webp"}, {"slug": "slowtake", "group": "work", "title": "The Slow Take", "statement": "Protect your parent without taking their life from them. For the son or daughter watching a parent's money drain away, to scams, family, new romance or caregivers: what to look for in the paper trail, what to say in the hard conversation, who to call, and how to keep their dignity intact.", "forWhom": "For adult children in the US worried about a parent's money.", "inside": ["76 chapters in 10 parts", "Scams, family, caregivers and care homes", "The paper trail, and who to call"], "quote": "", "shelfLine": "Protect your parent's money, and their dignity.", "readHref": "/slowtake", "crop": 1, "img": "/media/v23/slowtake-480.webp", "lg": "/media/v23/slowtake-760.webp"}, {"slug": "children", "group": "work", "title": "Playground Protectors", "statement": "The words most of us only found as adults, given to children while they can still protect them. Twenty-eight illustrated missions turn tricky people and playground hurt into something a child can spot, name and answer, as the hero of the story, never its victim.", "forWhom": "For children 5 and up, read together with a parent, carer or teacher.", "inside": ["28 missions", "Wait-a-Minute Feelings: the signal that something is off", "Power-Ups: what to say and do", "Notes for parents and teachers"], "quote": "", "shelfLine": "The protective words most of us learned too late.", "readHref": "/children", "crop": 1.04, "img": "/media/v23/children-480.webp", "lg": "/media/v23/children-760.webp"}, {"slug": "loop", "group": "screens", "title": "The Loop", "statement": "You are not weak. You are up against a machine built to learn you. This book takes the shame out of the scroll: how feeds, apps, ads and now chatbots are engineered to hold attention, who profits from your data, what it does to belief and to kids, and the counter-moves that give your time and your data back.", "forWhom": "For anyone who has lost an evening to a feed and blamed themselves for it.", "inside": ["10 parts, from the mechanics to getting your data back", "Dark patterns and data brokers, named", "AI chatbots and kids online"], "quote": "", "shelfLine": "Win back what the feed was engineered to take.", "readHref": "/loop", "crop": 1, "img": "/media/v23/loop-480.webp", "lg": "/media/v23/loop-760.webp"}, {"slug": "scale", "group": "screens", "title": "The Weighing", "statement": "The hardest skill in the library: being right about people. It guards against both failures at once, being fooled and wrongly calling someone a manipulator, with tests that hold up, a check on your own read, and a way back to trusting again.", "forWhom": "For anyone who has started to see manipulation everywhere and wants to be sure.", "inside": ["6 movements", "Nine tools to keep", "Worksheets you can use"], "quote": "", "shelfLine": "Never be fooled. Never wrongly accuse.", "readHref": "/scale", "crop": 1, "img": "/media/v23/scale-480.webp", "lg": "/media/v23/scale-760.webp"}, {"slug": "wook", "group": "festival", "title": "The Festie Codex", "statement": "The pattern, handed to you at the gate, before anyone gets close enough to use it. Written in the scene's own voice and never a lecture, it names how predators work a crowd, a camp and a group chat, and shows you how to step in when it is happening to someone else.", "forWhom": "For festival-goers, ravers and the friends who look out for them.", "inside": ["33 chapters, set like a setlist: Know the Pattern, Read the Room, Encore", "Consent, bad trips, drug checking and aftercare", "What a bystander can actually do"], "quote": "", "shelfLine": "Spot the predator's pattern before it reaches your camp.", "readHref": "/wook", "crop": 1.03, "img": "/media/v23/wook-480.webp", "lg": "/media/v23/wook-760.webp"}, {"slug": "festival", "group": "festival", "title": "The Festie Bible", "statement": "The whole festival world, finally speaking one safety language. Twenty-one field guides and 270 real scenarios take what the scene only ever passed around by word of mouth and make it something a first-timer, a medic and a volunteer can all act on.", "forWhom": "For everyone who makes or attends a festival: women, first-timers, sober attendees, LGBTQ+ folks, artists, vendors and crew.", "inside": ["21 field guides", "270 scenarios, each with the tells and what to say", "Crowd and physical risk, alongside the psychological"], "quote": "", "shelfLine": "Everything the scene knew about safety, finally written down.", "readHref": "/festival", "crop": 1.1, "img": "/media/v23/festival-480.webp", "lg": "/media/v23/festival-760.webp"}, {"slug": "fractal", "group": "big", "title": "The Fractal", "statement": "It was never about one person. The cycle you survived at the kitchen table runs, stage for stage, through churches, workplaces, hospitals, housing and governments. See it once and you stop blaming yourself for being caught, because the pattern was built to catch people.", "forWhom": "For anyone who keeps meeting the same shape in different places.", "inside": ["8 stages, from Idealize to Replace", "30 techniques, named", "30 sectors of life", "3 altitudes: a person, an institution, a civilization"], "quote": "A pattern you can see is a pattern you can exit.", "shelfLine": "Once you see the pattern, it stops catching you.", "readHref": "/fractal", "crop": 1, "img": "/media/v23/fractal-480.webp", "lg": "/media/v23/fractal-760.webp"}, {"slug": "fracture", "group": "big", "title": "The Fracture", "statement": "Not a theory. A receipt. About fifty trillion dollars moved over forty-three years, traced through thirty pipelines and six self-sustaining loops, every figure from the public record. It shows why the structure survives every change of faces, and where it can actually be moved.", "forWhom": "For workers, organizers, legal-aid lawyers and anyone told it is just the economy.", "inside": ["About $50 trillion over 43 years", "30 pipelines, 6 loops", "195 public sources"], "quote": "", "shelfLine": "Fifty trillion dollars moved. This is the receipt.", "readHref": "/fracture", "crop": 1, "img": "/media/v23/fracture-480.webp", "lg": "/media/v23/fracture-760.webp"}, {"slug": "faith", "group": "big", "title": "The Sacred Divide", "statement": "Honor the faith. Name the machinery. Thirty-four religious traditions, each held to the same evidence standard, so no faith is singled out and none is spared. For believers it shows where the leverage is inside; for those leaving, what control costs and how people get out.", "forWhom": "For believers, doubters, those leaving and those who love them.", "inside": ["34 traditions in 10 families", "One standard for every tradition", "Every claim sourced", "PDFs to keep"], "quote": "", "shelfLine": "Keep your faith, and see clearly who uses it.", "readHref": "/faith", "crop": 1, "img": "/media/v23/faith-480.webp", "lg": "/media/v23/faith-760.webp"}]}</script>
 <script>(()=>{
 'use strict';
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -820,7 +950,8 @@ const inertEls=[$('#main'),$('footer'),$('#bar')];
 function setY(v){y=v;sheet.style.setProperty('--y',v+'px');
   sheet.style.setProperty('--p',clamp(1-v/Math.max(H,1),0,1).toFixed(4));
   if(!desk.matches){const k=halfY>0?clamp(v/halfY,0,1):0;sheet.style.setProperty('--pk',k.toFixed(3));$('#sh-peek').inert=k<.5}
-  const ref=desk.matches?0:halfY;scrim.style.opacity=String(clamp(1-(v-ref)/Math.max(H-ref,1),0,1))}
+  const ref=desk.matches?0:halfY,so=clamp(1-(v-ref)/Math.max(H-ref,1),0,1);scrim.style.opacity=String(so);
+  if(!reduce.matches)document.documentElement.style.setProperty('--sp',so.toFixed(3))}
 /* measure: how tall the sheet is, where the half detent sits (everything through Previous / Next stays visible) */
 function layout(){
   if(desk.matches){H=100;halfY=0;return}
@@ -844,8 +975,10 @@ function openSheet(slug,openerEl){
   if(sheetOpen)return;
   sheetOpen=true;opener=openerEl||null;list=visibleSlugs();
   document.documentElement.classList.add('sheet-on');inertEls.forEach(e=>e.inert=true);
+  { const o=scrollY+innerHeight/2,m=$('#main'),f=$('footer');m.style.transformOrigin='50% '+o+'px';f.style.transformOrigin='50% '+(o-f.offsetTop)+'px'}
   sheet.classList.add('on');scrim.classList.add('on');sheet.setAttribute('aria-hidden','false');
   fill(slug);layout();restY=desk.matches?0:halfY;setY(H);
+  if(!reduce.matches)shCover.animate([{transform:'perspective(900px) rotateY(-18deg) translateX(-10px)',opacity:.55},{transform:'none',opacity:1}],{duration:760,delay:90,easing:SPRING,fill:'backwards'});
   if(ySpring)ySpring.stop();
   if(reduce.matches){sheet.style.transition=scrim.style.transition='opacity .2s linear';sheet.style.opacity='0';requestAnimationFrame(()=>{setY(restY);sheet.style.opacity='1'})}
   else ySpring=spring(H,restY,0,{response:.46,damping:1},setY);
@@ -881,7 +1014,7 @@ function closeSheet(vel=0){
   }else{if(flip){flipToken++;flip.cancel();endFlyer()}card&&card.classList.remove('is-away')}
   inertEls.forEach(e=>e.inert=false);
   if(ySpring)ySpring.stop();
-  const done=()=>{if(sheetOpen)return;sheet.classList.remove('on');scrim.classList.remove('on');sheet.setAttribute('aria-hidden','true');
+  const done=()=>{if(sheetOpen)return;document.documentElement.style.setProperty('--sp','0');sheet.classList.remove('on');scrim.classList.remove('on');sheet.setAttribute('aria-hidden','true');
     if(!flip){books.forEach(b=>b.classList.remove('is-away'))}
     if(opener){const t=cardOf(cur)?$('a.bk',cardOf(cur)):opener;if(t){const r=t.getBoundingClientRect();if(!inView(r))t.scrollIntoView({block:'center',behavior:reduce.matches?'auto':'smooth'});t.focus({preventScroll:true})}}}
   if(reduce.matches){sheet.style.opacity='0';scrim.style.opacity='0';setTimeout(()=>{sheet.style.opacity='';sheet.style.transition=scrim.style.transition='';done()},200)}
@@ -1046,7 +1179,7 @@ addEventListener('scroll',sheenSoon,{passive:true});$('#shelf').addEventListener
 if(!CSS.supports('animation-timeline','view()')&&!reduce.matches&&'IntersectionObserver' in window){
   root.classList.add('js-rv');
   const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{rootMargin:'0px 0px -12% 0px'});
-  $$('.rv,h2.ink').forEach(el=>io.observe(el));
+  $$('.rv,h2.ink,.sign').forEach(el=>io.observe(el));
 }
 
 /* 8. the Sources figure counts up to its real total once, when it arrives (the link's label always holds the number) */
@@ -1060,6 +1193,34 @@ if(cnt&&!reduce.matches&&'IntersectionObserver' in window&&cnt.getBoundingClient
 
 onScroll();light();
 window.__nfc={openSheet,closeSheet,setGroup,get open(){return sheetOpen}};
+
+/* =====================================================================
+   v23.2: ten more (owner order 11, 2026-12-18). Each one stores nothing and has a still version.
+   ===================================================================== */
+
+/* 1 + 2. the crest: the full logo catches the light once, then hands over to the name in the bar as you scroll */
+const crest=$('#crest');
+if(crest){let craf=0;const hand=()=>{craf=0;const c=clamp((scrollY-24)/150,0,1);root.style.setProperty('--cp',c.toFixed(3))};
+  addEventListener('scroll',()=>{if(!craf)craf=requestAnimationFrame(hand)},{passive:true});hand();
+  if(!reduce.matches)setTimeout(()=>crest.classList.add('lit'),1150)}
+
+/* 3. a cover turns toward your hand (desktop pointer only; at most 7 degrees) */
+if(!reduce.matches)for(const bk of $$('.bk')){const cov=$('.cov',bk);if(!cov)continue;
+  bk.addEventListener('pointermove',e=>{if(!fine.matches||e.pointerType!=='mouse')return;const r=cov.getBoundingClientRect();
+    const x=clamp((e.clientX-r.left)/r.width-.5,-.5,.5),y=clamp((e.clientY-r.top)/r.height-.5,-.5,.5);
+    cov.style.setProperty('--ry',(x*14).toFixed(2)+'deg');cov.style.setProperty('--rx',(-y*10).toFixed(2)+'deg')},{passive:true});
+  bk.addEventListener('pointerleave',()=>{cov.style.setProperty('--ry','0deg');cov.style.setProperty('--rx','0deg')})}
+
+/* 4. the main buttons lean toward the cursor (a few pixels, then spring back) */
+if(!reduce.matches)for(const b of $$('.btn-pri')){
+  b.addEventListener('pointermove',e=>{if(!fine.matches||e.pointerType!=='mouse')return;const r=b.getBoundingClientRect();
+    b.style.setProperty('--mx',clamp((e.clientX-r.left-r.width/2)*.16,-6,6).toFixed(1)+'px');b.style.setProperty('--my',clamp((e.clientY-r.top-r.height/2)*.28,-4,4).toFixed(1)+'px')},{passive:true});
+  b.addEventListener('pointerleave',()=>{b.style.setProperty('--mx','0px');b.style.setProperty('--my','0px')})}
+
+/* 10. links within the page glide to their section and mark where you arrived */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.getAttribute('href').length<2)return;
+  const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;const sec=t.closest('section')||t;const h=$('h2',sec);if(!h)return;
+  setTimeout(()=>{h.classList.toggle('arrive',false);void h.offsetWidth;h.classList.toggle('arrive',true);setTimeout(()=>h.classList.toggle('arrive',false),1700)},reduce.matches?0:650)});
 })();
 </script>
 </body>

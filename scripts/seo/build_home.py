@@ -8,7 +8,7 @@ Sources (edit these, never the output; homepage rule 9):
   design/hub-v23/data.json       the 14 books' copy and facts, groups, look-ups, tools, Portals, NFC, footer
   design/hub-v23/img/            every picture the page shows (already sized WebP/PNG)
   design/hub-v23/favicon.html    inline icon
-  tools/fonts/fraunces, tools/fonts/public-sans   font masters, subset here
+  tools/fonts/newsreader, tools/fonts/public-sans font masters, subset here
   hub/sources.html               the Sources figures (works, named ideas) are read from it
 Output:
   hub/catalogue-redesign.html    (build_site.py then writes the SEO head into it)
@@ -47,13 +47,15 @@ def media(name):
 
 
 def fonts(text):
-    """Fraunces (opsz, wght, SOFT kept for the 'ink settles' headings; WONK pinned off) + Public Sans, subset to the page."""
+    """Newsreader (Production Type; opsz 6-72 so text and display sizes each get their own cut; wght kept for the
+    'ink settles' headings) + Public Sans for small interface labels, subset to the page. Chosen 2026-12-18 against
+    Literata, EB Garamond, Crimson Pro, Source Serif 4 and Fraunces, set in the page's own copy (owner order 11)."""
     from fontTools.ttLib import TTFont
     from fontTools.varLib import instancer
     FONTS.mkdir(exist_ok=True)
     chars = "".join(sorted(set(text + " .,;:!?'\"“”‘’—–-()&/0123456789$@%+…→")))
-    jobs = [("tools/fonts/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf", "nf23-fraunces.woff2", {"wght": (300, 600), "WONK": 0, "SOFT": (0, 100), "opsz": (9, 144)}),
-            ("tools/fonts/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf", "nf23-fraunces-italic.woff2", {"wght": (300, 500), "WONK": 0, "SOFT": (0, 100), "opsz": (9, 144)}),
+    jobs = [("tools/fonts/newsreader/Newsreader[opsz,wght].ttf", "nf23-newsreader.woff2", {"wght": (250, 600), "opsz": (6, 72)}),
+            ("tools/fonts/newsreader/Newsreader-Italic[opsz,wght].ttf", "nf23-newsreader-italic.woff2", {"wght": (300, 500), "opsz": (6, 72)}),
             ("tools/fonts/public-sans/PublicSans[wght].ttf", "nf23-public-sans.woff2", {"wght": (400, 700)})]
     with tempfile.TemporaryDirectory() as tmp:
         for src, out, axes in jobs:
@@ -64,10 +66,10 @@ def fonts(text):
             subprocess.run([sys.executable, "-m", "fontTools.subset", str(mid), f"--text={chars}", "--flavor=woff2",
                             f"--output-file={FONTS / out}", "--layout-features=kern,liga,calt,lnum,onum,pnum,tnum"], check=True)
     # fallback faces with matched metrics, so the swap from Georgia/Arial moves nothing (zero layout shift)
-    return ("@font-face{font-family:'Fraunces';src:url(/f/nf23-fraunces.woff2) format('woff2');font-weight:300 600;font-style:normal;font-display:swap}"
-            "@font-face{font-family:'Fraunces';src:url(/f/nf23-fraunces-italic.woff2) format('woff2');font-weight:300 500;font-style:italic;font-display:swap}"
+    return ("@font-face{font-family:'Newsreader';src:url(/f/nf23-newsreader.woff2) format('woff2');font-weight:250 600;font-style:normal;font-display:swap}"
+            "@font-face{font-family:'Newsreader';src:url(/f/nf23-newsreader-italic.woff2) format('woff2');font-weight:300 500;font-style:italic;font-display:swap}"
             "@font-face{font-family:'Public Sans';src:url(/f/nf23-public-sans.woff2) format('woff2');font-weight:400 700;font-style:normal;font-display:swap}"
-            "@font-face{font-family:'Fraunces fb';src:local('Georgia');size-adjust:104%;ascent-override:94%;descent-override:24%;line-gap-override:0%}"
+            "@font-face{font-family:'Newsreader fb';src:local('Georgia');size-adjust:92%;ascent-override:80%;descent-override:29%;line-gap-override:0%}"
             "@font-face{font-family:'Public Sans fb';src:local('Arial'),local('Helvetica');size-adjust:101%;ascent-override:95%;descent-override:22%;line-gap-override:0%}")
 
 
@@ -100,7 +102,7 @@ def main():
     fr = next(b for b in books if b["slug"] == "fracture")
     assert not FRACTURE_NAMES.search(" ".join([fr["shelfLine"], fr["statement"], fr["forWhom"], fr["quote"], *fr["inside"]])), "rule 6: a living person is named in The Fracture's copy"
     for b in books:
-        assert len(b["shelfLine"].split()) <= 7, f"{b['slug']}: shelfLine over 7 words"
+        assert len(b["shelfLine"].split()) <= 10, f"{b['slug']}: shelfLine over 10 words (owner order 11: one hero line)"
 
     hero, hw, hh = media("brand-figure-900.webp")
     groups = {g["id"]: g for g in d["groups"]}
@@ -141,7 +143,12 @@ def main():
     support = "".join(f'<a href="{E(x["href"])}"{ext(x["href"])}>{E(x["label"])}</a>' for x in d["support"])
     social = "".join(f'<a href="{E(x["href"])}" target="_blank" rel="noopener me">{E(x["label"])}</a>' for x in d["social"])
 
-    slots = {"FAVICON": (SRC / "favicon.html").read_text().strip(), "HERO_IMG": hero, "HERO_W": hw, "HERO_H": hh, "FONT_DISPLAY": "nf23-fraunces.woff2",
+    # pictures the CSS uses (the crest's mask): copy them, and fail if the CSS names one that does not exist
+    css_src = (SRC / "home.css").read_text()
+    for name in sorted(set(re.findall(r"url\(/media/v23/([\w.-]+)\)", css_src))):
+        assert (SRC / "img" / name).exists(), f"home.css uses /media/v23/{name} but design/hub-v23/img/{name} is missing"
+        media(name)
+    slots = {"FAVICON": (SRC / "favicon.html").read_text().strip(), "HERO_IMG": hero, "HERO_W": hw, "HERO_H": hh, "FONT_DISPLAY": "nf23-newsreader.woff2",
              "H1": h1, "LEDE": E(d["hero"]["lede"]), "CTA": E(d["hero"]["cta"]["label"]), "CTA_HREF": d["hero"]["cta"]["href"], "INDEX": idx,
              "ROWS": rows, "BOOKS": "\n".join(cards), "LOOKUPS": look, "TOOLS": "\n".join(tools),
              "SRC_WORKS": works, "SRC_WORKS_N": works.replace(",", ""), "SRC_IDEAS": ideas,
@@ -167,7 +174,7 @@ def main():
     (HUB / "catalogue-redesign.html").write_text(page)
     used = {p.name for p in MEDIA.iterdir()}
     print(f"hub/catalogue-redesign.html {len(page.encode()) // 1024} KB; media/v23 {sum((MEDIA / n).stat().st_size for n in used) // 1024} KB in {len(used)} files; "
-          f"fonts {sum((FONTS / n).stat().st_size for n in ('nf23-fraunces.woff2', 'nf23-fraunces-italic.woff2', 'nf23-public-sans.woff2')) // 1024} KB; sources {works}/{ideas}")
+          f"fonts {sum((FONTS / n).stat().st_size for n in ('nf23-newsreader.woff2', 'nf23-newsreader-italic.woff2', 'nf23-public-sans.woff2')) // 1024} KB; sources {works}/{ideas}")
 
 
 if __name__ == "__main__":

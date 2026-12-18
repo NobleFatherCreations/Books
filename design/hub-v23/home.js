@@ -86,7 +86,8 @@ const inertEls=[$('#main'),$('footer'),$('#bar')];
 function setY(v){y=v;sheet.style.setProperty('--y',v+'px');
   sheet.style.setProperty('--p',clamp(1-v/Math.max(H,1),0,1).toFixed(4));
   if(!desk.matches){const k=halfY>0?clamp(v/halfY,0,1):0;sheet.style.setProperty('--pk',k.toFixed(3));$('#sh-peek').inert=k<.5}
-  const ref=desk.matches?0:halfY;scrim.style.opacity=String(clamp(1-(v-ref)/Math.max(H-ref,1),0,1))}
+  const ref=desk.matches?0:halfY,so=clamp(1-(v-ref)/Math.max(H-ref,1),0,1);scrim.style.opacity=String(so);
+  if(!reduce.matches)document.documentElement.style.setProperty('--sp',so.toFixed(3))}
 /* measure: how tall the sheet is, where the half detent sits (everything through Previous / Next stays visible) */
 function layout(){
   if(desk.matches){H=100;halfY=0;return}
@@ -110,8 +111,10 @@ function openSheet(slug,openerEl){
   if(sheetOpen)return;
   sheetOpen=true;opener=openerEl||null;list=visibleSlugs();
   document.documentElement.classList.add('sheet-on');inertEls.forEach(e=>e.inert=true);
+  { const o=scrollY+innerHeight/2,m=$('#main'),f=$('footer');m.style.transformOrigin='50% '+o+'px';f.style.transformOrigin='50% '+(o-f.offsetTop)+'px'}
   sheet.classList.add('on');scrim.classList.add('on');sheet.setAttribute('aria-hidden','false');
   fill(slug);layout();restY=desk.matches?0:halfY;setY(H);
+  if(!reduce.matches)shCover.animate([{transform:'perspective(900px) rotateY(-18deg) translateX(-10px)',opacity:.55},{transform:'none',opacity:1}],{duration:760,delay:90,easing:SPRING,fill:'backwards'});
   if(ySpring)ySpring.stop();
   if(reduce.matches){sheet.style.transition=scrim.style.transition='opacity .2s linear';sheet.style.opacity='0';requestAnimationFrame(()=>{setY(restY);sheet.style.opacity='1'})}
   else ySpring=spring(H,restY,0,{response:.46,damping:1},setY);
@@ -147,7 +150,7 @@ function closeSheet(vel=0){
   }else{if(flip){flipToken++;flip.cancel();endFlyer()}card&&card.classList.remove('is-away')}
   inertEls.forEach(e=>e.inert=false);
   if(ySpring)ySpring.stop();
-  const done=()=>{if(sheetOpen)return;sheet.classList.remove('on');scrim.classList.remove('on');sheet.setAttribute('aria-hidden','true');
+  const done=()=>{if(sheetOpen)return;document.documentElement.style.setProperty('--sp','0');sheet.classList.remove('on');scrim.classList.remove('on');sheet.setAttribute('aria-hidden','true');
     if(!flip){books.forEach(b=>b.classList.remove('is-away'))}
     if(opener){const t=cardOf(cur)?$('a.bk',cardOf(cur)):opener;if(t){const r=t.getBoundingClientRect();if(!inView(r))t.scrollIntoView({block:'center',behavior:reduce.matches?'auto':'smooth'});t.focus({preventScroll:true})}}}
   if(reduce.matches){sheet.style.opacity='0';scrim.style.opacity='0';setTimeout(()=>{sheet.style.opacity='';sheet.style.transition=scrim.style.transition='';done()},200)}
@@ -312,7 +315,7 @@ addEventListener('scroll',sheenSoon,{passive:true});$('#shelf').addEventListener
 if(!CSS.supports('animation-timeline','view()')&&!reduce.matches&&'IntersectionObserver' in window){
   root.classList.add('js-rv');
   const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{rootMargin:'0px 0px -12% 0px'});
-  $$('.rv,h2.ink').forEach(el=>io.observe(el));
+  $$('.rv,h2.ink,.sign').forEach(el=>io.observe(el));
 }
 
 /* 8. the Sources figure counts up to its real total once, when it arrives (the link's label always holds the number) */
@@ -326,4 +329,32 @@ if(cnt&&!reduce.matches&&'IntersectionObserver' in window&&cnt.getBoundingClient
 
 onScroll();light();
 window.__nfc={openSheet,closeSheet,setGroup,get open(){return sheetOpen}};
+
+/* =====================================================================
+   v23.2: ten more (owner order 11, 2026-12-18). Each one stores nothing and has a still version.
+   ===================================================================== */
+
+/* 1 + 2. the crest: the full logo catches the light once, then hands over to the name in the bar as you scroll */
+const crest=$('#crest');
+if(crest){let craf=0;const hand=()=>{craf=0;const c=clamp((scrollY-24)/150,0,1);root.style.setProperty('--cp',c.toFixed(3))};
+  addEventListener('scroll',()=>{if(!craf)craf=requestAnimationFrame(hand)},{passive:true});hand();
+  if(!reduce.matches)setTimeout(()=>crest.classList.add('lit'),1150)}
+
+/* 3. a cover turns toward your hand (desktop pointer only; at most 7 degrees) */
+if(!reduce.matches)for(const bk of $$('.bk')){const cov=$('.cov',bk);if(!cov)continue;
+  bk.addEventListener('pointermove',e=>{if(!fine.matches||e.pointerType!=='mouse')return;const r=cov.getBoundingClientRect();
+    const x=clamp((e.clientX-r.left)/r.width-.5,-.5,.5),y=clamp((e.clientY-r.top)/r.height-.5,-.5,.5);
+    cov.style.setProperty('--ry',(x*14).toFixed(2)+'deg');cov.style.setProperty('--rx',(-y*10).toFixed(2)+'deg')},{passive:true});
+  bk.addEventListener('pointerleave',()=>{cov.style.setProperty('--ry','0deg');cov.style.setProperty('--rx','0deg')})}
+
+/* 4. the main buttons lean toward the cursor (a few pixels, then spring back) */
+if(!reduce.matches)for(const b of $$('.btn-pri')){
+  b.addEventListener('pointermove',e=>{if(!fine.matches||e.pointerType!=='mouse')return;const r=b.getBoundingClientRect();
+    b.style.setProperty('--mx',clamp((e.clientX-r.left-r.width/2)*.16,-6,6).toFixed(1)+'px');b.style.setProperty('--my',clamp((e.clientY-r.top-r.height/2)*.28,-4,4).toFixed(1)+'px')},{passive:true});
+  b.addEventListener('pointerleave',()=>{b.style.setProperty('--mx','0px');b.style.setProperty('--my','0px')})}
+
+/* 10. links within the page glide to their section and mark where you arrived */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.getAttribute('href').length<2)return;
+  const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;const sec=t.closest('section')||t;const h=$('h2',sec);if(!h)return;
+  setTimeout(()=>{h.classList.toggle('arrive',false);void h.offsetWidth;h.classList.toggle('arrive',true);setTimeout(()=>h.classList.toggle('arrive',false),1700)},reduce.matches?0:650)});
 })();
