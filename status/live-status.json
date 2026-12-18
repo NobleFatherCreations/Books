@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18 04:33 UTC",
+ "checked": "2026-12-18 04:40 UTC",
  "quick": false,
  "sites": [
   {
@@ -28,7 +28,7 @@
    "title": "Pattern Decoder: 335 Manipulation Tactics in Plain Words",
    "url": "https://noblefathercreations.com/playbook",
    "repo": "instruments/playbook/site",
-   "ledgerVersion": "v23",
+   "ledgerVersion": "v24",
    "state": "MATCH",
    "pagesChecked": 493,
    "pagesDiffer": [],
@@ -39,10 +39,8 @@
     335
    ],
    "traditions": [],
-   "beacon": true,
-   "problems": [
-    "tracking beacon still live (owner removed all tracking 2026-12-18)"
-   ]
+   "beacon": false,
+   "problems": []
   },
   {
    "slug": "shadowroot",
@@ -424,7 +422,7 @@
    "title": "The Festie Bible: 21 Free Festival Safety Guides",
    "url": "https://noblefathercreations.com/festival",
    "repo": "library/festival",
-   "ledgerVersion": "v11.1",
+   "ledgerVersion": "v11.2",
    "state": "MATCH",
    "pagesChecked": 293,
    "pagesDiffer": [],
@@ -435,54 +433,46 @@
     335
    ],
    "traditions": [],
-   "beacon": true,
-   "problems": [
-    "tracking beacon still live (owner removed all tracking 2026-12-18)"
-   ]
+   "beacon": false,
+   "problems": []
   },
   {
    "slug": "longafter",
    "title": "The Long After: Post-Separation Abuse After Leaving",
    "url": "https://noblefathercreations.com/longafter",
    "repo": "library/longafter",
-   "ledgerVersion": "v6.1",
-   "state": "DRIFT",
-   "pagesChecked": 102,
+   "ledgerVersion": "v6.2",
+   "state": "MATCH",
+   "pagesChecked": 103,
    "pagesDiffer": [],
-   "pagesMissingLive": [
-    "your-family-and-mutual-friends.html (error: TimeoutError)"
-   ],
+   "pagesMissingLive": [],
    "description": "A free guide to life after leaving an abusive relationship: post-separation abuse, safety, contact, courts, children, feelings and rebuilding.",
-   "pageVersion": "v6.1",
+   "pageVersion": "v6.2",
    "tactics": [
     335
    ],
    "traditions": [],
-   "beacon": true,
-   "problems": [
-    "tracking beacon still live (owner removed all tracking 2026-12-18)"
-   ]
+   "beacon": false,
+   "problems": []
   },
   {
    "slug": "silence",
    "title": "The Silence: A Free Book for Men in Abusive Relationships (US)",
    "url": "https://noblefathercreations.com/silence",
    "repo": "library/silence",
-   "ledgerVersion": "v5.1",
+   "ledgerVersion": "v5.2",
    "state": "MATCH",
    "pagesChecked": 86,
    "pagesDiffer": [],
    "pagesMissingLive": [],
    "description": "A free US guide for men in coercive relationships: what abuse by a partner looks like, why it&#x27;s so hard to say, what help exists, the law, and what to do next.",
-   "pageVersion": "v5.1",
+   "pageVersion": "v5.2",
    "tactics": [
     335
    ],
    "traditions": [],
-   "beacon": true,
-   "problems": [
-    "tracking beacon still live (owner removed all tracking 2026-12-18)"
-   ]
+   "beacon": false,
+   "problems": []
   },
   {
    "slug": "atwill",

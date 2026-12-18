@@ -319,12 +319,12 @@
       "repoPath": "instruments/playbook/site",
       "dataSource": "content/playbook-data.json",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v23",
-        "deployId": "6b1f6eaf2311d317c581ea27",
-        "commit": "9df3bbee8",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "14 Dec round; every live page md5 = repo"
+        "date": "2026-12-18",
+        "version": "v24",
+        "deployId": "6b24b82ccf0bd5d3c6365230",
+        "commit": "5997b152b",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed all analytics; otherwise identical to previous live"
       },
       "openItems": [
         {
@@ -1199,12 +1199,12 @@
       "liveVersion": "v11",
       "liveVerifiedAt": "2026-09-17",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v11.1",
-        "deployId": "6b1f6e39c1b41cc37415a489",
-        "commit": "1e4f44f94",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
+        "date": "2026-12-18",
+        "version": "v11.2",
+        "deployId": "6b24b8278a60aa51612c9a99",
+        "commit": "5997b152b",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed all analytics; otherwise identical to previous live"
       }
     },
     {
@@ -1273,12 +1273,12 @@
       "section": "library",
       "netlifyUrl": "https://noble-the-long-after.netlify.app/",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v6.1",
-        "deployId": "6b1f6e1d85c2652628b98312",
-        "commit": "1e4f44f94",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "14 Dec round: fix passes A-C, research, last checks, Round 5; every live page md5 = repo"
+        "date": "2026-12-18",
+        "version": "v6.2",
+        "deployId": "6b24b82616758ec834eb5388",
+        "commit": "5997b152b",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed all analytics; otherwise identical to previous live"
       },
       "workInProgress": {
         "what": "Expansion to roughly double (owner, 2026-11-22): outline every chapter, write part by part, then voice audit, no-AI-slop, steelman, fact check, pipeline; design only after the writing is audited; deploy only on the owner's words.",
@@ -1349,12 +1349,12 @@
       "section": "library",
       "netlifyUrl": "https://noble-the-silence.netlify.app/",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v5.1",
-        "deployId": "6b1fa62c93d1daa4d9f2c04d",
-        "commit": "ddea1d770",
-        "branch": "claude/hopeful-brahmagupta-yzhqr6",
-        "note": "v5.1: sources are links, Sources page (499), new share card"
+        "date": "2026-12-18",
+        "version": "v5.2",
+        "deployId": "6b24b826ec6f7f4db3275a50",
+        "commit": "5997b152b",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed all analytics; otherwise identical to previous live"
       }
     },
     {
