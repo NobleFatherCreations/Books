@@ -423,7 +423,25 @@
         "“Is this it?” checks against look-alikes",
         "What you can do, safety first"
       ],
-      "shelfLine": "335 tactics, named plainly, each with a safe next move."
+      "shelfLine": "Put a name to what is happening.",
+      "sections": [
+        {
+          "h": "What it is",
+          "p": "A free guide to 335 manipulation and control tactics, in plain words, drawn like a transit map: ten lines, each one kind of tactic, and every tactic a station on its line. You can come in four ways: answer two short questions and let it help you figure it out, search by what was said or done, read the safety page first if you are not safe, or browse all 335 from A to Z."
+        },
+        {
+          "h": "The content",
+          "p": "The ten lines are turning people against you; twisting what is real; dodging blame; work, school and systems; control over your life; guilt, pressure and fear; love that hooks you; put-downs that wear you down; groups, cults and propaganda; and online and technology. Every tactic has its own page: what it is, what it can sound like, how to tell if it fits, and what you can do. Pattern pages sit above them, naming the umbrellas (Gaslighting, DARVO, FOG), the combinations and their effects."
+        },
+        {
+          "h": "The intent",
+          "p": "“Put a name to what is happening.” For the moment you need the word: to trust your own memory, to say it to someone, or to decide what to do next. It is a reading aid, in its own words “not a diagnosis, a legal opinion or therapy.”"
+        },
+        {
+          "h": "What makes it different",
+          "p": "Every tactic credits its source right under its name, and each credit was checked against published sources in December 2026. The “how to tell if it fits” step on every page keeps it from labelling ordinary behaviour, and it is private by default, with a reading-break prompt after long sessions and an Escape-twice exit."
+        }
+      ]
     }
   }
 }
