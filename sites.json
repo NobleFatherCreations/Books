@@ -432,12 +432,12 @@
         "note": "Repo is AHEAD of live. Menu label fix (2026-11-08: Sacred Divide subtitle, Decoder 310 tactics, The Listening Room) is in the repo only; it ships with this site's own next round."
       },
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v3",
-        "deployId": "6b1f6d04372747c6c9707beb",
-        "commit": "eabb4c4c9",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "14 Dec round: audit fixes; menu counts; live md5 = repo"
+        "date": "2026-12-18",
+        "version": "v4",
+        "deployId": "6b24b76a1f444b5ffa42847f",
+        "commit": "f09dead37",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed all analytics: beacon gone, page byte-identical to previous live otherwise"
       }
     },
     {

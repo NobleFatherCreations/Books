@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18 03:26 UTC",
+ "checked": "2026-12-18 04:32 UTC",
  "quick": false,
  "sites": [
   {
@@ -49,7 +49,7 @@
    "title": "The Root: A Free Guided Shadow Work Practice",
    "url": "https://noblefathercreations.com/shadowroot",
    "repo": "instruments/shadowroot",
-   "ledgerVersion": "v3",
+   "ledgerVersion": "v4",
    "state": "MATCH",
    "pagesChecked": 1,
    "pagesDiffer": [],
@@ -60,10 +60,8 @@
     335
    ],
    "traditions": [],
-   "beacon": true,
-   "problems": [
-    "tracking beacon still live (owner removed all tracking 2026-12-18)"
-   ]
+   "beacon": false,
+   "problems": []
   },
   {
    "slug": "feminine",
