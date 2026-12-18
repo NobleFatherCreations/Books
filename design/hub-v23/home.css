@@ -458,3 +458,28 @@ body::after{content:"";position:fixed;inset:0;z-index:2147482999;pointer-events:
 .p-also{margin-top:var(--s2);max-width:34ch;font-size:var(--t-small);line-height:1.5;color:var(--muted)}
 .p-also a{color:var(--paper);text-decoration:underline;text-decoration-color:#c9a35b80;text-underline-offset:3px;padding:10px 0;transition:text-decoration-color var(--t-hover) var(--ease)}
 @media(hover:hover){.p-also a:hover{text-decoration-color:var(--brass)}}
+
+/* ---- look up a word: an index, not a bullet list (hairline rows, the arrow arrives with the pointer) ---- */
+.words{list-style:none;margin:var(--s4) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--s3)}
+@media(min-width:720px){.words{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--s5)}}
+.words li{border-top:1px solid var(--line);min-width:0}
+.words a{display:flex;align-items:center;justify-content:space-between;gap:var(--s1);min-height:52px;font:450 16px/1.25 var(--sans);color:var(--paper);text-decoration:none;transition:color var(--t-hover) var(--ease)}
+.words a::after{content:"";flex:none;width:14px;height:1px;background:var(--brass);opacity:.35;transform-origin:100% 50%;transform:scaleX(.6);transition:opacity var(--t-hover) var(--ease),transform var(--t-ui) var(--ease)}
+.words a:active{color:var(--brass-hi)}
+@media(hover:hover){.words a:hover{color:var(--brass-hi)}.words a:hover::after{opacity:1;transform:none}}
+.words+.more{margin-top:var(--s3)}
+
+/* ---- display type: the tight optical tracking was closing the gaps between words ---- */
+h1,h2{word-spacing:.06em}
+
+/* ---- the Sources heading sat on the card's edge ---- */
+#sources .src{margin-top:var(--s4)}
+
+/* ---- Portals (desktop): the links follow the copy instead of sinking to the bottom ---- */
+@media(min-width:900px){.p-text{justify-content:flex-start;gap:var(--s3)}}
+
+/* ---- book sheet (desktop): when it scrolls, say so with a soft fade at the foot ---- */
+@media(min-width:720px){
+  .sh-body.scrolls{-webkit-mask-image:linear-gradient(#000 calc(100% - 56px),#0000);mask-image:linear-gradient(#000 calc(100% - 56px),#0000);padding-bottom:56px}
+}
+@media(prefers-reduced-motion:reduce){.words a,.words a::after{transition:none}}

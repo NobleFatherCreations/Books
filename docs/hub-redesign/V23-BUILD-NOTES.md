@@ -17,6 +17,14 @@ Book copy: `docs/hub-redesign/BOOK-COPY.json` (owner framework: `DESCRIPTIONS-FR
 - Link diff against the live homepage: /press (The Press) and /resin (The Casting) were only reachable from the
   old menu and the new page had dropped them. Restored under the Portals and in the footer index; release-check guards both.
 
+## Independent critique (Sonnet impeccable-finish-reviewer, 2026-12-18): verdict "ship after fixes"
+Checked each claim against the screenshots before acting. Fixed: the look-up list had no CSS at all (browser bullets,
+outside the gutter) and is now a hairline index, 2 columns on phone and 3 on desktop; word spacing on display headings
+(.06em); Sources heading touching its card; Portals links stranded at the bottom on desktop; a fade cue when the
+desktop book sheet scrolls. Not changed, owner's call: the hero art (the brand figure with the NFC chip) is the
+owner's own brand image; an illustrated Sources cover (the card is a typographic cover today); a "show all" row on
+the shelf groups.
+
 ## Checks (scratch `v23/check.js`)
 Phone (iPhone 15), 768, 1440, phone and desktop with reduced motion: 0 page or console errors, 0 failed requests,
 no horizontal overflow; the only opacity-0 elements are the cover sheen layers (intended).
