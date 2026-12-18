@@ -77,3 +77,24 @@ NOT DONE, or FAILED IN TEST.
 Causes 2 to 9 and 12 are process faults a script can enforce, and that part exists.
 Cause 1 is the one that matters most and the script did not enforce it. Until the process
 physically stops and waits for the owner's pick, it is not fixed.
+
+## Status update, later on 18 Dec 2026 (after the rebuild)
+
+Checked by `python3 scripts/redesign/selftest.py` (20 of 20 passed) unless marked otherwise.
+
+| Cause | Now |
+|---|---|
+| 1 Claude judges taste | FIXED IN THE SCRIPT: three human gates pass only on words the owner typed, found in the session's own record. A juror, a sub-agent, a hand-written decision file and words typed before the pictures were sent are all refused (self-test cases 4 to 9). Not yet proven on a real redesign. |
+| 2 No pictures first | BUILT: three hero directions, then one hero screen against its reference, each shown to the owner before anything else is built. |
+| 3 Generic rules | FIXED: removed from Books `CLAUDE.md`, the rules file, Wookbook `CLAUDE.md`, `BOOKS.md`, `OWNER-TASTE.md`. Replaced by four standards and a measured-benchmark method. |
+| 4 No single start | FIXED: `design-director` is a router; the rule sits at the top of three repos' `CLAUDE.md`. |
+| 5 Shared skeleton | PARTLY: the spec must name what is rebuilt and the owner is told "restyle" at the gate. The engine itself is unchanged. |
+| 6 Skills only read | SAME AS BEFORE: each must leave a file; the script cannot see whether a skill was really run. |
+| 7 Claims not tied to a build | FIXED: pictures are refused unless the script took them; an edit voids checks and voids the owner's answer. |
+| 8 Hooks silent in multi-repo sessions | FIX SAVED, UNPROVEN: the cloud environment's setup script now installs a user-level hook. It ran correctly by hand in this session; it is unproven until a fresh session starts. |
+| 9 Dropped requests | BUILT (requirements table), unchanged. |
+| 10 Stranded work, huge memory | PARTLY: memory archived and lean. `origin/claude/upbeat-edison-4hgmav` (last commit 7f7a7c5b5, 16 Dec) is still not merged. |
+| 12 Credit burn | BUILT: one critic, three rounds. |
+| 13 Silent conflict calls | BUILT: conflicts go to the owner at the gate. |
+
+What no script fixes: whether the design is beautiful. That is the owner's answer at the gates.

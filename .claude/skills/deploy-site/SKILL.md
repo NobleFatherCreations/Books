@@ -5,6 +5,8 @@ description: Deploy one Noble Father Creations site to Netlify safely, with ever
 
 # Deploy one site (production; there is no draft)
 
+**Redesign lock:** if `design/<slug>-rd/LEDGER.json` exists and is open, run `python3 scripts/redesign/rd.py deploy-ok <slug>` first. If it fails, stop: the owner has not approved that build.
+
 **Approval:** only the owner's words "deploy <site>" approve a deploy, and only for the site named. The homepage only on
 "deploy the homepage". A shared part (menu, counts, catalogue) changing many sites: list them and ask about each by name.
 
