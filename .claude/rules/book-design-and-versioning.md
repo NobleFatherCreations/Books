@@ -15,19 +15,17 @@ paths:
 
 ## Design standard
 
-**Designing a book? Read `docs/design-catalogue/13-html-books-playbook.md` first (binding).** **Designing anything visual? Run the `/design-director` skill** (process in `docs/design-catalogue/PROMPT-MASTER.md`; rules in `07-choosing-and-combining.md`; automated gates in `scripts/design-gates.mjs`). **Choosing a look?** Use `docs/design-catalogue/` (master list of styles, brands, type, colour, motion, navigation, techniques, safety and accessibility, with a selection method). Choose from it by ID, record the choices, and screenshot-review before scaling.
+**PERMANENT DESIGN RULE (owner, 18 Dec 2026): any request to design, redesign, restyle, remake or visually overhaul a site, page or book starts the skill `redesign` (`.claude/skills/redesign/SKILL.md`) and moves only through `scripts/redesign/rd.py`. No page is built before the owner has picked a direction from pictures. No design is called good, done or award-level by anyone but the owner. A reported visual fault uses the fix track of the same skill. There is no house look: old notes that prescribe one are void. Why: `docs/redesign/ROOT-CAUSES.md`.**
 
-Target: press.stripe.com (typography + a title/cover moment per book),
-aeon.co (reading-progress bar, ~60–70 char measure), waitbutwhy.com /
-The Marginalian (a real chapter-index page, a resources hub). Confirm/replace
-these references with the user's own if named later.
+There is no standing look for these sites. Each design comes out of its own subject through the `redesign` skill.
+The catalogue in `docs/design-catalogue/` is a library to choose from (start at `INDEX-FOR-CLAUDE.md`), never a recipe.
 
-Rules: generous whitespace, max 2 fonts with a dramatic scale, one restrained
-accent only, strict 8px spacing grid, subtle micro-interactions (0.2–0.3s
-hover/scroll easing). Iterate in passes — structure, type, space, motion,
-then a self-critique pass ("what would a $100k agency art director cut?").
-Preserve the dark theme, MOVEMENT labels, numbered chapter cards, and THE
-HOUSE tab across every book.
+Floors that hold for every design (these are limits, not a style):
+- Self-contained: no outside requests except the Cloudflare beacon; fonts and art self-hosted; nothing stored in the browser.
+- Readable: AA contrast in every theme, body text 18 px or more on phones, 44 px tap targets, no sideways scroll.
+- Motion answers the reader; reduced motion is respected without stripping the page.
+- Each site's own stance and safety contract (see `BOOKS.md`) outranks any design idea.
+- Book words are frozen. Built output is never edited by hand. Nothing is deployed without the owner's words.
 
 ## Book system architecture
 

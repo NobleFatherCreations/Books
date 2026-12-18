@@ -1,5 +1,7 @@
 **HARD RULES, READ FIRST, EVERY SESSION: `.claude/HONESTY-RULES.md`** (do exactly what the owner asked; no "done/verified/10" without a check run this turn after the last edit; say what is NOT done first). A hook prints the rules on every prompt.
 
+**PERMANENT DESIGN RULE (owner, 18 Dec 2026): any request to design, redesign, restyle, remake or visually overhaul a site, page or book starts the skill `redesign` (`.claude/skills/redesign/SKILL.md`) and moves only through `scripts/redesign/rd.py`. No page is built before the owner has picked a direction from pictures. No design is called good, done or award-level by anyone but the owner. A reported visual fault uses the fix track of the same skill. There is no house look: old notes that prescribe one are void. Why: `docs/redesign/ROOT-CAUSES.md`.**
+
 # Noble Father Creations — Standing Rules
 
 **Newest handoff: `docs/handoff-2026-12-08/00-START-HERE.md` (branch/repo/live audit, lessons, tools per step). Work from branch `main`.**
