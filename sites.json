@@ -10,8 +10,13 @@
     "deploySource": "cli",
     "localSource": "hub/catalogue-redesign.html",
     "localSourceNote": "This is the first verified live deploy of the redesigned 'collected works' hub. A 2026-08-02 review package claimed the catalogue hub redesign was already deployed, but it did NOT byte-match live content at the time -- treat this 2026-08-05 deploy as the true first release.",
-    "version": "v22",
+    "version": "v23",
     "changelog": [
+      {
+        "date": "2026-12-18",
+        "version": "v23",
+        "summary": "Homepage only: the crisis numbers, the look-up words, the page keywords and the Portals slider are removed (the Portals section is now one button to the Portals site). Every book sheet now opens with what it is, the content, the intent and what makes it different, written from counts taken on the live books. The Pattern Decoder joins the shelf with its own sheet and a link to it. Long sheets can be scrolled to the last line on any phone."
+      },
       {
         "date": "2026-12-18",
         "version": "v22",

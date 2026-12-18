@@ -31,7 +31,7 @@ E = lambda s: html.escape(str(s), quote=True)
 TITLES = {"faith": "The Sacred Divide", "children": "Playground Protectors", "feminine": "The Sovereign Divine Feminine",
           "fractal": "The Fractal", "fracture": "The Fracture", "wook": "The Festie Codex", "festival": "The Festie Bible",
           "longafter": "The Long After", "silence": "The Silence", "repair": "The Repair", "atwill": "At Will",
-          "slowtake": "The Slow Take", "loop": "The Loop", "scale": "The Weighing"}
+          "slowtake": "The Slow Take", "loop": "The Loop", "scale": "The Weighing", "playbook": "The Pattern Decoder"}
 FRACTURE_NAMES = re.compile(r"\b(Trump|Musk|Bezos|Gates|Zuckerberg|Buffett|Dimon|Fink|Thiel|Soros|Koch|Murdoch|Obama|Biden|Clinton|Epstein)\b")
 
 
@@ -93,10 +93,10 @@ def main():
             for k in ("statement", "forWhom", "inside", "quote", "shelfLine", "readHref", "sections"):
                 if k in fc.get(b["slug"], {}):
                     b[k] = fc[b["slug"]][k]
-        print(f"book copy: {sum(1 for b in books if b['slug'] in fc)} of 14 books from {final.relative_to(ROOT)}")
+        print(f"book copy: {sum(1 for b in books if b['slug'] in fc)} of 15 entries from {final.relative_to(ROOT)}")
     else:
         print("book copy: docs/hub-redesign/BOOK-COPY.json not found; data.json placeholders used")
-    assert len(books) == 14, f"{len(books)} books in data.json, expected 14"
+    assert len(books) == 15, f"{len(books)} books in data.json, expected 15"
     for b in books:   # rule 7: titles exactly as the books have them
         assert TITLES[b["slug"]] == b["title"], f"title mismatch for {b['slug']}: {b['title']!r}"
     fr = next(b for b in books if b["slug"] == "fracture")

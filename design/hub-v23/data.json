@@ -58,6 +58,18 @@
  ],
  "books": [
   {
+   "slug": "playbook",
+   "group": "close",
+   "title": "The Pattern Decoder",
+   "statement": "",
+   "forWhom": "",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "Put a name to what is happening.",
+   "readHref": "/playbook",
+   "crop": 1
+  },
+  {
    "slug": "feminine",
    "group": "close",
    "title": "The Sovereign Divine Feminine",

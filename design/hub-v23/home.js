@@ -65,7 +65,7 @@ function setGroup(g,fromUser){
   allBtn.classList.toggle('on',!!g);
   books.forEach(b=>{b.hidden=!!g&&b.dataset.group!==g});
   shelf.style.scrollSnapType='none';shelf.scrollLeft=0;void shelf.offsetWidth;shelf.style.scrollSnapType=''; /* the rail always restarts at the first book */
-  const n=visibleSlugs().length;status.textContent=g?`Showing ${n} of fourteen books.`:'Showing all fourteen books.';
+  const n=visibleSlugs().length;status.textContent=g?`Showing ${n} of fifteen guides.`:'Showing all fifteen guides.';
   if(!reduce.matches){ /* FLIP: survivors glide, arrivals rise in */
     books.forEach(b=>{if(b.hidden)return;const a=before.get(b),r=b.getBoundingClientRect();
       if(a){const dx=a.left-r.left,dy=a.top-r.top;if(dx||dy)b.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:'none'}],{duration:420,easing:SPRING,composite:'replace'})}
