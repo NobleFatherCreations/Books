@@ -142,7 +142,7 @@ ROWS = {
         ("*.html", "Leave", "has", "Long After: Leave"),
     ],
     "hub": [
-        ("catalogue-redesign.html", "88788", "has", "Fix pass C item 6"),
+        ("catalogue-redesign.html", "88788", "none", "Owner 2026-12-18 (supersedes Fix pass C item 6): crisis numbers removed from the homepage footer"),
         ("about.html", "88788", "has", "Fix pass C item 6"),
         ("about.html", "How these books were made", "has", "Fix pass C item 17"),
         ("about.html", "dapperdadnfc@gmail.com", "has", "PRO-AUDIT: About contact"),
