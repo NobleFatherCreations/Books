@@ -215,8 +215,6 @@ In the US, the first page in order is [You looked it up](ch:you-looked-it-up).
 
 ## Sources
 
-- Cloudflare, *Privacy-first web analytics* (how Web Analytics counts visits without cookies). https://blog.cloudflare.com/privacy-first-web-analytics
-- Cloudflare, *About Web Analytics* (developer documentation). https://developers.cloudflare.com/web-analytics/about/
 
 === outside-the-us
 title: Outside the US

@@ -50,11 +50,11 @@ M = [
     ('You can change your mind at any point and nothing is lost, because nothing is being kept.</p>',
      'You can change your mind at any point and nothing is lost.</p>', 1),
 ]
-PRIVACY_LINE = ('There is no account, no paywall, and no cookies. The site keeps an anonymous count of visits, '
-                'and it remembers your place only on this device — you can switch that off from the menu.')
+PRIVACY_LINE = ('There is no account, no paywall, no cookies and no analytics. '
+                'It remembers your place only on this device — you can switch that off from the menu.')
 M = [(o, n.replace('PRIVACY_LINE', PRIVACY_LINE), c) for o, n, c in M]
 BEACON = re.compile(r"<!-- Cloudflare Web Analytics -->.*?<!-- End Cloudflare Web Analytics -->", re.S)
-assert len(BEACON.findall(s)) == 1  # kept on purpose
+s = BEACON.sub('', s)  # owner order 2026-12-18: no tracking of any kind
 
 # Section saver: remembers the last page on this device and offers it back on a bare
 # arrival. localStorage only, wrapped in try/catch; switchable off from the sidebar.
@@ -190,8 +190,8 @@ w[k] = PRIVACY_LINE; log.append('walk.welcome: privacy line rewritten')
 for sl in V8['guide']['slides']:
     for j, b in enumerate(sl.get('body', [])):
         if '<b>It will not measure you.</b>' in b:
-            sl['body'][j] = ('<b>It will not profile you.</b> No accounts, no cookies, no advertising, no personal data. '
-                             'The only measurement is an anonymous count of visits. Your place is remembered only on your own '
+            sl['body'][j] = ('<b>It will not profile you.</b> No accounts, no cookies, no advertising, no analytics, no personal data. '
+                             'Nothing is measured. Your place is remembered only on your own '
                              'device, and one tap in the menu turns that off.'); log.append('V8 guide: measure-you bullet rewritten')
         if 'Nothing is stored, so there is no progress to lose' in b:
             sl['body'][j] = b.replace('Nothing is stored, so there is no progress to lose and no reason to return except that you want to.',
@@ -217,9 +217,9 @@ D = deep_replace(D, 'Close the tab. Nothing is owed and nothing is tracked.', 'C
 V3 = deep_replace(V3, 'zero data sale — the file cannot even see you, so there is nothing to sell.',
                   'zero data sale — there is no personal data to sell.', 'about.who')
 V3 = deep_replace(V3, 'The file carries no tracking, no accounts, no messaging, and no way to know who reads it, of any age.',
-                  'The file carries no accounts, no messaging, and no personal data; the only measurement is an anonymous count of visits that does not identify who reads it, of any age.', 'about.audit')
+                  'The file carries no accounts, no messaging, and no personal data; there is no analytics and nothing that identifies who reads it, of any age.', 'about.audit')
 V3 = deep_replace(V3, 'Reader-level measurement is renounced permanently and in writing: no analytics, no tracking, no storage, no exceptions. The people who most need this file are people who cannot afford to be seen reading it, and their safety outranks the project\'s curiosity forever.',
-                  'Reader-level measurement stops at an anonymous count of visits: no cookies, no profiles, no personal data. The people who most need this file are people who cannot afford to be seen reading it, and their safety outranks the project\'s curiosity.', 'about.theory')
+                  'Reader-level measurement is renounced: no analytics, no cookies, no profiles, no personal data. The people who most need this file are people who cannot afford to be seen reading it, and their safety outranks the project\'s curiosity.', 'about.theory')
 for n, d in (('CODEX_DATA', D), ('CODEX_V3', V3), ('CODEX_V8', V8)):
     spans[n] = spans[n][:2] + (d,) + spans[n][3:]
 REL = {r['id']: r for r in D['religions']}; TAC = {t['name']: t for t in D['tactics']}
@@ -389,6 +389,6 @@ for c in chunks:
 out_s = ''.join(res)
 for bad in ('Coercive Control Codex', 'Coercive Control <span', 'Your file', 'your file', 'Got it', '25-list', 'No analytics, no tracking', 'Nothing here is tracked'):
     assert bad not in out_s, bad
-assert out_s.count('cloudflareinsights') == 1 and out_s.count('id="sd-place-js"') == 1
+assert out_s.count('cloudflareinsights') == 0 and out_s.count('id="sd-place-js"') == 1
 open(out, 'w', encoding='utf-8').write(out_s)
 print('\n'.join(log)); print(f'wrote {out} ({len(out_s.encode())} bytes)')

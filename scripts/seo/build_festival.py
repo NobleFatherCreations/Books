@@ -46,7 +46,7 @@ NOTICE_HTML = f"""<section id="notice" style="max-width:44rem;margin:48px auto 1
 <p style="margin:0 0 12px">Twenty-one field guides for awareness and harm reduction, written by festies, for festies. They are not medical, legal or mental-health advice, and they diagnose no one. Scenarios are illustrative, not accounts of real, identifiable people. In immediate danger, contact emergency services; in crisis, call or text 988.</p>
 <p style="margin:0 0 12px">Every guide and scenario also has its own page: <a href="/festival/contents" style="color:#E8C879">read them guide by guide</a>. Corrections and feedback: <a href="mailto:{CONTACT}" style="color:#E8C879">{CONTACT}</a>.</p>
 <p style="margin:0 0 12px">{S.AI_LINE.replace("These books were", "These guides were").replace('<a href="/about">', '<a href="/about" style="color:#E8C879">')} {S.REVIEW_LINE}</p>
-<p style="margin:0 0 12px">Privacy facts: no ads, no cookies, no accounts, nothing you read is stored. The only thing counted is an anonymous page visit (Cloudflare Web Analytics).</p>
+<p style="margin:0 0 12px">Privacy facts: no ads, no cookies, no accounts, no analytics, and nothing you read is stored.</p>
 <h3 style="font-size:1rem;margin:16px 0 8px;color:inherit">Terms and who coined them</h3>
 <ul style="margin:0 0 12px;padding-left:1.2em">
 <li>Love bombing: traced to 1970s cult recruiting; described by Margaret Singer, <i>Cults in Our Midst</i> (1995).</li>

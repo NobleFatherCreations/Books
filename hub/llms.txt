@@ -299,6 +299,7 @@ Every book below has a contents page and one plain HTML page per chapter, so you
 
 ## The Long After: chapters
 
+- [Sources](https://noblefathercreations.com/longafter/sources): Every source cited in The Long After, 262 in all, with links and the chapters that use each one.
 - [Where are you right now?](https://noblefathercreations.com/longafter/where-are-you-right-now): You don’t have to read this book in order. Nothing is stored, and tomorrow you can come back and pick a different line.
 - [If you’re not safe right now](https://noblefathercreations.com/longafter/if-youre-not-safe-right-now): If you are in danger now, call your emergency number. A domestic abuse helpline can talk you through what to do next, free and in confidence.
 - [How to use this book, and what it is not](https://noblefathercreations.com/longafter/how-to-use-this-book): Left, and it didn’t stop? Then this book is for you. It’s a post-separation abuse book, which means it’s about the part after you leave.

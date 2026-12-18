@@ -194,7 +194,7 @@ short: The Silence is free help for abused men in the US: men controlled, fright
 - Every chapter stands on its own. [Where are you right now?](ch:where-are-you-right-now) sends you to the right one.
 - Each chapter opens with a two-minute version and ends with one small step.
 - Every legal line names its place. This is general information, not legal advice.
-- An anonymous counter tallies visits. The book keeps no record of what you read.
+- No analytics, no cookies, no accounts. The book keeps no record of what you read.
 :::
 
 "This isn't for men like me." Plenty of men think that on the first page. He's bigger than his wife. His partner is a man. There are no bruises. He's 70, or 17. He isn't sure he hasn't done something wrong too. If any of that is you, keep reading. The book was written with you in mind.
@@ -277,7 +277,7 @@ It's there so you can answer honestly, and so an accusation can be met with some
 
 ## Does the book keep track of me?
 
-An anonymous counter, Cloudflare Web Analytics, tallies page visits. Cloudflare says it doesn't use cookies or other stored data on your device for this, and doesn't fingerprint visitors. The book itself has no accounts and no ads, keeps no record of what you read, and stores nothing on your device.
+No. The book has no accounts, no ads, no analytics and no cookies, keeps no record of what you read, and stores nothing on your device. The company that hosts the site keeps ordinary server records of requests, as any web host does; the book itself runs no analytics.
 
 **The Leave button** at the top wipes the page and swaps in a blank one, so pressing Back won't bring that page up again. Pressing Escape twice does the same. Earlier pages of this site can still be in your browser's history.
 
@@ -309,7 +309,6 @@ To start from the beginning, read [Nobody asked, and you noticed](ch:nobody-aske
 
 ## Sources
 
-- Cloudflare, *Web Analytics*. https://www.cloudflare.com/web-analytics/
 - Google, *Browse in Incognito mode*. Google Chrome Help. https://support.google.com/chrome/answer/95464
 
 === outside-the-us

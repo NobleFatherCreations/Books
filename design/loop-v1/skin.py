@@ -679,7 +679,7 @@ def index_html():
             'no saved place, nothing stored on your device.</p></div></div>\n<main id="text">'
             f'<div class="safe" role="note" aria-label="If it’s urgent">{safe}</div>'
             f'<section class="sec" aria-labelledby="st-h"><h2 id="st-h">Start here</h2>'
-            '<p class="lede">No account and nothing to sign up for. The site counts visits anonymously; the book keeps no '
+            '<p class="lede">No account and nothing to sign up for. The site runs no analytics; the book keeps no '
             'record of what you read.</p>'
             f'<ul class="where">{start_list}</ul></section>'
             f'<section class="sec" aria-labelledby="s-h"><h2 id="s-h">Search</h2><p class="lede">Type it the way you’d say it. Nothing you type leaves this page.</p>'

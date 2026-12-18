@@ -242,7 +242,7 @@ Every chapter lists its sources. Where experts disagree, the chapter says so. Wh
 [What this book might have wrong](ch:what-this-book-might-have-wrong) collects the weak spots in one place, and [Every source in this book](ch:all-sources) lists all of them together.
 
 ## Is it private?
-Nothing you do here is saved on your device. There are no ads, no cookies and no account. One anonymous visit counter (Cloudflare Web Analytics) counts how many times pages are opened; it sets no cookie and records nothing about you. Nothing else is loaded from anywhere else.
+Nothing you do here is saved on your device. There are no ads, no cookies and no account. The site runs no analytics, and nothing is loaded from anywhere else. The company that hosts it keeps ordinary server records of requests, as any web host does.
 
 The **Leave** button at the top clears the page instantly. If someone might check your phone, a private window helps, and [Surveillance and technology](ch:surveillance-and-technology) explains the rest.
 

@@ -19,7 +19,7 @@ root-relative. Root-relative breaks because this book is proxied at
 /wook through the hub: a `/audio/x.mp3` path resolves against
 noblefathercreations.com, which has no /audio -- confirmed already broken
 The Casting twice (see instruments/music/README.md). So every src here is
-`https://wook-in-sheeps-clothing.netlify.app/audio/<slug>.mp3`.
+`https://noblefathercreations.com/wook/audio/<slug>.mp3`.
 
 Uses the *native* <audio controls> element rather than a custom player:
 no JS to break, keyboard/screen-reader accessible for free, robust on a
@@ -51,7 +51,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WOOK = ROOT / "library/wook/index.html"
-AUDIO_BASE = "https://wook-in-sheeps-clothing.netlify.app/audio/"
+AUDIO_BASE = "https://noblefathercreations.com/wook/audio/"
 
 # domain in the org's existing link -> [(audio filename, song title, blurb), ...]
 # in display order. Every song, past and new -- see "Idempotent" above.

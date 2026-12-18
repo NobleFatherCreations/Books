@@ -410,7 +410,7 @@ short: At Will is a free workplace rights guide for US workers. It names the tac
 - Each one opens with a two-minute version and ends with one small step.
 - Every legal line names its place (federal law or a state), and its source is listed at the bottom.
 - It's general information, not legal advice.
-- An anonymous counter tallies visits. The book keeps no record of what you read and has no accounts.
+- No analytics, no cookies, no accounts. The book keeps no record of what you read.
 :::
 
 You probably didn't arrive at chapter one. You arrived from a search, at a bad moment, maybe on a phone with a cracked corner and a break that ends in eleven minutes. The book is built for that.
@@ -488,7 +488,7 @@ When you need a lawyer and can't pay one, [Legal advice with no money](ch:legal-
 
 ## Does the book keep track of me?
 
-An anonymous counter, Cloudflare Web Analytics, tallies page visits. Cloudflare says it doesn't use cookies or other stored data on your device for this, and doesn't fingerprint visitors. The book itself has no accounts and no ads, keeps no record of what you read, and saves nothing on your device.
+No. The book has no accounts, no ads, no analytics and no cookies, keeps no record of what you read, and saves nothing on your device. The company that hosts the site keeps ordinary server records of requests, as any web host does; the book itself runs no analytics.
 
 The **Leave** button at the top blanks the page at once, and so does pressing Esc twice on a keyboard. Neither one erases your browser history.
 
@@ -522,4 +522,3 @@ To start at the beginning, read [Most of your waking life happens here](ch:most-
 - Henry L. Roediger III and Jeffrey D. Karpicke, *Test-enhanced learning: Taking memory tests improves long-term retention* (2006). Psychological Science 17(3), 249-255. https://pubmed.ncbi.nlm.nih.gov/16507066/
 - Peter M. Gollwitzer, *Goal achievement: The role of intentions* (1993). European Review of Social Psychology 4, 141-185. University of Konstanz repository. https://kops.uni-konstanz.de/entities/publication/f2d833d5-63af-473b-9b0b-73c58e9f00c7
 - Peter M. Gollwitzer, *Implementation intentions: Strong effects of simple plans* (1999). American Psychologist 54, 493-503. https://www.socmot.uni-konstanz.de/sites/default/files/99_Gollwitzer_Implementation_Intentions.pdf
-- Cloudflare, *Web Analytics*. https://www.cloudflare.com/web-analytics/
