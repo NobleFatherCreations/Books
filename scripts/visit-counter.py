@@ -68,9 +68,13 @@ def insert_before_body(text, block):
 BEACON_RE = re.compile(r"[ \t]*<script\b[^>]*cloudflareinsights[^>]*>\s*</script>[ \t]*\n?", re.I)
 
 
+MARKER_RE = re.compile(r"[ \t]*<!--\s*Cloudflare Web Analytics\s*-->\s*<!--\s*End Cloudflare Web Analytics\s*-->[ \t]*\n?", re.I)
+
+
 def apply(text, is_home):
     text = COUNTER_RE.sub("", text)
-    return BEACON_RE.sub("", text)
+    text = BEACON_RE.sub("", text)
+    return MARKER_RE.sub("", text)    # the empty marker pair the old injector left behind
 
 
 def main(argv):

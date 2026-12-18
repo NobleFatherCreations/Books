@@ -52,4 +52,4 @@ save("search-stop.js", js_block("const SEARCH_STOP=", "function searchTokens"))
 s = html.rfind("<style", 0, html.index('id="nf-chrome"'))
 e = html.index("</script>", html.index('id="nf-chrome-js"')) + len("</script>")
 save("house.html", html[s:e])
-save("beacon.html", re.search(r"<script defer type='module' src='https://static\.cloudflareinsights\.com[^>]*></script>", html).group(0))
+save("beacon.html", "")  # owner order 2026-12-18: no tracking of any kind; the beacon file is deliberately empty

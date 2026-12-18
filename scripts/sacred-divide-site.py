@@ -76,10 +76,8 @@ def pdf_href(rid):
 EXT = arg('--ext', '.html')
 OUT = arg('--out', OUT)
 LIVE = '--live' in sys.argv[1:]
-# The owner's standing decision for the live site (sites.json, 2026-09-27): keep Cloudflare's
-# anonymous visit counter and state it plainly. Added to the live build only, never to previews.
-BEACON = ('<script defer type="module" src="https://static.cloudflareinsights.com/beacon.min.js" '
-          'data-cf-beacon=\'{"token": "c8d1aea530814aea8c7a92baa2accef3"}\'></script>')
+# Owner order 2026-12-18: no tracking of any kind. No beacon is ever added, live or preview.
+BEACON = ''
 VERSION, RELEASED = 'v5', '2026-10-27'
 # the earlier single-page codex, published alongside as the reference edition (live: <base>codex)
 CODEX_HREF = f'{BASE}codex{EXT}' if LIVE else '../sacred-divide-v4-factchecked.html'
@@ -1108,9 +1106,7 @@ RELEASES = [   # newest first: (version, date, one-line plain-language entries)
 def index_page():
     total = sum(len(m) for _, _, m in FAMILIES)
     updates = ''.join(f'<span class="ver">{v} \u2014 {d}</span><ul>' + ''.join(f'<li>{e(u)}</li>' for u in us) + '</ul>' for v, d, us in RELEASES)
-    privacy = ('This site keeps an anonymous visit count (Cloudflare Web Analytics, which sets no cookies). '
-               'Nothing you read, compare or print is stored, and no page asks who you are.') if LIVE else \
-              'Preview build: no visit counter. The live build adds only an anonymous visit count.'
+    privacy = 'This site has no ads and no analytics, and sets no cookies. Nothing you read, compare or print is stored, and no page asks who you are.'
     body = f'''<header class="home-bar"><a class="brand" href="{home()}">The Sacred Divide</a>
 <a class="qx" href="https://www.google.com/search?q=weather" rel="noreferrer" data-quick-exit title="Leaves this page at once (or press Escape twice)">Quick exit</a></header>
 <main id="main">
