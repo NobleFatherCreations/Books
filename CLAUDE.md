@@ -105,11 +105,7 @@ Every book is: no dependencies, no external requests, no storage, fully
 offline-capable — including THE HOUSE nav tab. Never add a CDN `<script>` or
 `<link>` tag. Always inline:
 
-**The ONE sanctioned exception** (author-approved 2026-09-17, permanent): the
-Cloudflare Web Analytics beacon (`static.cloudflareinsights.com/beacon.min.js`)
-must be on EVERY deployed page, with one shared token (owner, 2026-11-20). `python3 scripts/visit-counter.py --all` adds it wherever it is missing; run it after any build that rewrites pages. The visit counter goes on the homepage ONLY.
-It stays. Don't remove it, don't flag it in an audit. Nothing else gets added
-to that list without an explicit yes.
+**No tracking of any kind** (owner order 2026-12-18, verbatim: "We are removing anything that tracks things so that I can say my website and guides have 100% no ads tracking or anything of any kind."). This REPLACES the old Cloudflare-beacon exception (2026-09-17 / 2026-11-20) and the homepage visit counter (`/api/visits`, deleted). No analytics, beacons, pixels, counters, or third-party requests on any page. `python3 scripts/visit-counter.py --all` now REMOVES the beacon and counter wherever found; `release-check.py` fails any page that still has them; `live-status.py` flags a live beacon as a problem. Pages built before this date still carry the beacon until their site is rebuilt and redeployed.
 
 **This applies to images too, and it is a routing requirement, not just a
 purity one.** Every project is proxied onto `noblefathercreations.com` at a

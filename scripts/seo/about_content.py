@@ -80,7 +80,7 @@ def plain_summary():
             "loyalty against him, he wrote his way through it, and the writing became fourteen free books and the Pattern "
             "Decoder (335 manipulation and control tactics in plain words), built every day for almost two years. "
             "He is not a therapist or lawyer; where research exists he names it, and where he speaks from his own life or "
-            "faith he says so. Everything is free: no sign-up, no ads, no tracking beyond a single anonymous visit count. A feedback box on the homepage keeps what people choose to send.")
+            "faith he says so. Everything is free: no sign-up, no ads, no tracking of any kind. A feedback box on the homepage keeps what people choose to send.")
 
 
 if __name__ == "__main__":

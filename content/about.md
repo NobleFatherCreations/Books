@@ -181,7 +181,7 @@ Noble Father Creations is just me, Shae Stovell, for now. It isn't a company or 
 I'm not a therapist, a doctor or a lawyer. These books are not therapy, legal advice or a substitute for professional help. They're a map. Formal reviews have been submitted and are pending. If you're a professional and you'd take a look, I'd be grateful, and I'll credit you if you want to be named.
 
 ### Using these books
-Every book is free to share under CC BY-NC-ND 4.0. You can print it, link it, and hand it out in a class, a clinic or a support group, as long as you credit me, don't sell it and don't change it. There's one anonymous visit counter, with no cookies, no accounts and no tracking of you.
+Every book is free to share under CC BY-NC-ND 4.0. You can print it, link it, and hand it out in a class, a clinic or a support group, as long as you credit me, don't sell it and don't change it. There are no ads, no cookies, no accounts and no tracking of any kind.
 
 ### Found a mistake?
 The story is mine. The faith is mine. The voice, and every choice about what these books say, is mine. If you find a mistake, that's mine too. Write to dapperdadnfc@gmail.com or use the feedback box on the homepage, and I'll fix it.

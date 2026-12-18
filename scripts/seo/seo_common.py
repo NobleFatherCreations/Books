@@ -275,8 +275,9 @@ def house_parts(book_html):
 
 
 def beacon(book_html):
-    m = re.search(r"<script[^>]*cloudflareinsights[^>]*></script>", book_html)
-    return m.group(0) if m else ""
+    # Owner order 2026-12-18: no tracking of any kind. Pages no longer carry the Cloudflare beacon,
+    # so this always returns nothing (callers keep working; nothing is copied forward).
+    return ""
 
 
 _CHARS = {}

@@ -1,0 +1,373 @@
+{
+ "_note": "Homepage v23 copy and facts. Edit here, then run sites.json hub.buildCommand. Titles must match the books exactly (homepage rule 7); no living person named in The Fracture's copy (rule 6).",
+ "hero": {
+  "h1": [
+   "For the moment",
+   "you start to wonder."
+  ],
+  "lede": "Field guides on manipulation and control, written plainly by Shae Stovell. Free to read, nothing to sign up for.",
+  "cta": {
+   "label": "Find your book",
+   "href": "#library"
+  },
+  "index": [
+   {
+    "label": "About",
+    "href": "/about"
+   },
+   {
+    "label": "Sources",
+    "href": "/sources"
+   },
+   {
+    "label": "The Portals",
+    "href": "#portals"
+   },
+   {
+    "label": "NFC guide",
+    "href": "/nfc/"
+   },
+   {
+    "label": "Free tools",
+    "href": "#tools"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "id": "close",
+   "q": "Someone close to me",
+   "why": "A partner, an ex, a friend, a family member."
+  },
+  {
+   "id": "work",
+   "q": "Work, money and family",
+   "why": "Bosses, money, children, ageing parents."
+  },
+  {
+   "id": "screens",
+   "q": "Screens and judgement",
+   "why": "Your feed, and the people you size up."
+  },
+  {
+   "id": "festival",
+   "q": "Festivals",
+   "why": "For the field, at night."
+  },
+  {
+   "id": "big",
+   "q": "The bigger picture",
+   "why": "Three longer books on one pattern running through relationships, institutions and belief."
+  }
+ ],
+ "books": [
+  {
+   "slug": "feminine",
+   "group": "close",
+   "title": "The Sovereign Divine Feminine",
+   "statement": "Forty-two entries, each taking apart one manipulation tactic: what it sounds like, what it is doing to you, and a counter-move you can say out loud. If today is the worst day, start with the 30-minute rescue.",
+   "forWhom": "For women who sense something is off in a relationship, family, workplace or community.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "A field guide for women",
+   "readHref": "/feminine",
+   "crop": 1
+  },
+  {
+   "slug": "longafter",
+   "group": "close",
+   "title": "The Long After",
+   "statement": "Most advice stops at the door; this book starts after you leave. Find your exact situation (custody, the courts, a smear campaign, money, a phone you think is tracked) and get a plain answer, a safety plan and a 30-day checklist.",
+   "forWhom": "For anyone who has left, or is leaving, an abusive partner and finds it is not over.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "What happens once you've left",
+   "readHref": "/longafter",
+   "crop": 1
+  },
+  {
+   "slug": "silence",
+   "group": "close",
+   "title": "The Silence",
+   "statement": "Written for men in abusive or controlling relationships, and for fathers cut off from their kids. It has a four-question test, a plain account of coercive control and where US law stands, and a map of where real help exists.",
+   "forWhom": "For men who wonder whether what is happening at home is abuse, and the people who love them.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "For men nobody thought to ask",
+   "readHref": "/silence",
+   "crop": 1
+  },
+  {
+   "slug": "repair",
+   "group": "close",
+   "title": "The Repair",
+   "statement": "It will not call you a monster, and it will not let you off. You get an honest inventory of what you did and what it cost them, tools for the urge and for the slip, and a clear read on when contact or amends would do more harm.",
+   "forWhom": "For people who have hurt someone they love and are ready to look at it plainly.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "If you were the one who hurt someone",
+   "readHref": "/repair",
+   "crop": 1
+  },
+  {
+   "slug": "atwill",
+   "group": "work",
+   "title": "At Will",
+   "statement": "A four-step test tells you whether it is a bad job or something worse, then gives your rights by state in plain words. Each entry takes one real situation, from a performance plan to retaliation, and says what to write down, who to call and what to do next.",
+   "forWhom": "For US workers who feel something is wrong at work and can't tell what.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "The coercive workplace",
+   "readHref": "/atwill",
+   "crop": 1
+  },
+  {
+   "slug": "slowtake",
+   "group": "work",
+   "title": "The Slow Take",
+   "statement": "It starts with the hour that matters: what to do right now if a parent is being scammed. Then what to say, who to call, how guardianship and adult protective services work, and how to help without taking over.",
+   "forWhom": "For sons and daughters who suspect something is happening to a parent's money.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "Coercion in later life, for the adult child",
+   "readHref": "/slowtake",
+   "crop": 1
+  },
+  {
+   "slug": "children",
+   "group": "work",
+   "title": "Playground Protectors",
+   "statement": "Twenty-eight missions in kid language, each ending in Power-Ups: exactly what to say and do. Meet the Blame Game, the Guilt Gripper and the Internet Ghost before the playground does, with notes for parents and teachers.",
+   "forWhom": "For children 5+ reading with a grown-up, and the parents and teachers beside them.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "Shaela's guide for brave kids",
+   "readHref": "/children",
+   "crop": 1.04
+  },
+  {
+   "slug": "loop",
+   "group": "screens",
+   "title": "The Loop",
+   "statement": "Your feed is built to hold you, and this book shows how, in words anyone can follow. Every entry ends on something you can change: notifications, subscriptions, privacy.",
+   "forWhom": "For anyone who wonders why they can't stop checking, and parents wondering the same about their kids.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "The machine that learns you",
+   "readHref": "/loop",
+   "crop": 1
+  },
+  {
+   "slug": "scale",
+   "group": "screens",
+   "title": "The Weighing",
+   "statement": "A book about judging fairly: telling control from ordinary conflict, and checking your own read first. Each entry gives you a test to run on paper, even on yourself, and the last entries cover trusting again.",
+   "forWhom": "For anyone who has been hurt, or told they were overreacting, and wants to judge fairly this time.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "How to be right about people",
+   "readHref": "/scale",
+   "crop": 1
+  },
+  {
+   "slug": "wook",
+   "group": "festival",
+   "title": "The Festie Codex",
+   "statement": "It is as much about the people who prey on the scene as about the substances. You learn how manipulators get your yes, then get harm reduction, consent, drug checking, aftercare and help for the long comedown.",
+   "forWhom": "For festival and rave-goers, first-timers and veterans, and the friends who look out for them.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "Spotting wooks in sheep's clothing",
+   "readHref": "/wook",
+   "crop": 1.03
+  },
+  {
+   "slug": "festival",
+   "group": "festival",
+   "title": "The Festie Bible",
+   "statement": "Twenty-one guides, one for each person at the gate: first-timers, sober attendees, artists, vendors, crew and more. Across them are 270 real scenarios, the tells to look for, and what to say when it happens.",
+   "forWhom": "For anyone going to a festival, or working one.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "Twenty-one guides for the festival world",
+   "readHref": "/festival",
+   "crop": 1.1
+  },
+  {
+   "slug": "fractal",
+   "group": "big",
+   "title": "The Fractal",
+   "statement": "One manipulation cycle, followed through religion, politics, healthcare, housing and more. The same stages and thirty techniques turn up in a different costume each time, and a mirror entry shows where the pattern turns up in you.",
+   "forWhom": "For readers who keep noticing the same shape in different places.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "One pattern, eight stages, thirty techniques",
+   "readHref": "/fractal",
+   "crop": 1
+  },
+  {
+   "slug": "fracture",
+   "group": "big",
+   "title": "The Fracture",
+   "statement": "Roughly $50 trillion followed over 43 years, with 195 sources you can check yourself. It shows who received it, the 30 pipelines and six loops that keep it going, and what changes at every scale.",
+   "forWhom": "For readers who want the numbers and sources behind the feeling that the game is rigged.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "The pattern at work in real lives",
+   "readHref": "/fracture",
+   "crop": 1
+  },
+  {
+   "slug": "faith",
+   "group": "big",
+   "title": "The Sacred Divide",
+   "statement": "Thirty-four traditions held to one standard, every claim sourced. It honors belief and still asks the hard questions about control, so you can go straight to the tradition that matters to you, from Buddhism to Scientology.",
+   "forWhom": "For believers, ex-believers and the curious who want a fair look at power inside faith.",
+   "inside": [],
+   "quote": "",
+   "shelfLine": "Honor the faith, name the machinery",
+   "readHref": "/faith",
+   "crop": 1
+  }
+ ],
+ "lookups": [
+  {
+   "label": "Narcissistic abuse",
+   "href": "/topics#narcissistic-abuse-cycle"
+  },
+  {
+   "label": "Gaslighting",
+   "href": "/playbook/gaslighting"
+  },
+  {
+   "label": "Love bombing",
+   "href": "/playbook/love-bombing"
+  },
+  {
+   "label": "Trauma bonding",
+   "href": "/playbook/trauma-bonding"
+  },
+  {
+   "label": "Coercive control",
+   "href": "/topics#coercive-control"
+  },
+  {
+   "label": "Silent treatment",
+   "href": "/playbook/withholding-silent-treatment"
+  },
+  {
+   "label": "DARVO",
+   "href": "/playbook/darvo"
+  },
+  {
+   "label": "Triangulation",
+   "href": "/playbook/triangulation"
+  },
+  {
+   "label": "Hoovering",
+   "href": "/playbook/hoovering-relief-bait"
+  },
+  {
+   "label": "Future faking",
+   "href": "/playbook/future-faking"
+  },
+  {
+   "label": "Stonewalling",
+   "href": "/playbook/stonewalling"
+  },
+  {
+   "label": "Isolation",
+   "href": "/playbook/isolation"
+  },
+  {
+   "label": "Financial control",
+   "href": "/playbook/financial-control"
+  },
+  {
+   "label": "Emotional abuse",
+   "href": "/topics#emotional-abuse"
+  },
+  {
+   "label": "Cycle of abuse",
+   "href": "/topics#cycle-of-abuse"
+  },
+  {
+   "label": "Spiritual abuse",
+   "href": "/topics#spiritual-abuse"
+  },
+  {
+   "label": "Workplace gaslighting",
+   "href": "/topics#workplace-gaslighting"
+  },
+  {
+   "label": "Medical gaslighting",
+   "href": "/topics#medical-gaslighting"
+  }
+ ],
+ "tools": [
+  {
+   "href": "/playbook",
+   "img": "playbook-480.webp",
+   "title": "The Pattern Decoder",
+   "text": "335 tactics in plain words: what each looks like, what it isn't, and a safe next step."
+  },
+  {
+   "href": "/shadowroot",
+   "img": "shadowroot-480.webp",
+   "title": "The Root",
+   "text": "A shadow-work practice in eighteen guided steps. Three minutes or an evening."
+  }
+ ],
+ "portals": {
+  "names": [
+   "Firmament",
+   "Bushido",
+   "Paradox",
+   "The Unwritten",
+   "Starseed",
+   "Evolution"
+  ],
+  "brand": "Worn in the light. Alive in the dark.",
+  "copy": "Hand-poured resin pendants with a strontium glow. Strontium drinks in light and gives it back in the dark, so press and hold to charge a pendant, then let go. Every photo shows the real glow."
+ },
+ "nfc": {
+  "title": "How to Program NFC Tags",
+  "text": "139 recipes for iPhone and Android: songs, messages, business cards and treasure hunts.",
+  "img": "nfc-guide-640.webp",
+  "alt": "A figure in a black hat and bow tie holds a glowing network of light between open hands."
+ },
+ "support": [
+  {
+   "label": "Venmo @NobleFather",
+   "href": "https://venmo.com/u/NobleFather"
+  },
+  {
+   "label": "Cash App $ShaeStovell",
+   "href": "https://cash.app/$ShaeStovell"
+  },
+  {
+   "label": "Send a note",
+   "href": "#feedback"
+  }
+ ],
+ "social": [
+  {
+   "label": "Instagram",
+   "href": "https://www.instagram.com/dapperdad_nfc/"
+  },
+  {
+   "label": "Threads",
+   "href": "https://www.threads.net/@dapperdad_nfc"
+  },
+  {
+   "label": "TikTok",
+   "href": "https://www.tiktok.com/@noblefathercreatorsource"
+  },
+  {
+   "label": "Facebook",
+   "href": "https://www.facebook.com/share/17yiyiuK6P/"
+  }
+ ],
+ "email": "dapperdadnfc@gmail.com",
+ "_copyNote": "statement/forWhom/inside/quote/shelfLine/readHref are PLACEHOLDERS from the v3 copy. build_home.py overrides them per book from docs/hub-redesign/BOOK-COPY.json when that file exists (owner order 2026-12-18; the copy is written by the coordinator, not here)."
+}

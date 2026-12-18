@@ -1,340 +1,172 @@
 #!/usr/bin/env python3
-"""Homepage v18 "The Press" (owner, 2026-11-21). Replaces build_hub.py, which reshaped the old v17 page.
+"""Homepage v23 (owner direction 2026-12-17/18: Apple-style minimal, bespoke "gentleman" motion). Replaces the v18 builder.
 
-Sources (edit these, never the output):
-  design/hub-v18/data.json   books, shelves, situations, tools, songs, Portals, links
-  design/hub-v18/home.css    styles (tokens in docs/hub-redesign/DESIGN-STATE.md)
-  design/hub-v18/home.js     behaviour
-  design/hub-v18/img/        Portals photos, the NFC guide picture
-  content/covers/signed/     the book covers (signature versions)
-  tools/vendor/gsap-3.13.0/  GSAP core + ScrollTrigger, pasted inline (no outside requests)
-Output: hub/catalogue-redesign.html, hub/media/v18/*.webp, hub/f/*.woff2
+Sources (edit these, never the output; homepage rule 9):
+  design/hub-v23/template.html   markup with {{SLOTS}}
+  design/hub-v23/home.css        styles
+  design/hub-v23/home.js         behaviour (no library; nothing stored; no outside requests)
+  design/hub-v23/data.json       the 14 books' copy and facts, groups, look-ups, tools, Portals, NFC, footer
+  design/hub-v23/img/            every picture the page shows (already sized WebP/PNG)
+  design/hub-v23/favicon.html    inline icon
+  tools/fonts/fraunces, tools/fonts/public-sans   font masters, subset here
+  hub/sources.html               the Sources figures (works, named ideas) are read from it
+Output:
+  hub/catalogue-redesign.html    (build_site.py then writes the SEO head into it)
+  hub/media/v23/*                absolute /media/v23/... paths (rule 8)
+  hub/f/nf23-*.woff2             subset fonts
 
 Full chain (sites.json hub.buildCommand):
-  build_home.py && build_site.py && visit-counter.py hub/catalogue-redesign.html hub/topics.html
+  build_home.py && build_site.py && visit-counter.py hub/catalogue-redesign.html hub/topics.html hub/about.html hub/sources.html
 """
-import html, json, re, subprocess, sys
+import html, json, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
-SRC = ROOT / "design/hub-v18"
+SRC = ROOT / "design/hub-v23"
 HUB = ROOT / "hub"
-MEDIA = HUB / "media/v18"
+MEDIA = HUB / "media/v23"
 FONTS = HUB / "f"
 E = lambda s: html.escape(str(s), quote=True)
+TITLES = {"faith": "The Sacred Divide", "children": "Playground Protectors", "feminine": "The Sovereign Divine Feminine",
+          "fractal": "The Fractal", "fracture": "The Fracture", "wook": "The Festie Codex", "festival": "The Festie Bible",
+          "longafter": "The Long After", "silence": "The Silence", "repair": "The Repair", "atwill": "At Will",
+          "slowtake": "The Slow Take", "loop": "The Loop", "scale": "The Weighing"}
+FRACTURE_NAMES = re.compile(r"\b(Trump|Musk|Bezos|Gates|Zuckerberg|Buffett|Dimon|Fink|Thiel|Soros|Koch|Murdoch|Obama|Biden|Clinton|Epstein)\b")
 
 
-# the sitewide seal + Catalogue drawer (the same component the books carry; list from scripts/nf-catalogue.py)
-import importlib.util as _ilu
-_spec = _ilu.spec_from_file_location("nf_catalogue", ROOT / "scripts/nf-catalogue.py"); CAT = _ilu.module_from_spec(_spec); _spec.loader.exec_module(CAT)
-
-def chrome_parts():
-    css = (SRC / "chrome/nf-chrome.css").read_text()
-    css = css.replace("--nf-display:'Fraunces',Georgia,'Times New Roman',serif;", "--nf-display:'Gloock',Georgia,serif;")
-    css = css.replace("--nf-mono:'Space Mono','IBM Plex Mono',ui-monospace,'SFMono-Regular',monospace;", "--nf-mono:'Public Sans',system-ui,sans-serif;")
-    assert "Fraunces" not in css and "Space Mono" not in css, "chrome fonts not swapped"
-    js = (SRC / "chrome/nf-chrome.js").read_text()
-    # the homepage binds Escape (twice) to Leave now: closing the Catalogue with Escape must not also count toward leaving
-    old = "if(e.key==='Escape'&&root.classList.contains('nf-open')){shut();return}"
-    assert js.count(old) == 1
-    js = js.replace(old, "if(e.key==='Escape'&&root.classList.contains('nf-open')){e.preventDefault();e.stopImmediatePropagation();shut();return}")
-    # run the drawer's keys in the capture phase so they are handled before the page's own Escape/Tab handlers
-    old_end = "    }\n  });\n  // bookmark ribbon"
-    assert js.count(old_end) == 1, "keydown tail"
-    js = js.replace(old_end, "    }\n  },true);\n  // bookmark ribbon")
-    return css, js
-
-ONPAGE = [("#welcome", "Where to go"), ("#start-here", "Start here"), ("#library", "The Library"), ("/playbook", "The Pattern Decoder"), ("/shadowroot", "The Root"),
-          ("#music", "The Listening Room"), ("#art", "The Portals"), ("#guide", "NFC guide"), ("#about", "Who made this"), ("#support", "Support the work"), ("/topics", "Topics A to Z")]
-
-def chrome_html(hide=()):
-    """hide: catalogue slugs left off the homepage (data.json music.hidden hides "music": its on-page row and its Catalogue row)."""
-    rows = [(h, t) for h, t in ONPAGE if not ("music" in hide and h == "#music")]
-    onpage = "".join(f'<li class="nf-row"><a href="{h}"><span class="nf-dot" aria-hidden="true"></span><span class="nf-num">{i:02d}</span><span class="nf-vol">{t}</span></a></li>' for i, (h, t) in enumerate(rows))
-    return ('<div id="nf-chrome" class="nf-chrome" data-nf-page="home"><div class="nf-veil" aria-hidden="true"></div>'
-            '<button class="nf-seal" type="button" aria-expanded="false" aria-controls="nf-panel" aria-label="Open the Catalogue — Noble Father Creations"><span class="nf-seal-mark" aria-hidden="true">NF</span></button>'
-            '<div class="nf-scrim" aria-hidden="true"></div>'
-            '<nav class="nf-panel" id="nf-panel" aria-label="The Catalogue" aria-hidden="true"><div class="nf-panel-head"><div><div class="nf-eyebrow">Noble Father Creations</div><h2 class="nf-panel-title">The Catalogue</h2></div>'
-            '<button class="nf-close" type="button" aria-label="Close the Catalogue">&#10005;</button></div>'
-            f'<div class="nf-onpage"><p class="nf-eyebrow" style="padding:14px 26px 0">On this page</p><ul class="nf-toc nf-toc-page">{onpage}</ul></div>'
-            '<p class="nf-eyebrow" style="padding:14px 26px 0">Every book and page</p>'
-            + CAT.toc("home", hide) + f'<div class="nf-panel-foot">{CAT.foot(hide)}</div></nav></div>')
-
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import about_content as AB   # the owner's bio, content/about.md
-from seo_common import HELP_LINE   # owner, round 4 (13 Dec 2026): one small crisis line at the foot of the homepage
-
-MUSIC = json.loads((ROOT / "instruments/music/MANIFEST.json").read_text())
-
-GSAP_PLUGINS = ["ScrollTrigger", "SplitText", "DrawSVGPlugin"]
-ROOTS_SVG = '<svg class="roots" viewBox="0 0 200 120" aria-hidden="true"><path d="M100 0 C100 30 96 48 84 66 S60 96 40 118"/><path d="M100 0 C102 34 110 52 124 70 S150 98 168 116"/><path d="M98 26 C86 40 70 46 52 50"/><path d="M103 40 C118 52 134 56 152 58"/><path d="M90 62 C84 80 86 98 92 116"/><path d="M118 66 C124 84 122 100 116 118"/></svg>'
-
-def webp(src, name, width, quality=80):
-    """Resize to a width and save as WebP under /media/v18; returns (url, w, h)."""
+def media(name):
+    """Copy one source picture into /media/v23 and return (url, width, height)."""
+    src = SRC / "img" / name
     MEDIA.mkdir(parents=True, exist_ok=True)
-    out = MEDIA / f"{name}-{width}.webp"
-    im = Image.open(src).convert("RGB")
-    if im.width > width:
-        im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
-    if not out.exists() or out.stat().st_mtime < Path(src).stat().st_mtime:
-        im.save(out, "WEBP", quality=quality, method=6)
-    return f"/media/v18/{out.name}", im.width, im.height
+    out = MEDIA / name
+    if not out.exists() or out.read_bytes() != src.read_bytes():
+        shutil.copyfile(src, out)
+    w, h = Image.open(src).size
+    return f"/media/v23/{name}", w, h
 
 
-def subset_fonts(text):
-    """Subset the two families to the characters the page uses."""
+def fonts(text):
+    """Fraunces (opsz, wght, SOFT kept for the 'ink settles' headings; WONK pinned off) + Public Sans, subset to the page."""
+    from fontTools.ttLib import TTFont
+    from fontTools.varLib import instancer
     FONTS.mkdir(exist_ok=True)
-    chars = "".join(sorted(set(text + " .,;:!?'\"“”‘’—–-()&/0123456789$@%+…")))
-    jobs = [("tools/fonts/gloock/Gloock-Regular.ttf", "gloock-400-normal.woff2"),
-            ("tools/fonts/public-sans/PublicSans[wght].ttf", "public-sans-100-900-normal.woff2")]
-    for src, out in jobs:
-        subprocess.run([sys.executable, "-m", "fontTools.subset", str(ROOT / src), f"--text={chars}",
-                        "--flavor=woff2", f"--output-file={FONTS / out}", "--layout-features=kern,liga,calt,onum,pnum,tnum"],
-                       check=True)
-    return ("@font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(/f/gloock-400-normal.woff2) format('woff2')}"
-            "@font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(/f/public-sans-100-900-normal.woff2) format('woff2')}")
+    chars = "".join(sorted(set(text + " .,;:!?'\"“”‘’—–-()&/0123456789$@%+…→")))
+    jobs = [("tools/fonts/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf", "nf23-fraunces.woff2", {"wght": (300, 600), "WONK": 0, "SOFT": (0, 100), "opsz": (9, 144)}),
+            ("tools/fonts/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf", "nf23-fraunces-italic.woff2", {"wght": (300, 500), "WONK": 0, "SOFT": (0, 100), "opsz": (9, 144)}),
+            ("tools/fonts/public-sans/PublicSans[wght].ttf", "nf23-public-sans.woff2", {"wght": (400, 700)})]
+    with tempfile.TemporaryDirectory() as tmp:
+        for src, out, axes in jobs:
+            f = TTFont(ROOT / src)
+            f = instancer.instantiateVariableFont(f, axes)
+            mid = Path(tmp) / (out + ".ttf")
+            f.save(mid)
+            subprocess.run([sys.executable, "-m", "fontTools.subset", str(mid), f"--text={chars}", "--flavor=woff2",
+                            f"--output-file={FONTS / out}", "--layout-features=kern,liga,calt,lnum,onum,pnum,tnum"], check=True)
+    # fallback faces with matched metrics, so the swap from Georgia/Arial moves nothing (zero layout shift)
+    return ("@font-face{font-family:'Fraunces';src:url(/f/nf23-fraunces.woff2) format('woff2');font-weight:300 600;font-style:normal;font-display:swap}"
+            "@font-face{font-family:'Fraunces';src:url(/f/nf23-fraunces-italic.woff2) format('woff2');font-weight:300 500;font-style:italic;font-display:swap}"
+            "@font-face{font-family:'Public Sans';src:url(/f/nf23-public-sans.woff2) format('woff2');font-weight:400 700;font-style:normal;font-display:swap}"
+            "@font-face{font-family:'Fraunces fb';src:local('Georgia');size-adjust:104%;ascent-override:94%;descent-override:24%;line-gap-override:0%}"
+            "@font-face{font-family:'Public Sans fb';src:local('Arial'),local('Helvetica');size-adjust:101%;ascent-override:95%;descent-override:22%;line-gap-override:0%}")
 
 
-ICONS = {
-    # a wax seal: scalloped rim, pressed monogram
-    "seal": '<svg class="mk-ico" viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" opacity=".9" d="M32 4l4.6 3.4 5.6-.9 2.6 5 5.3 2-.3 5.7 3.9 4.1-2.4 5.2 2.4 5.2-3.9 4.1.3 5.7-5.3 2-2.6 5-5.6-.9L32 60l-4.6-3.4-5.6.9-2.6-5-5.3-2 .3-5.7-3.9-4.1 2.4-5.2-2.4-5.2 3.9-4.1-.3-5.7 5.3-2 2.6-5 5.6.9z"/><circle cx="32" cy="32" r="16" fill="none" stroke="#07090a" stroke-width="2" opacity=".55"/><path d="M25 40V24l14 16V24" fill="none" stroke="#07090a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></svg>',
-    # a casting: a pour into a mould, a figure rising
-    "cast": '<svg class="mk-ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h18l-4 8H18z"/><path d="M23 16v10"/><path d="M10 30h44v22a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z"/><path d="M26 56V44a6 6 0 0 1 12 0v12"/><circle cx="32" cy="38" r="0.5" fill="currentColor"/><path d="M23 26c0 2 1 3 0 4"/></svg>',
-}
-PLAY = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1l10 6-10 6z"/></svg>'
-PAUSE = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1h3v12H3zM8 1h3v12H8z"/></svg>'
-KNOB = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5l-4 5 4 5M13 5l4 5-4 5"/></svg>'
+def sources_figures():
+    s = (HUB / "sources.html").read_text(encoding="utf-8")
+    m = re.search(r"<b>([\d,]+)</b> works cited and <b>([\d,]+)</b> named ideas", s)
+    assert m, "hub/sources.html: works/named ideas figures not found"
+    return m.group(1), m.group(2)
 
 
 def main():
     d = json.loads((SRC / "data.json").read_text())
-    # The Listening Room is hidden from the homepage for now (owner, 13 Dec 2026): no section, door, nav row, now-playing bar,
-    # footer link or player script. /music itself stays live. Set data.json music.hidden to false to bring it back.
-    show_music = not d["music"].get("hidden")
-    if not show_music:
-        d["doors"] = [dr for dr in d["doors"] if dr["href"] != "#music"]
-    man = {t["file"]: t for t in json.loads((ROOT / "instruments/music/MANIFEST.json").read_text())["tracks"]}
+    books = d["books"]
+    # the owner's final book copy (written separately, 2026-12-18) wins over the placeholders in data.json
+    final = ROOT / "docs/hub-redesign/BOOK-COPY.json"
+    if final.exists():
+        fc = json.loads(final.read_text())
+        fc = fc.get("books", fc) if isinstance(fc, dict) else fc
+        fc = {x["slug"]: x for x in fc} if isinstance(fc, list) else fc
+        for b in books:
+            for k in ("statement", "forWhom", "inside", "quote", "shelfLine", "readHref"):
+                if k in fc.get(b["slug"], {}):
+                    b[k] = fc[b["slug"]][k]
+        print(f"book copy: {sum(1 for b in books if b['slug'] in fc)} of 14 books from {final.relative_to(ROOT)}")
+    else:
+        print("book copy: docs/hub-redesign/BOOK-COPY.json not found; data.json placeholders used")
+    assert len(books) == 14, f"{len(books)} books in data.json, expected 14"
+    for b in books:   # rule 7: titles exactly as the books have them
+        assert TITLES[b["slug"]] == b["title"], f"title mismatch for {b['slug']}: {b['title']!r}"
+    fr = next(b for b in books if b["slug"] == "fracture")
+    assert not FRACTURE_NAMES.search(" ".join([fr["shelfLine"], fr["statement"], fr["forWhom"], fr["quote"], *fr["inside"]])), "rule 6: a living person is named in The Fracture's copy"
+    for b in books:
+        assert len(b["shelfLine"].split()) <= 7, f"{b['slug']}: shelfLine over 7 words"
 
-    # images
-    for b in d["books"]:
-        folder = "original" if b.get("src") == "original" else "signed"
-        src = ROOT / "content/covers" / folder / b["cover"]
-        b["img"], b["w"], b["h"] = webp(src, b["slug"], 480)
-        b["imgLg"] = webp(src, b["slug"], 760)[0]
+    hero, hw, hh = media("brand-figure-900.webp")
+    groups = {g["id"]: g for g in d["groups"]}
+    count = {g: sum(1 for b in books if b["group"] == g) for g in groups}
+    rows = "\n".join(f'        <li><button type="button" data-g="{E(g["id"])}" aria-pressed="false"><span class="q">{E(g["q"])}</span>'
+                     f'<span class="n" aria-label="{count[g["id"]]} books">{count[g["id"]]}</span><span class="why">{E(g["why"])}</span></button></li>'
+                     for g in d["groups"])
+    cards, client = [], []
+    for i, b in enumerate(books):
+        url, w, h = media(f'{b["slug"]}-480.webp')
+        lg = media(f'{b["slug"]}-760.webp')[0] if (SRC / "img" / f'{b["slug"]}-760.webp').exists() else url
+        cards.append(f'      <li class="book" data-slug="{b["slug"]}" data-group="{b["group"]}" style="--crop:{b["crop"]}"><a class="bk" href="{E(b["readHref"])}">'
+                     f'<span class="seat"><span class="cov"><img src="{url}" alt="" width="{w}" height="{h}" loading="{"eager" if i < 3 else "lazy"}" decoding="async"><i class="sheen"></i></span></span>'
+                     f'<h3>{E(b["title"])}</h3><p>{E(b["shelfLine"])}</p></a></li>')
+        client.append({k: b[k] for k in ("slug", "group", "title", "statement", "forWhom", "inside", "quote", "shelfLine", "readHref", "crop")} | {"img": url, "lg": lg})
+    look = "\n".join(f'      <li><a href="{E(x["href"])}">{E(x["label"])}</a></li>' for x in d["lookups"])
+    tools = []
     for t in d["tools"]:
-        t["img"], t["w"], t["h"] = webp(ROOT / "content/covers/signed" / t["cover"], t["slug"], 480)
-    for lg in d["logos"]:
-        lg["img"] = webp(SRC / "img" / lg["file"], "logo-" + lg["id"], 560, 64)[0]
-    logo_by = {lg["id"]: lg for lg in d["logos"]}
-    # the navigator's wax seal (Artlist render, cut out with its alpha kept): 168px = 3x the 56px button
-    sw = Image.open(SRC / "img/seal-wax.png").convert("RGBA").resize((168, 168), Image.LANCZOS)
-    sw.save(MEDIA / "seal-wax-168.webp", "WEBP", quality=86, method=6)
-    for i, p in enumerate(d["portals"]):
-        p["dayImg"] = webp(SRC / "img" / p["day"], f"portal-{i}-day", 720)[0]
-        p["nightImg"] = webp(SRC / "img" / p["night"], f"portal-{i}-night", 720)[0]
-    nfcpos = webp(SRC / "img" / "nfc-reading-position.jpg", "nfc-reading-position", 640, 78)[0]
-    d["guide"]["src"] = webp(SRC / "img" / d["guide"]["img"], "nfc-guide", 640)[0]
-    for t in d["music"]["tracks"]:
-        t["dur"] = round(man[t["file"]]["duration"])
-    books = {b["slug"]: b for b in d["books"]}
-    fmt = lambda s: f"{s // 60}:{s % 60:02d}"
+        url, w, h = media(t["img"])
+        tools.append(f'      <a class="card tool" href="{t["href"]}"><span class="tc"><img src="{url}" alt="" loading="lazy" decoding="async" width="{w}" height="{h}"></span>'
+                     f'<span><h3>{E(t["title"])}</h3><p>{E(t["text"])}</p></span></a>')
+    names = d["portals"]["names"]
+    por = []
+    for i, n in enumerate(names):
+        day, w, h = media(f"portal-{i}-day-720.webp")
+        night, _, _ = media(f"portal-{i}-night-720.webp")
+        por.append(f'        <li class="slide" role="group" aria-roledescription="slide" aria-label="{i + 1} of {len(names)}: {E(n)}" data-name="{E(n)}"><figure class="fig">'
+                   f'<img src="{day}" alt="{E(n)}, a resin pendant in daylight" width="{w}" height="{h}" loading="lazy" decoding="async" draggable="false">'
+                   f'<img class="night" src="{night}" alt="" width="{w}" height="{h}" loading="lazy" decoding="async" draggable="false">'
+                   f'<figcaption class="fig-cap"><h3>{E(n)}</h3></figcaption></figure></li>')
+    dots = "".join(f'<button type="button" aria-label="{E(n)}" aria-current="{"true" if i == 0 else "false"}"><i></i></button>' for i, n in enumerate(names))
+    nfc, nw, nh = media(d["nfc"]["img"])
+    sig, sw, sh = media("signature.png")
+    works, ideas = sources_figures()
+    h1 = "".join(f'<span class="ln"><span>{E(x)}</span></span>' + (" " if k < len(d["hero"]["h1"]) - 1 else "") for k, x in enumerate(d["hero"]["h1"]))
+    idx = "".join(f'<a href="{E(x["href"])}">{E(x["label"])}</a>' for x in d["hero"]["index"])
+    ext = lambda u: ' target="_blank" rel="noopener"' if u.startswith("http") else ""
+    support = "".join(f'<a href="{E(x["href"])}"{ext(x["href"])}>{E(x["label"])}</a>' for x in d["support"])
+    social = "".join(f'<a href="{E(x["href"])}" target="_blank" rel="noopener me">{E(x["label"])}</a>' for x in d["social"])
 
-    def book_li(b, eager=False):
-        return (f'<li><a class="bk" href="/{b["slug"]}"><span class="cov" style="aspect-ratio:{b["w"]}/{b["h"]}"><img src="{b["img"]}" width="{b["w"]}" height="{b["h"]}" '
-                f'alt="" loading="{"eager" if eager else "lazy"}" decoding="async"><span class="glint" aria-hidden="true"></span></span><b>{E(b["title"])}</b><small>{E(b["line"])}</small></a></li>')
-
-    def tint(sid):
-        px = []
-        for b in d["books"]:
-            if b["shelf"] != sid: continue
-            im = Image.open(HUB / b["img"].lstrip("/")).convert("RGB").resize((8, 8))
-            px += [im.getpixel((x, y)) for x in range(8) for y in range(8)]
-        r, g, bl = (sum(c[i] for c in px) // len(px) for i in range(3))
-        return f"#{r:02x}{g:02x}{bl:02x}"
-
-    shelves = "".join(
-        f'<div class="shelf" id="shelf-{s["id"]}" style="--tint:{tint(s["id"])}"><div><h3>{E(s["name"])}</h3><svg class="rule" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 C40 3 80 8 120 5 S180 3 198 6"/></svg><p class="why">{E(s["why"])}</p></div>'
-        f'<ul class="books" aria-label="{E(s["name"])}">' + "".join(book_li(b) for b in d["books"] if b["shelf"] == s["id"]) + "</ul></div>"
-        for s in d["shelves"])
-    bigger = "".join(book_li(b) for b in d["books"] if b["shelf"] == "bigger")
-    spines = "".join(f'<i style="background-image:url({b["img"]})"></i>' for b in d["books"] if b["shelf"] == "bigger")
-    chips = "".join(f'<button class="chip" type="button" data-s="{s["id"]}" aria-pressed="false">{E(s["label"])}</button>' for s in d["situations"])
-    lookups = "".join(f'<li><a href="{E(x["href"])}">{E(x["label"])}</a></li>' for x in d["lookups"])
-    tools = "".join(f'<a class="tool tool-{t["slug"]}" href="/{t["slug"]}"><span class="tool-art"><img src="{t["img"]}" width="{t["w"]}" height="{t["h"]}" alt="" loading="lazy" decoding="async">' + ('<span class="scan" aria-hidden="true"></span>' if t["slug"] == "playbook" else ROOTS_SVG if t["slug"] == "shadowroot" else '') + '</span><span class="glare" aria-hidden="true"></span>'
-                    f'<span><h3>{E(t["title"])}</h3><p class="muted">{E(t["line"])}</p></span></a>' for t in d["tools"])
-    live = d["music"]["live"]
-    music_link = '<a class="more" href="/music">Open the Listening Room</a>' if live else '<p class="more is-off">176 songs, back soon</p>'
-    tracks = "".join(
-        f'<li class="trk" data-src="/music/audio/{E(t["file"])}" data-title="{E(t["title"])}">'
-        + (f'<button class="play" type="button" aria-label="Play {E(t["title"])}">{PLAY}</button>' if live else f'<span class="n" aria-hidden="true">{i + 1}</span>')
-        + f'<span><span class="t">{E(t["title"])}</span><span class="s">{E(t["shelf"])}</span></span><time>{fmt(t["dur"])}</time>'
-        + '<span class="bar" aria-hidden="true"><i></i></span></li>' for i, t in enumerate(d["music"]["tracks"]))
-    pairs = "".join(
-        f'<li><figure class="portal" data-name="{E(p["name"])}" data-set="{E(p["set"])}"><img class="day" src="{p["dayImg"]}" width="700" height="875" alt="{E(p["name"])} pendant in daylight" loading="lazy" decoding="async">'
-        f'<img class="night" src="{p["nightImg"]}" width="700" height="875" alt="" loading="lazy" decoding="async">'
-        f'<span class="lamp" aria-hidden="true"></span></figure>'
-        f'<p class="legend"><span>{E(p["name"])}</span><button class="charge" type="button">'
-        f'<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" class="track"/><circle cx="24" cy="24" r="20" class="fill" pathLength="1"/></svg>'
-        f'<span class="label">Hold to charge</span><span class="vh"> {E(p["name"])}</span></button></p><p class="vh portal-status" role="status"></p></li>'
-        for p in d["portals"])
-    making = "".join(f'<div class="mk card soon">{ICONS[m["icon"]]}<span><b>{E(m["title"])}</b><small>{E(m["line"])}</small></span></div>' for m in d["making"])
-    g = d["guide"]
-    pay = "".join(f'<a class="btn" href="{E(p["url"])}" target="_blank" rel="noopener">{E(p["name"])} {E(p["handle"])}</a>' for p in d["support"])
-    ribbon_titles = [books[s]["title"] for s in ("longafter", "silence", "atwill", "repair", "loop", "scale", "slowtake", "feminine")]
-    ribbon = "".join(f"<span>{E(t)}</span>" for t in ribbon_titles) * 2
-    first = books["longafter"]
-
-    # Who made this: the owner's full bio (content/about.md); the same text is the /about page (build_site.py)
-    wm = Image.open(ROOT / "design/brand/wordmark-white.png").convert("RGBA"); wm = wm.crop(wm.getbbox()); wm.thumbnail((640, 640), Image.LANCZOS)
-    MEDIA.mkdir(parents=True, exist_ok=True); wm.save(MEDIA / "wordmark.webp", "WEBP", quality=88, method=6)
-    ab_title, ab_body = AB.blocks()
-    ab_body = ab_body.replace("{WORDMARK}", AB.WORDMARK.format(w=wm.width, h=wm.height))
-    ab_social = "".join(f'<li><a href="{E(u)}" target="_blank" rel="noopener me"><b>{E(n)}</b> <span>{E(h)}</span></a></li>' for n, u, h in AB.SOCIAL)
-    about = (f'<section class="about" id="about" aria-labelledby="about-title" data-night="1"><div class="wrap"><article class="ab-col">'
-             f'<p class="ab-eyebrow">Who made this</p><h2 id="about-title">{E(ab_title)}</h2><div class="ab-body">{ab_body}</div>'
-             f'<nav class="ab-social" aria-label="Shae Stovell elsewhere"><ul>{ab_social}</ul></nav>'
-             f'<p class="ab-perma"><a href="/about">This story on its own page</a></p></article></div></section>')
-
-    client = {"books": [{k: b[k] for k in ("slug", "title", "line", "img", "imgLg", "w", "h")} for b in d["books"]],
-              "tools": [{k: t[k] for k in ("slug", "title", "line", "img")} for t in d["tools"]],
-              "situations": d["situations"],
-              # the whole Listening Room catalogue, compact: [title, file, seconds, shelf index]; rows are built only when someone opens the list
-              "songs": {"shelves": [sh["name"] for sh in MUSIC["shelves"]],
-                        "t": [[t["title"], t["file"], round(t["duration"]), [sh["id"] for sh in MUSIC["shelves"]].index(t["shelf"])] for t in MUSIC["tracks"]]}}
-    if not show_music:
-        del client["songs"]
-    nav = [("books", "#library", "Books"), ("decoder", "/playbook", "Pattern Decoder"), ("root", "/shadowroot", "The Root"), ("music", "#music", "Music"), ("art", "#art", "Art"), ("nfc", "#guide", "NFC guide")]
-    if not show_music:
-        nav = [x for x in nav if x[0] != "music"]
-    music_sec = f"""<section class="sec music" id="music" data-nav="music"><div class="wrap"><div class="music-head"><div><h2>The Listening Room</h2><p class="muted" style="margin-top:16px">Songs written and produced by Shae: call-outs, love songs, festival anthems.</p></div>
-{music_link}</div>
-<ul class="tracks">{tracks}</ul><button class="btn all-songs" id="all-btn" type="button" aria-expanded="false" aria-controls="all-songs">Show all {len(MUSIC["tracks"])} songs</button><div class="all-songs" id="all-songs" hidden></div><p class="note" id="music-note" role="status">{"" if live else E(d["music"]["note"])}</p></div></section>
-""" if show_music else ""
-    nowbar = f'<div class="nowbar" id="nowbar" hidden><button class="play" id="np-play" type="button" aria-label="Pause">{PAUSE}</button><span class="np-t"><span class="np-k">Now playing</span><b id="np-title"></b></span><button class="np-next" id="np-next" type="button" aria-label="Next song"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l8 6-8 6zM11 1h2v12h-2z"/></svg></button><span class="np-bar" aria-hidden="true"><i id="np-prog"></i></span></div>\n' if show_music else ""
-    music_foot = '<li><a href="/music">The Listening Room</a></li>' if show_music else ""
-    # feedback box (owner, 13 Dec 2026): Netlify Forms on this same site, plain HTML POST, works without JS
-    feedback = f"""<section class="feedback" id="feedback" aria-labelledby="feedback-title" data-night="1"><div class="wrap">
-<h2 id="feedback-title">Send me a note</h2>
-<p class="fb-why">For feedback, corrections, or to tell me something helped. What you type here is sent to me by email and kept by the site host.</p>
-<form class="fb-form" name="feedback" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-<input type="hidden" name="form-name" value="feedback">
-<p class="vh" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-<div><label for="fb-message">Your message</label><textarea id="fb-message" name="message" rows="6" required></textarea></div>
-<div><label for="fb-email">Your email (only if you want a reply)</label><input id="fb-email" type="email" name="email" autocomplete="email" inputmode="email"></div>
-<button class="btn" type="submit">Send</button>
-</form>
-<p class="fb-contact">Or email <a href="mailto:{AB.EMAIL}">{AB.EMAIL}</a>.</p>
-</div></section>"""
-    navhtml = "".join(f'<a href="{h}" data-nav="{k}">{t}</a>' for k, h, t in nav)
-    sheet_links = "".join(f'<a href="{h}">{t}</a>' for k, h, t in nav) + '<a href="/topics">Topics A to Z</a><a href="#about">Who made this</a><a href="#support">Support the work</a>'
-
-    door_tiles = "".join(f'<a class="door-t" href="{dr["href"]}" data-logo="{dr["logo"]}"><img src="{logo_by[dr["logo"]]["img"]}" width="640" height="640" alt="" style="object-position:{logo_by[dr["logo"]]["pos"]}" decoding="async"{' fetchpriority="high"' if k == 0 else ''}><b>{E(dr["label"])}</b></a>' for k, dr in enumerate(d["doors"]))
-    deck = "".join(f'<img src="{lg["img"]}" data-logo="{lg["id"]}" alt="" width="640" height="640" style="object-position:{lg["pos"]}" decoding="async">' for lg in d["logos"])
-    body = f"""<a class="skip" href="#main">Skip to the books</a>
-<header class="top"><div class="wrap"><a class="brand" href="/">Noble Father</a>
-<nav class="nav" aria-label="Sections"><span class="pill" aria-hidden="true"></span>{navhtml}</nav>
-<div class="top-actions"><button class="ico sw" id="sound-btn" type="button" aria-label="Sound" aria-pressed="false" title="Sound on or off (off until you turn it on)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><g class="on"><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></g><g class="off"><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></g></svg><span class="ico-w">Sound</span></button><button class="ico sw" id="still-btn" type="button" aria-label="Motion" aria-pressed="true" title="Moving effects on or off"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="on"><path d="M12 3l1.8 4.9L19 9.7l-4.2 3.2 1.4 5.1L12 15.2 7.8 18l1.4-5.1L5 9.7l5.2-1.8z"/></g><g class="off"><circle cx="12" cy="12" r="9"/><line x1="10" x2="10" y1="15" y2="9"/><line x1="14" x2="14" y1="15" y2="9"/></g></svg><span class="ico-w">Motion</span></button><button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="7" y2="7"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="17" y2="17"/></svg><span class="menu-w">Menu</span></button>
-<a class="leave" href="https://www.google.com/search?q=weather" data-leave title="Leave this site now (or press Esc twice)">Leave now</a></div></div><span class="progress" aria-hidden="true"><i></i></span></header>
-{nowbar}<div class="sheet" id="sheet" hidden><div class="sheet-panel" role="dialog" aria-modal="true" aria-label="Menu">{sheet_links}<button class="btn sheet-close" id="sheet-close" type="button">Close</button></div></div>
-<div class="ribbon" aria-hidden="true"><div class="ribbon-track">{ribbon}</div></div>
-<main id="main">
-<section class="doors" id="welcome" aria-labelledby="welcome-title"><span class="anchor" id="top"></span><div class="wrap">
-<div class="doors-head"><p class="eyebrow">Shae Stovell</p><h1 id="welcome-title">Noble Father Creations</h1><p class="tagline">Worn in the light. <span>Alive in the dark.</span></p></div>
-<nav class="door-grid" aria-label="Where to go">{door_tiles}</nav>
-<div class="deck" aria-hidden="true">{deck}</div></div></section>
-<section class="hero" id="start-here" data-nav="books"><div class="wrap"><div>
-<h2 class="h1"><span class="ln"><span>Free books for</span></span> <span class="ln"><span>the moment you</span></span> <span class="ln"><span>start to wonder.</span></span></h2>
-<p class="lede">Field guides on manipulation and control, written plainly by Shae Stovell. Free to read, nothing to sign up for.</p>
-<p class="ask" id="ask">What's happening?</p>
-<div class="chips" role="group" aria-labelledby="ask">{chips}</div>
-<p class="vh" id="result-status" role="status"></p>
-<div class="result" id="result" role="region" aria-labelledby="result-title"><div><div class="result-inner">
-<div class="result-head"><h2 id="result-title">Your starting point</h2><button class="redo" id="redo" type="button">Change answer</button><p class="muted" id="result-note"></p></div>
-<div class="result-grid" id="result-grid"></div></div></div></div></div>
-<figure class="stage"><div class="halo"></div><span class="floor" aria-hidden="true"></span><div class="book-in"><div class="book-tilt"><div class="book3d"><span class="back" aria-hidden="true"></span><span class="sp"></span><span class="tp" aria-hidden="true"></span><span class="bt" aria-hidden="true"></span><div class="inside" aria-hidden="true"><span class="page-k">Chapter one</span><span class="lines"></span><span class="page-sig"></span></div><span class="riffle" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><div class="face" id="hero-face"><div class="leaf" id="hero-leaf"><span class="sheen" aria-hidden="true"></span><img id="hero-cover" src="{first["imgLg"]}" width="760" height="1133" alt="{E(first["title"])}, cover" fetchpriority="high" decoding="async"></div></div><span class="pg"></span></div></div></div>
-<figcaption>Your answer turns the book.</figcaption></figure></div></section>
-
-
-
-<section class="sec" id="library" data-nav="books"><div class="wrap">
-<div class="sec-head"><h2>The library</h2><p class="muted">Fourteen free books. Find the shelf that sounds like your life; each one opens straight to the first chapter.</p></div>
-{shelves}
-<div class="door" id="door" data-open><div class="door-head"><div class="spines" aria-hidden="true">{spines}</div>
-<div><h3>{E(d["bigger"]["name"])}</h3><p class="muted">{E(d["bigger"]["why"])}</p></div></div>
-<div class="door-body" id="door-body"><div><ul class="books" aria-label="The bigger picture">{bigger}</ul></div></div></div>
-</div></section>
-
-<section class="sec" id="tools" data-nav="tools" style="padding-top:0"><span class="anchor" id="instruments"></span><div class="wrap">
-<div class="sec-head"><h2>Free tools</h2><p class="muted">For when you need a name for something, or a few quiet minutes.</p></div>
-<div class="tools">{tools}</div>
-<div class="lookup" id="lookup"><h3>Look up a pattern</h3><p class="muted">What each one looks like, what it isn't, and a safe next step, in plain words.</p><ul class="lookups">{lookups}</ul><p class="lookup-more"><a href="/playbook">All 335 tactics in the Pattern Decoder</a><a href="/topics">Every topic, A to Z</a></p></div></div></section>
-
-{music_sec}
-<section class="threshold" id="art" data-nav="art" data-night="1"><span class="anchor" id="workshop"></span><span class="anchor" id="manifesto"></span><span class="burn" aria-hidden="true"></span><span class="stars" aria-hidden="true"></span><div class="wrap">
-<h2><span class="lit">Worn in the light.</span> <span class="glowline">Alive in the dark.</span></h2>
-<p class="muted">The Workshop: hand-poured resin pendants with a strontium glow and a chip inside that plays a song, a message or a memory when a phone touches it.</p></div></section>
-
-<section class="workshop" data-nav="art" data-night="1"><div class="wrap">
-<h3>The Portals</h3><p class="muted" style="margin-top:20px">A portfolio of finished pieces. Strontium drinks in light and gives it back in the dark: press and hold a pendant to charge it, then let go. Every photo shows the real glow; each set glows its own colour. The shop opens soon.</p>
-<ul class="pairs portals">{pairs}</ul>
-<a class="more" href="/portals" style="margin-top:24px">See every Portal</a>
-<div class="wk-row" id="guide" data-nav="nfc">
-<a class="card guide" href="{E(g["url"])}"><img src="{g["src"]}" width="600" height="852" alt="" loading="lazy" decoding="async"><span><img class="nfc-pos" src="{nfcpos}" width="640" height="632" alt="Where to hold the phone: near the top of the back on an iPhone (XR and later), the centre or top of the back on Android" loading="lazy" decoding="async"><span class="tag">Free guide</span><h3>{E(g["title"])}</h3><p class="muted">{E(g["line"])}</p><span class="btn">Read the guide</span></span></a>
-<div class="making"><p>In the making</p>{making}</div></div></div></section>
-
-{about}
-
-<section class="support" id="support" data-night="1"><div class="wrap"><div><h2 style="font-size:clamp(32px,2vw + 18px,48px)">Every book is free, and always will be.</h2>
-<p class="muted" style="margin-top:16px">If one found you at the right moment, you can leave something in the hat. Pay what you like, or nothing at all; it keeps the next one free for the next person.</p></div>
-<div class="pay">{pay}</div></div><span class="anchor" id="maker"></span></section>
-{feedback}
-</main>
-<footer><div class="wrap"><div><h2>Noble Father Creations</h2><p>Books, tools and art by</p><img class="sig" src="/media/v18/signature.png" width="220" height="64" alt="Shae Stovell" loading="lazy"><button class="btn up" id="up" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Back to the light</button></div>
-<div><h2>Books</h2><ul>{"".join(f'<li><a href="#shelf-{s["id"]}">{E(s["name"])}</a></li>' for s in d["shelves"])}<li><a href="#door">The bigger picture</a></li></ul></div>
-<div><h2>{"Tools and music" if show_music else "Tools"}</h2><ul><li><a href="/playbook">The Pattern Decoder</a></li><li><a href="/shadowroot">The Root</a></li>{music_foot}<li><a href="/topics">Topics A to Z</a></li></ul></div>
-<div><h2>Art</h2><ul><li><a href="/portals">The Portals</a></li><li><a href="/nfc/">NFC guide</a></li><li><a href="{E(d["tiktok"])}" target="_blank" rel="noopener">TikTok</a></li><li><a href="#support">Support the work</a></li></ul></div>
-<div><h2>The maker</h2><ul><li><a href="/about">Who made this</a></li><li><a href="{E(AB.INSTAGRAM)}" target="_blank" rel="noopener me">Instagram</a></li><li><a href="{E(AB.THREADS)}" target="_blank" rel="noopener me">Threads</a></li><li><a href="{E(AB.FACEBOOK)}" target="_blank" rel="noopener me">Facebook</a></li><li><a href="mailto:{AB.EMAIL}">{AB.EMAIL}</a></li><li><a href="#feedback">Send a note</a></li></ul></div>
-<p class="legal">Every book is free to share under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>: credit the author, no selling, no changes.</p>
-<p class="legal help">{HELP_LINE}</p></div></footer>"""
-
-    # signature as a light PNG for the footer
-    sig = Image.open(ROOT / "tools/brand/signature-shae-stovell.png").convert("L")
-    rgba = Image.new("RGBA", sig.size, (236, 226, 207, 0)); rgba.putalpha(Image.eval(sig, lambda v: 255 - v))
-    rgba = rgba.crop(rgba.getbbox()); rgba.thumbnail((440, 160)); MEDIA.mkdir(parents=True, exist_ok=True); rgba.save(MEDIA / "signature.png", optimize=True)
-    ink = Image.new("RGBA", rgba.size, (58, 44, 26, 0)); ink.putalpha(rgba.getchannel("A")); ink.save(MEDIA / "signature-ink.png", optimize=True)
-
-    body += chrome_html(() if show_music else ("music",))
-    chrome_css, chrome_js = chrome_parts()
-    text = re.sub(r"<[^>]+>", " ", body) + json.dumps(client, ensure_ascii=False) + "Close the bigger picture Pause That song could not start"
-    fontcss = subset_fonts(html.unescape(text))
-    # GSAP core + only the plugins the page uses (all vendored in tools/vendor/gsap-3.13.0, free under the GSAP standard licence)
-    home_js = (SRC / "home.js").read_text()
-    if not show_music:   # the player script serves only the Listening Room section
-        home_js = re.sub(r"  /\* music:start .*?/\* music:end \*/\n", "", home_js, count=1, flags=re.S)
-        assert "music:start" not in home_js and "#nowbar" not in home_js, "music block not removed"
-    gs = "\n".join((ROOT / f"tools/vendor/gsap-3.13.0/{p}.min.js").read_text() for p in ["gsap"] + GSAP_PLUGINS)
-    page = f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#16110d"><meta name="color-scheme" content="dark">
-<title>Noble Father Creations</title>
-<meta name="description" content="Free books and tools by Shae Stovell.">
-{(SRC / "favicon.html").read_text()}
-<link rel="preload" href="/f/gloock-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{first["imgLg"]}" as="image">
-<style>{fontcss}{(SRC / "home.css").read_text()}</style>
-<style id="nf-chrome-css">{chrome_css}</style>
-</head><body>
-{body}
-<script type="application/json" id="home-data">{json.dumps(client, ensure_ascii=False).replace("</", "<\\/")}</script>
-<script>{gs}</script>
-<script>{home_js}</script>
-<script id="nf-chrome-js">{chrome_js}</script>
-</body></html>
-"""
+    slots = {"FAVICON": (SRC / "favicon.html").read_text().strip(), "HERO_IMG": hero, "HERO_W": hw, "HERO_H": hh, "FONT_DISPLAY": "nf23-fraunces.woff2",
+             "H1": h1, "LEDE": E(d["hero"]["lede"]), "CTA": E(d["hero"]["cta"]["label"]), "CTA_HREF": d["hero"]["cta"]["href"], "INDEX": idx,
+             "ROWS": rows, "BOOKS": "\n".join(cards), "LOOKUPS": look, "TOOLS": "\n".join(tools),
+             "SRC_WORKS": works, "SRC_WORKS_N": works.replace(",", ""), "SRC_IDEAS": ideas,
+             "P_BRAND": E(d["portals"]["brand"]), "P_COPY": E(d["portals"]["copy"]), "PORTALS": "\n".join(por), "DOTS": dots, "P_N": len(names), "P_FIRST": E(names[0]),
+             "NFC_TITLE": E(d["nfc"]["title"]), "NFC_TEXT": E(d["nfc"]["text"]), "NFC_IMG": nfc, "NFC_W": nw, "NFC_H": nh, "NFC_ALT": E(d["nfc"]["alt"]),
+             "SIG_IMG": sig, "SIG_W": sw, "SIG_H": sh, "SUPPORT": support, "SOCIAL": social,
+             "DATA": json.dumps({"books": client}, ensure_ascii=False).replace("</", "<\\/"),
+             "JS": (SRC / "home.js").read_text()}
+    page = (SRC / "template.html").read_text()
+    # the font subset must cover every character the page can show, the sheet's copy included
+    shown = page + json.dumps(d, ensure_ascii=False) + works + ideas + "0123456789,"
+    slots["FONTFACE"] = fonts(html.unescape(re.sub(r"<[^>]+>", " ", shown)))
+    slots["CSS"] = (SRC / "home.css").read_text()
+    for k, v in slots.items():
+        page = page.replace("{{" + k + "}}", str(v))
+    left = re.findall(r"\{\{[A-Z_]+\}\}", page)
+    assert not left, f"unfilled slots: {left}"
+    # rule 8 and rule 2: no relative asset paths, no outside requests from the page itself
+    assert not re.search(r'(?:src|href)="(?:media|fonts|f)/', page), "relative asset path"
+    assert not re.search(r'<(?:script|link|img|iframe)[^>]+(?:src|href)="https?://', page), "outside request in the page"
+    assert "cloudflareinsights" not in page and "api/visits" not in page, "tracking in the homepage source"
     (HUB / "catalogue-redesign.html").write_text(page)
-    print(f"hub/catalogue-redesign.html {len(page.encode()) // 1024} KB; media {sum(f.stat().st_size for f in MEDIA.iterdir()) // 1024} KB")
+    used = {p.name for p in MEDIA.iterdir()}
+    print(f"hub/catalogue-redesign.html {len(page.encode()) // 1024} KB; media/v23 {sum((MEDIA / n).stat().st_size for n in used) // 1024} KB in {len(used)} files; "
+          f"fonts {sum((FONTS / n).stat().st_size for n in ('nf23-fraunces.woff2', 'nf23-fraunces-italic.woff2', 'nf23-public-sans.woff2')) // 1024} KB; sources {works}/{ideas}")
 
 
 if __name__ == "__main__":

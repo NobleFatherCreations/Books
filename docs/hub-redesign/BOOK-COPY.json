@@ -1,0 +1,177 @@
+{
+  "_about": "Homepage book-sheet copy (owner order 2026-12-18: 'a powerful statement of the value of the work'). Built on docs/hub-redesign/DESCRIPTIONS-FRAMEWORK-OWNER.md. Every number and named feature was checked against the live book page on 2026-12-18; framework numbers that no longer match were replaced or dropped. No living person is named (homepage rule 6). Titles match the books exactly (rule 7).",
+  "books": {
+    "festival": {
+      "title": "The Festie Bible",
+      "statement": "The whole festival world, finally speaking one safety language. Twenty-one field guides and 270 real scenarios take what the scene only ever passed around by word of mouth and make it something a first-timer, a medic and a volunteer can all act on.",
+      "forWhom": "For everyone who makes or attends a festival: women, first-timers, sober attendees, LGBTQ+ folks, artists, vendors and crew.",
+      "inside": [
+        "21 field guides",
+        "270 scenarios, each with the tells and what to say",
+        "Crowd and physical risk, alongside the psychological"
+      ],
+      "shelfLine": "One safety language for the scene"
+    },
+    "wook": {
+      "title": "The Festie Codex",
+      "statement": "The pattern, handed to you at the gate, before anyone gets close enough to use it. Written in the scene's own voice and never a lecture, it names how predators work a crowd, a camp and a group chat, and shows you how to step in when it is happening to someone else.",
+      "forWhom": "For festival-goers, ravers and the friends who look out for them.",
+      "inside": [
+        "33 chapters, set like a setlist: Know the Pattern, Read the Room, Encore",
+        "Consent, bad trips, drug checking and aftercare",
+        "What a bystander can actually do"
+      ],
+      "shelfLine": "The pattern, handed over at the gate"
+    },
+    "feminine": {
+      "title": "The Sovereign Divine Feminine",
+      "statement": "Precise words that still work at 2 a.m. Forty-two chapters name the moves used to control women at home, at work and inside institutions, then hand you the counter-move, the script, and the language that HR, courts and doctors actually respond to. Power reclaimed, without making men the enemy.",
+      "forWhom": "For women who know something is wrong and need it named, now.",
+      "inside": [
+        "42 chapters, each from a real scene to a counter-move",
+        "The 30-Minute Rescue, for the worst nights",
+        "A translator from what happened to what systems hear",
+        "Safety planning and the long work of healing"
+      ],
+      "shelfLine": "Words that still work at 2 a.m."
+    },
+    "children": {
+      "title": "Playground Protectors",
+      "statement": "The words most of us only found as adults, given to children while they can still protect them. Twenty-eight illustrated missions turn tricky people and playground hurt into something a child can spot, name and answer, as the hero of the story, never its victim.",
+      "forWhom": "For children 5 and up, read together with a parent, carer or teacher.",
+      "inside": [
+        "28 missions",
+        "Wait-a-Minute Feelings: the signal that something is off",
+        "Power-Ups: what to say and do",
+        "Notes for parents and teachers"
+      ],
+      "shelfLine": "For kids, and the grown-ups beside them"
+    },
+    "fractal": {
+      "title": "The Fractal",
+      "statement": "It was never about one person. The cycle you survived at the kitchen table runs, stage for stage, through churches, workplaces, hospitals, housing and governments. See it once and you stop blaming yourself for being caught, because the pattern was built to catch people.",
+      "forWhom": "For anyone who keeps meeting the same shape in different places.",
+      "inside": [
+        "8 stages, from Idealize to Replace",
+        "30 techniques, named",
+        "30 sectors of life",
+        "3 altitudes: a person, an institution, a civilization"
+      ],
+      "quote": "A pattern you can see is a pattern you can exit.",
+      "shelfLine": "One pattern, at every scale"
+    },
+    "fracture": {
+      "title": "The Fracture",
+      "statement": "Not a theory. A receipt. About fifty trillion dollars moved over forty-three years, traced through thirty pipelines and six self-sustaining loops, every figure from the public record. It shows why the structure survives every change of faces, and where it can actually be moved.",
+      "forWhom": "For workers, organizers, legal-aid lawyers and anyone told it is just the economy.",
+      "inside": [
+        "About $50 trillion over 43 years",
+        "30 pipelines, 6 loops",
+        "195 public sources"
+      ],
+      "shelfLine": "Who received $50 trillion"
+    },
+    "loop": {
+      "title": "The Loop",
+      "statement": "You are not weak. You are up against a machine built to learn you. This book takes the shame out of the scroll: how feeds, apps, ads and now chatbots are engineered to hold attention, who profits from your data, what it does to belief and to kids, and the counter-moves that give your time and your data back.",
+      "forWhom": "For anyone who has lost an evening to a feed and blamed themselves for it.",
+      "inside": [
+        "10 parts, from the mechanics to getting your data back",
+        "Dark patterns and data brokers, named",
+        "AI chatbots and kids online"
+      ],
+      "shelfLine": "The machine that learns you"
+    },
+    "scale": {
+      "title": "The Weighing",
+      "statement": "The hardest skill in the library: being right about people. It guards against both failures at once, being fooled and wrongly calling someone a manipulator, with tests that hold up, a check on your own read, and a way back to trusting again.",
+      "forWhom": "For anyone who has started to see manipulation everywhere and wants to be sure.",
+      "inside": [
+        "6 movements",
+        "Nine tools to keep",
+        "Worksheets you can use"
+      ],
+      "shelfLine": "How to be right about people"
+    },
+    "faith": {
+      "title": "The Sacred Divide",
+      "statement": "Honor the faith. Name the machinery. Thirty-four religious traditions, each held to the same evidence standard, so no faith is singled out and none is spared. For believers it shows where the leverage is inside; for those leaving, what control costs and how people get out.",
+      "forWhom": "For believers, doubters, those leaving and those who love them.",
+      "inside": [
+        "34 traditions in 10 families",
+        "One standard for every tradition",
+        "Every claim sourced",
+        "PDFs to keep"
+      ],
+      "shelfLine": "Honor the faith, name the machinery"
+    },
+    "silence": {
+      "title": "The Silence",
+      "statement": "The question nobody asked you, finally asked. A plain, unflinching book for men in coercive relationships: what partner abuse looks like when it happens to a man, why it is so hard to say out loud, what the law says, and where real help is. It stands beside the book for women, never against it.",
+      "forWhom": "For men in the US living with a controlling partner, and the people who worry about them.",
+      "inside": [
+        "81 chapters in 10 parts",
+        "Help and safety, first",
+        "Police, courts and the law",
+        "Leaving, and the children"
+      ],
+      "shelfLine": "For men nobody thought to ask"
+    },
+    "atwill": {
+      "title": "At Will",
+      "statement": "When work itself becomes the abuser. The pressure, the performance plan, the slow isolation, the algorithm that runs your shifts: named move by move, with what is legal, what is not, what you are owed in your state, and the record-keeping habit to start long before you ever need a lawyer.",
+      "forWhom": "For US workers who feel squeezed and cannot tell whether it is illegal.",
+      "inside": [
+        "83 chapters in 8 parts",
+        "Your rights, by state",
+        "What you are owed, and your options"
+      ],
+      "shelfLine": "The coercive workplace, named"
+    },
+    "slowtake": {
+      "title": "The Slow Take",
+      "statement": "Protect your parent without taking their life from them. For the son or daughter watching a parent's money drain away, to scams, family, new romance or caregivers: what to look for in the paper trail, what to say in the hard conversation, who to call, and how to keep their dignity intact.",
+      "forWhom": "For adult children in the US worried about a parent's money.",
+      "inside": [
+        "76 chapters in 10 parts",
+        "Scams, family, caregivers and care homes",
+        "The paper trail, and who to call"
+      ],
+      "shelfLine": "Elder exploitation, for the adult child"
+    },
+    "longafter": {
+      "title": "The Long After",
+      "statement": "Leaving was not the end of it. This is the patient companion for the years after: the contact that continues, the courts, the children, the body that will not stand down, and the slow, real rebuilding, with no timeline telling you that you should be over it by now.",
+      "forWhom": "For anyone who has left and is still living with what follows.",
+      "inside": [
+        "83 chapters in 10 parts",
+        "Staying safe after you leave",
+        "Courts, contact and children",
+        "Rebuilding, at your pace"
+      ],
+      "shelfLine": "What happens once you have left"
+    },
+    "repair": {
+      "title": "The Repair",
+      "statement": "For the person on the other side of it. No absolution and no self-hatred: it closes both exits, “I’m a monster” and “I’m actually fine”, and holds you in the third position, where you take an honest inventory of the harm and change in ways the people you hurt can measure. Something real to do by Thursday.",
+      "forWhom": "For anyone who wants their abusive behavior to stop.",
+      "inside": [
+        "The third position, between shame and denial",
+        "An honest inventory of the harm",
+        "Change measured by the people affected"
+      ],
+      "shelfLine": "For the one who did the harm"
+    },
+    "playbook": {
+      "title": "The Pattern Decoder",
+      "statement": "The precise name for what is happening to you, before someone else names it for you. 335 tactics in plain words: what each looks like, how to tell whether it really fits, and what you can do, safely.",
+      "forWhom": "For the moment you need the word.",
+      "inside": [
+        "335 tactics",
+        "“Is this it?” checks against look-alikes",
+        "What you can do, safety first"
+      ],
+      "shelfLine": "Put a name to what is happening"
+    }
+  }
+}

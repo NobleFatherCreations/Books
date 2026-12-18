@@ -143,8 +143,6 @@
       "hub/sitemap.xml",
       "hub/topics.html",
       "hub/about.html",
-      "hub/netlify.toml",
-      "hub/netlify/",
       "hub/sources.html"
     ],
     "buildCommand": "python3 scripts/seo/build_home.py && python3 scripts/seo/build_site.py && python3 scripts/visit-counter.py hub/catalogue-redesign.html hub/topics.html hub/about.html",

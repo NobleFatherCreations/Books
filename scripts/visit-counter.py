@@ -1,17 +1,14 @@
 #!/usr/bin/env python3
-"""Site-wide page tags (owner decisions 2026-11-20).
+"""Site-wide tracking REMOVER (owner order 2026-12-18, verbatim: "We are removing anything that
+tracks things so that I can say my website and guides have 100% no ads tracking or anything of
+any kind."). This reverses the 2026-11-20 decision that put the Cloudflare beacon on every page
+and a visit counter on the homepage.
 
-1. EVERY page carries the Cloudflare Web Analytics beacon (the one sanctioned
-   external script). Pages that lack it get it just before </body>.
-2. ONLY the homepage (hub/catalogue-redesign.html) carries the small visit
-   counter. It reads /api/visits (hub/netlify/functions/visits.mjs, the
-   Cloudflare total). No cookies, no storage, and hidden if the number can't
-   be fetched. Any counter found on another page is removed.
+It strips the Cloudflare Web Analytics beacon and the old <!-- nf-visits --> counter from every
+page it is given, and never adds anything. Idempotent. The file name is kept so the build chains
+that call it keep working.
 
-Idempotent. Run it after ANY build that rewrites a page, so live keeps
-matching the repo:
-
-    python3 scripts/visit-counter.py --all            # every deployable page
+    python3 scripts/visit-counter.py --all            # every deployable page in sites.json
     python3 scripts/visit-counter.py PATH [PATH...]   # files or folders
     python3 scripts/visit-counter.py --all --dry-run  # report only
 """
@@ -68,13 +65,12 @@ def insert_before_body(text, block):
     return text[:i] + block + text[i:] if i != -1 else text + "\n" + block
 
 
+BEACON_RE = re.compile(r"[ \t]*<script\b[^>]*cloudflareinsights[^>]*>\s*</script>[ \t]*\n?", re.I)
+
+
 def apply(text, is_home):
     text = COUNTER_RE.sub("", text)
-    if "cloudflareinsights.com/beacon" not in text:
-        text = insert_before_body(text, BEACON + "\n")
-    if is_home:
-        text = insert_before_body(text, COUNTER)
-    return text
+    return BEACON_RE.sub("", text)
 
 
 def main(argv):

@@ -93,8 +93,8 @@ def facts(html):
         problems.append(f"says {', '.join(map(str, tac))} tactics (should be {TACTICS})")
     if any(n != TRADITIONS for n in tra if n > 10):
         problems.append(f"says {', '.join(map(str, tra))} traditions (should be {TRADITIONS})")
-    if not f["beacon"]:
-        problems.append("Cloudflare beacon missing")
+    if f["beacon"]:   # owner 2026-12-18: no tracking of any kind; a live beacon now means the page needs a redeploy
+        problems.append("tracking beacon still live (owner removed all tracking 2026-12-18)")
     f["problems"] = problems
     return f
 

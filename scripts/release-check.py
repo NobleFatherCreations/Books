@@ -25,7 +25,8 @@ CUT_DESC = r're:<meta name="description" content="[^"]*…"'
 
 # Rows every book shares. A book can opt out of one by listing it in SKIP.
 COMMON = [
-    ("*.html", "static.cloudflareinsights.com/beacon.min.js", "every", "CLAUDE.md: beacon on every deployed page"),
+    ("*.html", "cloudflareinsights", "none", "Owner 2026-12-18: no tracking of any kind (beacon removed)"),
+    ("*.html", "api/visits", "none", "Owner 2026-12-18: no visit counter"),
     ("*.html", "re:(?<!<em>)(?<!Commission, )988 Suicide and Crisis", "none", "Fix pass A: 988 Suicide & Crisis Lifeline (the FCC page title is a source title)"),
     ("*.html", "Twelve guides for the festival world", "none", "Fix pass A: Festie Bible has 21 guides"),
     ("*.html", "#REPLACE", "none", "Deploy hygiene: no placeholders"),
