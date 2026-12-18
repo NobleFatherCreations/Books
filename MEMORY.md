@@ -5374,3 +5374,12 @@ Wookbook archive checked: prose files are copies of the books; codex packets are
 - Owner's open calls: hero art, an illustrated Sources cover, an "All" shelf row, the Fracture source count (195 vs 184).
 - Known: about 20 other sites still carry the tracking beacon until rebuilt. The host keeps server logs and form submissions, so the "100% no tracking" claim has that caveat.
 - Lesson: a CSS block for a footer section can be missing for weeks without any check failing. Playwright screenshots of every section, not just the hero, are needed before calling a page done.
+
+## 2026-12-18 — Homepage DEPLOYED (supersedes "not deployed" above)
+- Owner said "deploy the homepage"; deployed via Netlify deploy 6b24a37d77b0b02d2cdac9ce from staging /tmp/stage-hub-08a9e4dc2 (commit 08a9e4dc2; the built page is byte-identical to the committed hub/catalogue-redesign.html).
+- Live checks: / /about /sources /topics return 200; the new Newsreader font, the logo, the book statements and the form are present; no api/visits or beacon on the homepage.
+- verify-deployed reports 49 bytes of drift, which is Netlify rewriting the feedback form tag. The known difference, not a content problem.
+- Recorded with record-deploy.py; OPEN-ITEMS line ticked. Not sent: the four book deploys (slowtake, atwill, scale, wook) still listed for the homepage round.
+- The beacon remover (visit-counter.py --all) rewrote 1,215 files across the repo. Reverted before committing; it does not run on the whole repo as part of a deploy. Use it only on the files a deploy names.
+- Still live with the Cloudflare beacon: /portals, /press, /resin and the other workshop/instrument sites (about 20 sites).
+- Commit 08a9e4dc2 on the remote has a Co-Authored-By line naming "none" (a mistake in the message, not a model identifier).
