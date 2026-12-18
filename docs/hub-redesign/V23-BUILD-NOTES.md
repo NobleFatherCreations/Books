@@ -14,6 +14,9 @@ Book copy: `docs/hub-redesign/BOOK-COPY.json` (owner framework: `DESCRIPTIONS-FR
   desktop. Now: cover + title, statement, who it is for, Read, Previous/Next, then what is inside and the quote.
 - Stale relative `@font-face url(fonts/…)` rules 404'd; build_home.py now refuses any relative `url()`.
 
+- Link diff against the live homepage: /press (The Press) and /resin (The Casting) were only reachable from the
+  old menu and the new page had dropped them. Restored under the Portals and in the footer index; release-check guards both.
+
 ## Checks (scratch `v23/check.js`)
 Phone (iPhone 15), 768, 1440, phone and desktop with reduced motion: 0 page or console errors, 0 failed requests,
 no horizontal overflow; the only opacity-0 elements are the cover sheen layers (intended).

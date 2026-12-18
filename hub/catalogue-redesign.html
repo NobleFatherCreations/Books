@@ -481,6 +481,11 @@ body::after{content:"";position:fixed;inset:0;z-index:2147482999;pointer-events:
   ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
 }
 @media(prefers-reduced-transparency:reduce){body::before,body::after{display:none}}
+
+/* the rest of the workshop, one quiet line under the Portals */
+.p-also{margin-top:var(--s2);max-width:34ch;font-size:var(--t-small);line-height:1.5;color:var(--muted)}
+.p-also a{color:var(--paper);text-decoration:underline;text-decoration-color:#c9a35b80;text-underline-offset:3px;padding:10px 0;transition:text-decoration-color var(--t-hover) var(--ease)}
+@media(hover:hover){.p-also a:hover{text-decoration-color:var(--brass)}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -603,7 +608,8 @@ body::after{content:"";position:fixed;inset:0;z-index:2147482999;pointer-events:
       <p class="p-brand">Worn in the light. Alive in the dark.</p>
       <p class="p-copy">Hand-poured resin pendants with a strontium glow. Strontium drinks in light and gives it back in the dark, so press and hold to charge a pendant, then let go. Every photo shows the real glow.</p>
       </div>
-      <a class="more" href="/portals">See every Portal</a>
+      <div><a class="more" href="/portals">See every Portal</a>
+      <p class="p-also">Also from the workshop: <a href="/press">The Press</a>, wax seals with a voice inside, and <a href="/resin">The Casting</a>, hand-painted eco-resin.</p></div>
     </div>
     <div class="slider rv" id="slider" role="region" aria-roledescription="carousel" aria-label="The Portals">
       <ul class="track" id="track">
@@ -648,7 +654,7 @@ body::after{content:"";position:fixed;inset:0;z-index:2147482999;pointer-events:
       <div class="f-give"><a href="https://venmo.com/u/NobleFather" target="_blank" rel="noopener">Venmo @NobleFather</a><a href="https://cash.app/$ShaeStovell" target="_blank" rel="noopener">Cash App $ShaeStovell</a><a href="#feedback">Send a note</a></div>
     </div>
     <nav class="f-index" aria-label="Site">
-      <a href="/about">About</a><a href="/sources">Sources</a><a href="/topics">Topics A to Z</a><a href="/playbook">The Pattern Decoder</a><a href="/shadowroot">The Root</a><a href="/portals">The Portals</a><a href="/nfc/">NFC guide</a>
+      <a href="/about">About</a><a href="/sources">Sources</a><a href="/topics">Topics A to Z</a><a href="/playbook">The Pattern Decoder</a><a href="/shadowroot">The Root</a><a href="/portals">The Portals</a><a href="/press">The Press</a><a href="/resin">The Casting</a><a href="/nfc/">NFC guide</a>
     </nav>
     <section class="fb" id="feedback" aria-labelledby="fb-h">
       <h2 id="fb-h">Send a note</h2>

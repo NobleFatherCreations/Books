@@ -155,6 +155,8 @@ ROWS = {
         ("catalogue-redesign.html", "Leave now", "has", "Owner 2026-12-17: keep Leave now"),
         ("catalogue-redesign.html", "It was never about one person", "has", "Owner 2026-12-18: framework book statements (BOOK-COPY.json)"),
         ("*.html", "api/visits", "none", "Owner 2026-12-18: no tracking of any kind"),
+        ("catalogue-redesign.html", 'href="/press"', "has", "v21: the workshop (The Press) stays reachable from the homepage"),
+        ("catalogue-redesign.html", 'href="/resin"', "has", "v21: the workshop (The Casting) stays reachable from the homepage"),
         ("sitemap.xml", "/sources", "has", "Owner 2026-12-17: Sources reachable"),
         ("sitemap.xml", "/about", "has", "Owner 2026-12-17: About reachable"),
     ],
