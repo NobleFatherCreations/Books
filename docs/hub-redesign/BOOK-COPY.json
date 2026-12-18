@@ -3,18 +3,18 @@
   "books": {
     "festival": {
       "title": "The Festie Bible",
-      "statement": "The whole festival world, finally speaking one safety language. Twenty-one field guides and 270 real scenarios take what the scene only ever passed around by word of mouth and make it something a first-timer, a medic and a volunteer can all act on.",
+      "statement": "A culture built on love, music and trust deserves a shared language for looking after each other. Twenty-one field guides and 270 real scenarios turn what the scene has only ever passed around by word of mouth into something a first-timer, a medic and a volunteer can all act on, from crowd and physical risk to the quieter ways people get hurt. A safer scene for everyone who makes it, without losing the magic.",
       "forWhom": "For everyone who makes or attends a festival: women, first-timers, sober attendees, LGBTQ+ folks, artists, vendors and crew.",
       "inside": [
         "21 field guides",
         "270 scenarios, each with the tells and what to say",
         "Crowd and physical risk, alongside the psychological"
       ],
-      "shelfLine": "Everything the scene knew about safety, finally written down."
+      "shelfLine": "Twenty-one field guides, 270 real scenarios, one safety language."
     },
     "wook": {
       "title": "The Festie Codex",
-      "statement": "The pattern, handed to you at the gate, before anyone gets close enough to use it. Written in the scene's own voice and never a lecture, it names how predators work a crowd, a camp and a group chat, and shows you how to step in when it is happening to someone else.",
+      "statement": "Festivals, jam bands and the psychedelic scene are built on openness, and that openness is exactly what predators and manipulators learn to hide behind. Written in the scene’s own voice and never as a lecture, this guide names how they work a crowd, a camp and a group chat, then gives you what to do: consent, drug checking, bad trips and aftercare, spotting love-bombing and high-control groups, and how to step in when it is happening to someone else. Real safety is knowing the pattern, and where to turn when something feels off.",
       "forWhom": "For festival-goers, ravers and the friends who look out for them.",
       "inside": [
         "33 chapters, set like a setlist: Know the Pattern, Read the Room, Encore",
@@ -25,7 +25,7 @@
     },
     "feminine": {
       "title": "The Sovereign Divine Feminine",
-      "statement": "Precise words that still work at 2 a.m. Forty-two chapters name the moves used to control women at home, at work and inside institutions, then hand you the counter-move, the script, and the language that HR, courts and doctors actually respond to. Power reclaimed, without making men the enemy.",
+      "statement": "Forty-two chapters name the moves used to control women at home, at work and inside institutions, then hand you the counter-move, the script, and the language that HR, courts and doctors actually respond to. Your power reclaimed, without making men the enemy.",
       "forWhom": "For women who know something is wrong and need it named, now.",
       "inside": [
         "42 chapters, each from a real scene to a counter-move",
@@ -33,11 +33,11 @@
         "A translator from what happened to what systems hear",
         "Safety planning and the long work of healing"
       ],
-      "shelfLine": "Name the move, answer it, and take your power back."
+      "shelfLine": "Precise words that still work at 2 a.m."
     },
     "children": {
       "title": "Playground Protectors",
-      "statement": "The words most of us only found as adults, given to children while they can still protect them. Twenty-eight illustrated missions turn tricky people and playground hurt into something a child can spot, name and answer, as the hero of the story, never its victim.",
+      "statement": "Most of us only found the words for what hurt us as adults. This book gives them to children while they can still use them. Twenty-eight illustrated missions turn tricky people and playground hurt into something a child can spot, name and answer, as the hero of the story and never its victim, with Wait-a-Minute Feelings, Power-Ups, and notes for the parents and teachers reading beside them.",
       "forWhom": "For children 5 and up, read together with a parent, carer or teacher.",
       "inside": [
         "28 missions",
@@ -49,7 +49,7 @@
     },
     "fractal": {
       "title": "The Fractal",
-      "statement": "It was never about one person. The cycle you survived at the kitchen table runs, stage for stage, through churches, workplaces, hospitals, housing and governments. See it once and you stop blaming yourself for being caught, because the pattern was built to catch people.",
+      "statement": "It was never about one person. The cycle you survived at the kitchen table runs, stage for stage, through churches, workplaces, hospitals, housing and governments: eight stages, thirty techniques and thirty sectors of life, seen at the scale of a person, an institution and a civilization. See it once and you stop blaming yourself for being caught, because the pattern was built to catch people.",
       "forWhom": "For anyone who keeps meeting the same shape in different places.",
       "inside": [
         "8 stages, from Idealize to Replace",
@@ -62,7 +62,7 @@
     },
     "fracture": {
       "title": "The Fracture",
-      "statement": "Not a theory. A receipt. About fifty trillion dollars moved over forty-three years, traced through thirty pipelines and six self-sustaining loops, every figure from the public record. It shows why the structure survives every change of faces, and where it can actually be moved.",
+      "statement": "Not a theory. A receipt. About fifty trillion dollars moved over forty-three years, traced through thirty pipelines and six self-sustaining loops, every figure from the public record. For workers, organizers and legal-aid lawyers who are told it is just the economy, it shows why the structure survives every change of faces, and where it can actually be moved.",
       "forWhom": "For workers, organizers, legal-aid lawyers and anyone told it is just the economy.",
       "inside": [
         "About $50 trillion over 43 years",
@@ -73,7 +73,7 @@
     },
     "loop": {
       "title": "The Loop",
-      "statement": "You are not weak. You are up against a machine built to learn you. This book takes the shame out of the scroll: how feeds, apps, ads and now chatbots are engineered to hold attention, who profits from your data, what it does to belief and to kids, and the counter-moves that give your time and your data back.",
+      "statement": "You are not weak. You are up against a machine built to learn you. This book takes the shame out of the scroll: how feeds, apps, ads and now chatbots are engineered to hold attention, who profits from your data, what it does to belief and to kids, and the counter-moves that win your time and your data back.",
       "forWhom": "For anyone who has lost an evening to a feed and blamed themselves for it.",
       "inside": [
         "10 parts, from the mechanics to getting your data back",
@@ -84,7 +84,7 @@
     },
     "scale": {
       "title": "The Weighing",
-      "statement": "The hardest skill in the library: being right about people. It guards against both failures at once, being fooled and wrongly calling someone a manipulator, with tests that hold up, a check on your own read, and a way back to trusting again.",
+      "statement": "The hardest skill in the library is being right about people. This book guards against both failures at once: being fooled, and wrongly calling someone a manipulator. Six movements, nine tools to keep and worksheets you can use give you tests that hold up, a check on your own read, and a way back to trusting again. For the moment you need to be sure.",
       "forWhom": "For anyone who has started to see manipulation everywhere and wants to be sure.",
       "inside": [
         "6 movements",
@@ -95,7 +95,7 @@
     },
     "faith": {
       "title": "The Sacred Divide",
-      "statement": "Honor the faith. Name the machinery. Thirty-four religious traditions, each held to the same evidence standard, so no faith is singled out and none is spared. For believers it shows where the leverage is inside; for those leaving, what control costs and how people get out.",
+      "statement": "Honor the faith. Name the machinery. Thirty-four religious traditions in ten families, each held to the same evidence standard, so no faith is singled out and none is spared. For believers it shows where the leverage sits inside; for those leaving, what control costs and how people get out. Every claim sourced.",
       "forWhom": "For believers, doubters, those leaving and those who love them.",
       "inside": [
         "34 traditions in 10 families",
@@ -107,7 +107,7 @@
     },
     "silence": {
       "title": "The Silence",
-      "statement": "The question nobody asked you, finally asked. A plain, unflinching book for men in coercive relationships: what partner abuse looks like when it happens to a man, why it is so hard to say out loud, what the law says, and where real help is. It stands beside the book for women, never against it.",
+      "statement": "The question nobody asked you, finally asked. A plain, unflinching book for men in coercive relationships: what partner abuse looks like when it happens to a man, why it is so hard to say out loud, what the police, courts and law actually do, and where real help is, with leaving and the children covered. It stands beside the book for women, never against it.",
       "forWhom": "For men in the US living with a controlling partner, and the people who worry about them.",
       "inside": [
         "81 chapters in 10 parts",
@@ -119,7 +119,7 @@
     },
     "atwill": {
       "title": "At Will",
-      "statement": "When work itself becomes the abuser. The pressure, the performance plan, the slow isolation, the algorithm that runs your shifts: named move by move, with what is legal, what is not, what you are owed in your state, and the record-keeping habit to start long before you ever need a lawyer.",
+      "statement": "When work itself becomes the abuser. The pressure, the performance plan, the slow isolation, the algorithm that runs your shifts: named move by move, with what is legal, what is not, what you are owed in your state, and the record-keeping habit to start long before you ever need a lawyer. For US workers who cannot tell whether what is happening to them is illegal.",
       "forWhom": "For US workers who feel squeezed and cannot tell whether it is illegal.",
       "inside": [
         "83 chapters in 8 parts",
@@ -130,7 +130,7 @@
     },
     "slowtake": {
       "title": "The Slow Take",
-      "statement": "Protect your parent without taking their life from them. For the son or daughter watching a parent's money drain away, to scams, family, new romance or caregivers: what to look for in the paper trail, what to say in the hard conversation, who to call, and how to keep their dignity intact.",
+      "statement": "Protect your parent without taking their life from them. For the son or daughter watching a parent’s money drain away to scams, family, a new romance or caregivers: what to look for in the paper trail, what to say in the hard conversation, who to call, and how to keep their dignity intact.",
       "forWhom": "For adult children in the US worried about a parent's money.",
       "inside": [
         "76 chapters in 10 parts",
@@ -141,7 +141,7 @@
     },
     "longafter": {
       "title": "The Long After",
-      "statement": "Leaving was not the end of it. This is the patient companion for the years after: the contact that continues, the courts, the children, the body that will not stand down, and the slow, real rebuilding, with no timeline telling you that you should be over it by now.",
+      "statement": "Leaving was not the end of it. This is the patient companion for the years after: the contact that continues, the courts, the children, the body that will not stand down, and the slow, real rebuilding.",
       "forWhom": "For anyone who has left and is still living with what follows.",
       "inside": [
         "83 chapters in 10 parts",
@@ -149,7 +149,7 @@
         "Courts, contact and children",
         "Rebuilding, at your pace"
       ],
-      "shelfLine": "For the years after leaving, at your own pace."
+      "shelfLine": "No timeline telling you to be over it by now."
     },
     "repair": {
       "title": "The Repair",
@@ -164,7 +164,7 @@
     },
     "playbook": {
       "title": "The Pattern Decoder",
-      "statement": "The precise name for what is happening to you, before someone else names it for you. 335 tactics in plain words: what each looks like, how to tell whether it really fits, and what you can do, safely.",
+      "statement": "The precise name for what is happening to you, before someone else names it for you. 335 tactics in plain words: what each looks like, how to tell it from its look-alikes, and what you can do, safely, with safety first where it matters.",
       "forWhom": "For the moment you need the word.",
       "inside": [
         "335 tactics",
