@@ -91,13 +91,13 @@ function setY(v){y=v;sheet.style.setProperty('--y',v+'px');
 function layout(){
   if(desk.matches){H=100;halfY=0;return}
   const sh=sheet.offsetHeight,top=sheet.getBoundingClientRect().top,nb=$('#sh-peek').getBoundingClientRect().bottom;
-  H=sh+48;halfY=Math.max(0,Math.round(sh-Math.min(nb-top+24+sab.offsetHeight,innerHeight*.7,sh)));
+  H=sh+48;halfY=Math.max(0,Math.round(sh-Math.min(nb-top+24+sab.offsetHeight,innerHeight*.86,sh)));
 }
 function fill(slug){
   const b=bySlug[slug];cur=slug;
-  $('#sh-t').textContent=b.title;$('#sh-l').textContent=b.line;$('#sh-d').textContent=b.desc;$('#sh-f').textContent=b.for;
+  $('#sh-t').textContent=b.title;$('#sh-l').textContent=b.shelfLine;$('#sh-s').textContent=b.statement;$('#sh-f').textContent=b.forWhom;const fx=$('#sh-facts');fx.replaceChildren(...(b.inside||[]).map(t=>{const li=document.createElement('li');li.textContent=t;return li}));fx.hidden=!(b.inside&&b.inside.length);const q=$('#sh-q');q.textContent=b.quote||'';q.hidden=!b.quote;
   shImg.src=b.img;shImg.style.setProperty('--crop',b.crop);shCover.style.setProperty('--ar',b.w+'/'+b.h);shCover.style.setProperty('--crop',b.crop);
-  goB.href='/'+b.slug;
+  goB.href=b.readHref;
   const i=list.indexOf(slug);$('#sh-n').textContent=(i+1)+' of '+list.length;
   prevB.setAttribute('aria-disabled',String(i<=0));nextB.setAttribute('aria-disabled',String(i>=list.length-1));
   shBody.classList.remove('scrolls');shBody.scrollTop=0;requestAnimationFrame(()=>shBody.classList.toggle('scrolls',shBody.scrollHeight>shBody.clientHeight+1));
@@ -160,6 +160,7 @@ function step(dir){
   if(!sheetOpen)return;const i=list.indexOf(cur),n=i+dir;if(n<0||n>=list.length){bump(dir);return}
   const old=cardOf(cur);old&&old.classList.remove('is-away');
   if(flip){flipToken++;flip.cancel();endFlyer()}
+  if(document.startViewTransition&&!reduce.matches){document.startViewTransition(()=>fill(list[n]));$('#sh-t').focus({preventScroll:true});return}
   fill(list[n]);
   if(!reduce.matches)sw().forEach((el,k)=>el.animate([{opacity:0,transform:`translateX(${dir*28}px)`},{opacity:1,transform:'none'}],{duration:340,delay:k*28,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'}));
   $('#sh-t').focus({preventScroll:true});
@@ -273,6 +274,55 @@ slides.forEach((s,i)=>{const f=$('.fig',s);let timer=0,sx=0,sy=0;
   f.addEventListener('pointermove',e=>{if(timer&&Math.hypot(e.clientX-sx,e.clientY-sy)>8){clearTimeout(timer);timer=0}});
   ['pointerup','pointercancel','pointerleave'].forEach(n=>f.addEventListener(n,()=>{clearTimeout(timer);timer=0;release()}));
   f.addEventListener('contextmenu',e=>e.preventDefault())});
+
+/* =====================================================================
+   v23 finish (2026-12-18): first-impression upgrades. Nothing stored, nothing fetched.
+   ===================================================================== */
+const root=document.documentElement,hero=$('#top'),art=$('#art-stage');
+const CHIP={x:35.3,y:68};
+
+/* 2. the lamp follows you across the hero (mouse: live; touch: goes where you tap, then drifts home once) */
+let lx=CHIP.x,ly=CHIP.y,tx=CHIP.x,ty=CHIP.y,lraf=0,homeT=0;
+function lampPaint(){art.style.setProperty('--hx',lx.toFixed(2)+'%');art.style.setProperty('--hy',ly.toFixed(2)+'%')}
+function lampLoop(){lx+=(tx-lx)*.14;ly+=(ty-ly)*.14;lampPaint();
+  if(Math.abs(tx-lx)+Math.abs(ty-ly)>.05)lraf=requestAnimationFrame(lampLoop);else{lx=tx;ly=ty;lampPaint();lraf=0}}
+function lampTo(x,y){tx=clamp(x,-10,110);ty=clamp(y,-10,110);if(reduce.matches){lx=tx;ly=ty;lampPaint();return}if(!lraf)lraf=requestAnimationFrame(lampLoop)}
+function artPct(e){const r=art.getBoundingClientRect();return[(e.clientX-r.left)/r.width*100,(e.clientY-r.top)/r.height*100]}
+lampPaint();art.style.setProperty('--hl','0');
+setTimeout(()=>art.style.setProperty('--hl',reduce.matches?'.4':'.6'),reduce.matches?0:900);
+hero.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||reduce.matches)return;const[x,y]=artPct(e);
+  if(x<0||x>100||y<0||y>100)lampTo(CHIP.x,CHIP.y);else lampTo(x,y)},{passive:true});
+hero.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')lampTo(CHIP.x,CHIP.y)});
+hero.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'||reduce.matches)return;const[x,y]=artPct(e);lampTo(x,y);
+  clearTimeout(homeT);homeT=setTimeout(()=>lampTo(CHIP.x,CHIP.y),1400)},{passive:true});
+
+/* 3. depth: the far plane and the figure part a little as you scroll (capped at 24px) */
+let praf=0;function depth(){praf=0;const v=reduce.matches?0:clamp(scrollY,0,400);art.style.setProperty('--py',v.toFixed(1))}
+addEventListener('scroll',()=>{if(!praf&&scrollY<innerHeight*1.5)praf=requestAnimationFrame(depth)},{passive:true});depth();
+
+/* 4. the sheen on each cover moves with the light (pointer on desktop, position on the rail by touch) */
+let sraf2=0;function sheen(){sraf2=0;for(const b of books){if(b.hidden)continue;const r=b.getBoundingClientRect();
+  if(r.bottom<0||r.top>innerHeight)continue;const ref=px!==null?px:innerWidth*.45;
+  b.style.setProperty('--shx',clamp(50+(r.left+r.width/2-ref)/r.width*30,8,92).toFixed(1)+'%')}}
+const sheenSoon=()=>{if(!sraf2)sraf2=requestAnimationFrame(sheen)};
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse')sheenSoon()},{passive:true});
+addEventListener('scroll',sheenSoon,{passive:true});$('#shelf').addEventListener('scroll',sheenSoon,{passive:true});
+
+/* 6 + 7. entrances and settling ink: CSS scroll timelines where supported, a one-time observer otherwise */
+if(!CSS.supports('animation-timeline','view()')&&!reduce.matches&&'IntersectionObserver' in window){
+  root.classList.add('js-rv');
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{rootMargin:'0px 0px -12% 0px'});
+  $$('.rv,h2.ink').forEach(el=>io.observe(el));
+}
+
+/* 8. the Sources figure counts up to its real total once, when it arrives (the link's label always holds the number) */
+const cnt=$('#src-count');
+if(cnt&&!reduce.matches&&'IntersectionObserver' in window&&cnt.getBoundingClientRect().top>innerHeight){
+  const to=+cnt.dataset.to,fmt=n=>n.toLocaleString('en-US');cnt.textContent='0';
+  const io2=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;io2.disconnect();const t0=performance.now(),D=1600;
+    (function tick(t){const k=clamp((t-t0)/D,0,1),e=1-Math.pow(1-k,4);cnt.textContent=fmt(Math.round(to*e));if(k<1)requestAnimationFrame(tick)})(t0)},{threshold:.6});
+  io2.observe(cnt);
+}
 
 onScroll();light();
 window.__nfc={openSheet,closeSheet,setGroup,get open(){return sheetOpen}};

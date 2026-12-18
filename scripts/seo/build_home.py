@@ -161,6 +161,7 @@ def main():
     assert not left, f"unfilled slots: {left}"
     # rule 8 and rule 2: no relative asset paths, no outside requests from the page itself
     assert not re.search(r'(?:src|href)="(?:media|fonts|f)/', page), "relative asset path"
+    assert not re.search(r'url\((?![\'"]?(?:data:|/|#|%23))', page), "relative url() in CSS (rule 8: absolute paths only)"
     assert not re.search(r'<(?:script|link|img|iframe)[^>]+(?:src|href)="https?://', page), "outside request in the page"
     assert "cloudflareinsights" not in page and "api/visits" not in page, "tracking in the homepage source"
     (HUB / "catalogue-redesign.html").write_text(page)

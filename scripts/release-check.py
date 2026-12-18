@@ -150,6 +150,13 @@ ROWS = {
         ("catalogue-redesign.html", "fractal2-corporate", "none", "PRO-AUDIT: JSON-LD Fractal2"),
         ("robots.txt", "entertainment/sitemap.xml", "none", "PRO-AUDIT: robots"),
         ("sitemap.xml", "/music", "none", "PRO-AUDIT: /music hidden"),
+        ("catalogue-redesign.html", 'href="/about"', "has", "Owner 2026-12-17: About is a link that takes you there"),
+        ("catalogue-redesign.html", 'href="/sources"', "has", "Owner 2026-12-17: Sources link with its own cover"),
+        ("catalogue-redesign.html", "Leave now", "has", "Owner 2026-12-17: keep Leave now"),
+        ("catalogue-redesign.html", "It was never about one person", "has", "Owner 2026-12-18: framework book statements (BOOK-COPY.json)"),
+        ("*.html", "api/visits", "none", "Owner 2026-12-18: no tracking of any kind"),
+        ("sitemap.xml", "/sources", "has", "Owner 2026-12-17: Sources reachable"),
+        ("sitemap.xml", "/about", "has", "Owner 2026-12-17: About reachable"),
     ],
     # The four remakes: checked in the folder that deploys (library/<slug>) once v5 is promoted there.
     "atwill": [("*.html", "Congressional Research Service", "has", "Research pass 15")],
