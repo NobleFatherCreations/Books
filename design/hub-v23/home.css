@@ -563,3 +563,9 @@ h2.arrive::after{animation:nf-rule .9s var(--ease) both}
 .p-also a,.f-sm a{padding-block:14px}
 .f-social a,.elsewhere a{min-width:44px}
 @media(max-width:599px){.hero-copy h1{max-width:none;font-size:clamp(40px,11.2vw,47px)}}
+
+/* v23.5 long-form sections inside a book sheet (owner order 2026-12-18: what it is / the content / the intent / what makes it different) */
+.sh-sec{display:grid;gap:var(--s2);margin-bottom:var(--s4)}
+.sh-sec h3{margin:var(--s3) 0 0;font:600 var(--t-small)/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+.sh-sec h3:first-child{margin-top:0}
+.sh-sec p{margin:0;max-width:62ch;font:400 17px/1.65 var(--serif);color:var(--paper)}
