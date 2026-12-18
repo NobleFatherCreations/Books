@@ -47,7 +47,7 @@ SKIP_PARTS = {"_undeployed", "og-src"}  # og-src = social-card render sources, n
 def deployable_paths():
     """Every page source the live site serves, from the sites.json registry."""
     d = json.loads((ROOT / "sites.json").read_text())
-    paths = [HOMEPAGE, ROOT / "hub/topics.html"]
+    paths = [HOMEPAGE, ROOT / "hub/topics.html", ROOT / "hub/about.html", ROOT / "hub/sources.html"]
     projects = d["projects"]
     entries = list(projects.values()) if isinstance(projects, dict) else list(projects)
     entries += [e for e in d.get("craftBusiness", []) if isinstance(e, dict)]

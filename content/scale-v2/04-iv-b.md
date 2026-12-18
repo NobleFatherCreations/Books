@@ -413,7 +413,7 @@ Usually because the structure rewarded doing nothing. The people you told may ha
 
 If you've wondered whether you reported it badly or too late, that's an understandable worry, and it points at you when it should point at the chain. If what happened to you was abuse, a specialist service can support you while you decide what to do: [Find help](/longafter/find-help).
 
-The psychologists Carly Smith and Jennifer Freyd gave this a name in 2014: **institutional betrayal**, an institution harming the people who depend on it, including by failing to respond well when someone reports it. Their work treats the institution's response as a harm of its own, on top of whatever happened first. The Pattern Decoder's page is [institutional betrayal](/playbook/institutional-betrayal).
+The psychologist Jennifer Freyd gave this a name in 2008, and set it out with Carly Parnitzke Smith in 2014: **institutional betrayal**, an institution harming the people who depend on it, including by failing to respond well when someone reports it. Their work treats the institution's response as a harm of its own, on top of whatever happened first. The Pattern Decoder's page is [institutional betrayal](/playbook/institutional-betrayal).
 
 ## Draw the org chart
 

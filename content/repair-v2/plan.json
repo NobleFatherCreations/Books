@@ -191,7 +191,11 @@
    "title": "Where are you right now?",
    "minutes": 7,
    "keyword": "am I the problem in my relationship",
-   "keywords2": [],
+   "keywords2": [
+    "am I the toxic one in my relationship",
+    "I think I'm the abusive one",
+    "how to stop being abusive in a relationship"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true,
@@ -206,7 +210,11 @@
    "title": "If you’re about to hurt someone",
    "minutes": 7,
    "keyword": "I'm scared I'm going to hurt my wife",
-   "keywords2": [],
+   "keywords2": [
+    "how to stop myself from hitting my partner",
+    "I'm afraid I'll hurt my girlfriend",
+    "what to do when you're about to lose control"
+   ],
    "decoder": [
     "rage-as-regulation",
     "intimidation"
@@ -224,10 +232,15 @@
    "title": "If you are dangerous",
    "minutes": 6,
    "keyword": "am I dangerous to my partner",
-   "keywords2": [],
+   "keywords2": [
+    "signs I'm dangerous to my partner",
+    "am I a danger to my wife",
+    "domestic violence danger signs"
+   ],
    "decoder": [
     "intimidation",
-    "fear-installation"
+    "fear-installation",
+    "emotional-blackmail-via-self-harm-threats"
    ],
    "heavy": true,
    "new": false,
@@ -242,8 +255,14 @@
    "title": "When the shame gets dangerous",
    "minutes": 7,
    "keyword": "I hate myself for how I treated my wife",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "I ruined my family I want to die",
+    "I hate myself for hurting my girlfriend",
+    "suicidal after domestic violence arrest"
+   ],
+   "decoder": [
+    "emotional-blackmail-via-self-harm-threats"
+   ],
    "heavy": true,
    "new": true,
    "status": "new",
@@ -257,7 +276,11 @@
    "title": "If someone handed you this book",
    "minutes": 7,
    "keyword": "my wife gave me a book about abusive men",
-   "keywords2": [],
+   "keywords2": [
+    "my wife sent me a book about abusive men",
+    "partner gave me a book about abuse",
+    "girlfriend gave me a book about abuse"
+   ],
    "decoder": [
     "weaponized-therapy-speak"
    ],
@@ -273,8 +296,12 @@
    "n": 6,
    "title": "How to use this book",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "book for anyone who has hurt someone close",
+   "keywords2": [
+    "book for people who are abusive",
+    "how to stop being abusive book",
+    "self help for abusive behavior"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true,
@@ -288,8 +315,13 @@
    "n": 7,
    "title": "Outside the US",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "help to stop being abusive uk",
+   "keywords2": [
+    "respect phoneline",
+    "men's referral service",
+    "perpetrator helpline uk",
+    "help for men who use violence"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true,
@@ -303,7 +335,7 @@
    "n": 8,
    "title": "You looked it up",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "am I abusive",
    "keywords2": [
     "I think I'm the problem in my relationship",
     "why do I hurt the people I love",
@@ -386,7 +418,7 @@
    "n": 12,
    "title": "The two performances",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "keep apologizing and nothing changes",
    "keywords2": [
     "I keep apologizing but nothing changes",
     "why do my apologies not work",
@@ -408,7 +440,7 @@
    "n": 13,
    "title": "The honesty floor",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "admissions that come first",
    "keywords2": [
     "how to take responsibility for hurting someone",
     "how to admit I was wrong to my partner",
@@ -430,7 +462,7 @@
    "n": 14,
    "title": "Who this is not for",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "who this book is not for",
    "keywords2": [
     "how to prove I'm not abusive",
     "books for abusive partners who want to change"
@@ -450,7 +482,7 @@
    "n": 15,
    "title": "What changes and what doesn’t",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "does changing my behavior earn them back",
    "keywords2": [
     "will my ex come back if I change",
     "can an abusive person change",
@@ -639,7 +671,7 @@
    "n": 23,
    "title": "The inventory",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "how to face what I did",
    "keywords2": [
     "how to take accountability for hurting someone",
     "how to face what I did",
@@ -660,7 +692,7 @@
    "n": 24,
    "title": "The ones you knew about at the time",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "why did I do it if I knew it was wrong",
    "keywords2": [
     "why do I do things I know are wrong",
     "why do I hurt the people I love",
@@ -681,7 +713,7 @@
    "n": 25,
    "title": "The ones you didn’t",
    "minutes": 7,
-   "keyword": "",
+   "keyword": "what did I do that I didn't notice",
    "keywords2": [
     "intent vs impact",
     "I didn't realize I was hurting her",
@@ -700,7 +732,7 @@
    "n": 26,
    "title": "The pattern you’d name instantly in someone else",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "would I call it abuse if a friend did it",
    "keywords2": [
     "would I call it abuse if a friend did it",
     "how to see my own behavior objectively",
@@ -721,7 +753,7 @@
    "n": 27,
    "title": "Your own file",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "is my behavior a pattern",
    "keywords2": [
     "is my behavior a pattern",
     "signs abuse is escalating",
@@ -766,7 +798,7 @@
    "n": 29,
    "title": "What your apologies have actually been for",
    "minutes": 8,
-   "keyword": "",
+   "keyword": "why do I keep apologizing and doing it again",
    "keywords2": [
     "keep apologizing but nothing changes",
     "why do i keep apologizing and doing it again",
@@ -815,7 +847,7 @@
    "n": 31,
    "title": "The cost you can name, and the cost you can’t",
    "minutes": 9,
-   "keyword": "",
+   "keyword": "what has this cost them",
    "keywords2": [
     "effects of emotional abuse on a partner",
     "how emotional abuse affects someone long term",
@@ -836,8 +868,12 @@
    "n": 32,
    "title": "The difference, and why it’s practical",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "is my childhood an excuse",
+   "keywords2": [
+    "is my childhood an excuse",
+    "explanation vs excuse for abuse",
+    "excuses for abusive behavior"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -852,7 +888,11 @@
    "title": "What you were taught",
    "minutes": 8,
    "keyword": "abusive because of my childhood",
-   "keywords2": [],
+   "keywords2": [
+    "abusive because of how I was raised",
+    "learned abusive behavior from parents",
+    "generational abuse cycle"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -867,8 +907,14 @@
    "title": "If you were hurt too",
    "minutes": 7,
    "keyword": "I was abused and now I'm abusive",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "abused as a child now abusive",
+    "childhood trauma and abusive behavior",
+    "adverse childhood experiences and abuse"
+   ],
+   "decoder": [
+    "competitive-victimhood"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -881,9 +927,15 @@
    "n": 35,
    "title": "Fear",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "controlling behavior from fear",
+   "keywords2": [
+    "fear of abandonment controlling",
+    "controlling behavior from fear",
+    "anxious attachment and control"
+   ],
+   "decoder": [
+    "monitoring-surveillance"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -896,8 +948,12 @@
    "n": 36,
    "title": "What you were getting",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "what did I get out of it",
+   "keywords2": [
+    "why do I keep being controlling",
+    "what abusers get out of abuse",
+    "payoff of controlling behavior"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -912,10 +968,15 @@
    "title": "What you believe you’re owed",
    "minutes": 7,
    "keyword": "why do I want to control my partner",
-   "keywords2": [],
+   "keywords2": [
+    "entitlement in relationships",
+    "why do abusers feel entitled",
+    "sense of entitlement and control"
+   ],
    "decoder": [
     "behavior-control",
-    "moving-goalposts"
+    "moving-goalposts",
+    "demand-for-gratitude"
    ],
    "heavy": false,
    "new": true,
@@ -929,10 +990,16 @@
    "n": 38,
    "title": "Power you didn’t notice holding",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "what power did I have",
+   "keywords2": [
+    "power imbalance in relationships",
+    "power dynamics in abusive relationships",
+    "financial power imbalance in marriage"
+   ],
    "decoder": [
-    "financial-control"
+    "financial-control",
+    "financial-dependence-by-design",
+    "document-confiscation"
    ],
    "heavy": false,
    "new": false,
@@ -946,10 +1013,15 @@
    "n": 39,
    "title": "The story you told yourself while doing it",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "what were you telling yourself",
+   "keywords2": [
+    "how abusers justify their behavior",
+    "moral disengagement examples",
+    "why do abusers think they are the victim"
+   ],
    "decoder": [
-    "revisionist-history"
+    "revisionist-history",
+    "moral-disengagement"
    ],
    "heavy": false,
    "new": false,
@@ -964,9 +1036,14 @@
    "title": "It’s not an anger problem",
    "minutes": 7,
    "keyword": "anger management for abusive husband",
-   "keywords2": [],
+   "keywords2": [
+    "do anger management classes work for domestic violence",
+    "anger management vs batterer intervention program",
+    "is abuse an anger problem"
+   ],
    "decoder": [
-    "rage-as-regulation"
+    "rage-as-regulation",
+    "performative-public-affection-dr-jekyll-and-mr-hyde"
    ],
    "heavy": false,
    "new": true,
@@ -981,7 +1058,11 @@
    "title": "Substance, exhaustion, and the thing you were avoiding",
    "minutes": 9,
    "keyword": "I'm only abusive when I drink",
-   "keywords2": [],
+   "keywords2": [
+    "alcohol and domestic violence",
+    "abusive only when drunk",
+    "does alcohol cause abuse"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -996,7 +1077,11 @@
    "title": "Whether you have a condition",
    "minutes": 10,
    "keyword": "can a narcissist change",
-   "keywords2": [],
+   "keywords2": [
+    "NPD treatment",
+    "can personality disorders be treated",
+    "ADHD and domestic violence"
+   ],
    "decoder": [
     "accountability-evasion-via-diagnosis-trash-can-diagnosis"
    ],
@@ -1012,8 +1097,12 @@
    "n": 43,
    "title": "What it was like on the other side",
    "minutes": 9,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "how did my behavior affect my partner",
+   "keywords2": [
+    "how did my behavior affect my partner",
+    "what is it like living with an abusive partner",
+    "walking on eggshells around my partner"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -1027,11 +1116,16 @@
    "n": 44,
    "title": "Why they stayed",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "why do people stay in abusive relationships",
+   "keywords2": [
+    "why do people stay in abusive relationships",
+    "why did she stay if I was abusive",
+    "why didn't she just leave"
+   ],
    "decoder": [
     "loyalty-binds",
-    "fear-installation"
+    "fear-installation",
+    "trauma-bonding"
    ],
    "heavy": false,
    "new": false,
@@ -1045,10 +1139,15 @@
    "n": 45,
    "title": "What you took that isn’t obvious",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "long term effects of gaslighting",
+   "keywords2": [
+    "long term effects of gaslighting",
+    "what is perspecticide",
+    "my partner doesn't trust her own judgment anymore"
+   ],
    "decoder": [
-    "perspecticide"
+    "perspecticide",
+    "gaslighting"
    ],
    "heavy": false,
    "new": false,
@@ -1062,10 +1161,15 @@
    "n": 46,
    "title": "The people you isolated them from",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "am I isolating my partner",
+   "keywords2": [
+    "am I isolating my partner",
+    "signs of isolation in a relationship",
+    "is isolating your partner abuse"
+   ],
    "decoder": [
-    "isolation"
+    "isolation",
+    "flying-monkeys-proxy-recruitment"
    ],
    "heavy": false,
    "new": false,
@@ -1080,7 +1184,11 @@
    "title": "What they owe you",
    "minutes": 6,
    "keyword": "how to get my wife to forgive me",
-   "keywords2": [],
+   "keywords2": [
+    "will she ever forgive me for being abusive",
+    "does my ex owe me a second chance",
+    "how to get forgiveness from someone you hurt"
+   ],
    "decoder": [
     "forced-forgiveness-weaponized-forgiveness"
    ],
@@ -1097,9 +1205,14 @@
    "title": "What contact costs them",
    "minutes": 7,
    "keyword": "how to get my ex back after being abusive",
-   "keywords2": [],
+   "keywords2": [
+    "why won't my ex talk to me",
+    "is it harassment to keep texting my ex",
+    "should i text my ex after being abusive"
+   ],
    "decoder": [
-    "hoovering-relief-bait"
+    "hoovering-relief-bait",
+    "flying-monkeys-proxy-recruitment"
    ],
    "heavy": false,
    "new": false,
@@ -1114,9 +1227,14 @@
    "title": "When your partner is also hurting you",
    "minutes": 7,
    "keyword": "mutual abuse",
-   "keywords2": [],
+   "keywords2": [
+    "my wife hits me but i'm abusive too",
+    "is it abuse if we both hit each other",
+    "what is violent resistance"
+   ],
    "decoder": [
-    "false-equivalence"
+    "false-equivalence",
+    "competitive-victimhood"
    ],
    "heavy": false,
    "new": true,
@@ -1131,7 +1249,11 @@
    "title": "When they leave",
    "minutes": 7,
    "keyword": "she left me because I was abusive",
-   "keywords2": [],
+   "keywords2": [
+    "my wife left me because I was abusive",
+    "how to get my wife back after being abusive",
+    "she left me and I can't stop texting her"
+   ],
    "decoder": [
     "hoovering-relief-bait",
     "love-bombing",
@@ -1150,9 +1272,14 @@
    "title": "Protective orders and no-contact orders",
    "minutes": 7,
    "keyword": "served with a restraining order what do I do",
-   "keywords2": [],
+   "keywords2": [
+    "what happens if you violate a restraining order",
+    "can I text her back if I have a restraining order",
+    "temporary restraining order hearing"
+   ],
    "decoder": [
-    "legal-abuse"
+    "legal-abuse",
+    "blame-shifting"
    ],
    "heavy": true,
    "new": true,
@@ -1167,8 +1294,14 @@
    "title": "If you were arrested",
    "minutes": 7,
    "keyword": "arrested for domestic violence first time",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what happens after a domestic violence arrest",
+    "no contact order after domestic violence arrest",
+    "do I need a lawyer for a domestic violence misdemeanor"
+   ],
+   "decoder": [
+    "guilt-tripping"
+   ],
    "heavy": true,
    "new": true,
    "status": "new",
@@ -1182,8 +1315,14 @@
    "title": "Firearms and what the law requires",
    "minutes": 7,
    "keyword": "do I have to give up my guns restraining order",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "domestic violence misdemeanor gun ban",
+    "can you own a gun with a protective order",
+    "United States v. Rahimi"
+   ],
+   "decoder": [
+    "intimidation"
+   ],
    "heavy": true,
    "new": true,
    "status": "new",
@@ -1196,8 +1335,12 @@
    "n": 54,
    "title": "The legal picture",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "domestic violence laws in my state",
+   "keywords2": [
+    "domestic violence laws by state",
+    "free lawyer for a restraining order hearing",
+    "how to find legal aid near me"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true,
@@ -1212,7 +1355,11 @@
    "title": "The children who watched",
    "minutes": 9,
    "keyword": "effects of domestic violence on children",
-   "keywords2": [],
+   "keywords2": [
+    "how does domestic violence affect children",
+    "do kids remember parents fighting",
+    "effects of yelling in front of kids"
+   ],
    "decoder": [
     "parentification"
    ],
@@ -1229,10 +1376,16 @@
    "title": "Using the children",
    "minutes": 7,
    "keyword": "using kids against your ex",
-   "keywords2": [],
+   "keywords2": [
+    "using children as pawns in divorce",
+    "asking kids about the other parent",
+    "badmouthing the other parent to kids"
+   ],
    "decoder": [
     "children-as-leverage",
-    "triangulation"
+    "triangulation",
+    "interrogation",
+    "smear-campaigns"
    ],
    "heavy": false,
    "new": true,
@@ -1247,8 +1400,15 @@
    "title": "What your children need from you now",
    "minutes": 7,
    "keyword": "how to be a better father after domestic violence",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to repair my relationship with my kids after abuse",
+    "Caring Dads program",
+    "how to apologize to my kids for yelling"
+   ],
+   "decoder": [
+    "role-reversal-traps",
+    "legal-abuse"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1262,8 +1422,15 @@
    "title": "Co-parenting after you’ve caused harm",
    "minutes": 7,
    "keyword": "co-parenting after domestic violence",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "parallel parenting after domestic violence",
+    "court ordered co-parenting app",
+    "co-parenting with a protective order"
+   ],
+   "decoder": [
+    "children-as-leverage",
+    "legal-abuse"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1277,8 +1444,14 @@
    "title": "Supervised visitation and child protective services",
    "minutes": 7,
    "keyword": "supervised visitation domestic violence",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how long does supervised visitation last",
+    "supervised visitation rules for parents",
+    "what happens in a CPS investigation"
+   ],
+   "decoder": [
+    "interrogation"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1291,8 +1464,12 @@
    "n": 60,
    "title": "If your thoughts about a child worry you",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "worried about thoughts about a child",
+   "keywords2": [
+    "I'm attracted to children help",
+    "Stop It Now helpline",
+    "help for sexual thoughts about children"
+   ],
    "decoder": [],
    "heavy": true,
    "new": true,
@@ -1306,9 +1483,15 @@
    "n": 61,
    "title": "Stopping is not repair",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "how to stop being abusive",
+   "keywords2": [
+    "I stopped hitting her is that enough",
+    "when to apologize after being abusive",
+    "is stopping abuse enough"
+   ],
+   "decoder": [
+    "apologies-without-repair"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1322,7 +1505,11 @@
    "title": "What change actually takes",
    "minutes": 7,
    "keyword": "can abusers change",
-   "keywords2": [],
+   "keywords2": [
+    "how long does it take for an abuser to change",
+    "do abusers ever really change",
+    "stages of change abuser"
+   ],
    "decoder": [
     "accountability-reset"
    ],
@@ -1338,9 +1525,15 @@
    "n": 63,
    "title": "Removing the conditions",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "what triggers abusive behavior",
+   "keywords2": [
+    "how to stop abusive behavior",
+    "how to stop fighting with my partner at night",
+    "anger triggers in relationships"
+   ],
+   "decoder": [
+    "behavior-control"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1353,9 +1546,15 @@
    "n": 64,
    "title": "The moment before",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "how to calm down before I explode",
+   "keywords2": [
+    "how to stop yelling when angry",
+    "early warning signs of anger",
+    "emotional flooding during arguments"
+   ],
+   "decoder": [
+    "rage-as-regulation"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1369,8 +1568,15 @@
    "title": "What to do with the urge",
    "minutes": 8,
    "keyword": "how to stop yelling at my wife",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "how to stop yelling at my husband",
+    "how to take a time out in an argument",
+    "how to walk away from an argument"
+   ],
+   "decoder": [
+    "withholding-silent-treatment",
+    "stonewalling"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1383,9 +1589,15 @@
    "n": 66,
    "title": "When you slip",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "relapse into old behavior",
+   "keywords2": [
+    "I yelled at my wife again",
+    "relapse prevention abusive behavior",
+    "abstinence violation effect"
+   ],
+   "decoder": [
+    "pity-plays"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1398,9 +1610,15 @@
    "n": 67,
    "title": "Warning signs before a slip",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "warning signs of relapse",
+   "keywords2": [
+    "signs of relapse in abusive relationship",
+    "relapse prevention plan anger",
+    "seemingly irrelevant decisions"
+   ],
+   "decoder": [
+    "revisionist-history"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1413,9 +1631,16 @@
    "n": 68,
    "title": "Who has to know",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "accountability partner",
+   "keywords2": [
+    "who to tell about abusing my partner",
+    "accountability partner for anger",
+    "should I tell my therapist I was abusive"
+   ],
+   "decoder": [
+    "flying-monkeys-proxy-recruitment",
+    "minimization"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1429,8 +1654,14 @@
    "title": "Finding real help",
    "minutes": 10,
    "keyword": "help for abusive men",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "help for abusers who want to change",
+    "how to stop being abusive",
+    "abusive behavior counseling near me"
+   ],
+   "decoder": [
+    "weaponized-therapy-speak"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1444,8 +1675,14 @@
    "title": "Batterer intervention programs",
    "minutes": 7,
    "keyword": "batterer intervention program",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "do batterer intervention programs work",
+    "what is a batterer intervention program",
+    "BIPP classes"
+   ],
+   "decoder": [
+    "accountability-reset"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1459,8 +1696,14 @@
    "title": "If a court sent you",
    "minutes": 7,
    "keyword": "court ordered domestic violence classes",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "what happens if you don't complete batterers intervention program",
+    "52 week domestic violence class",
+    "court ordered domestic violence program requirements"
+   ],
+   "decoder": [
+    "malicious-compliance"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1474,9 +1717,14 @@
    "title": "Therapy: what helps and what makes it worse",
    "minutes": 7,
    "keyword": "couples counseling with an abusive partner",
-   "keywords2": [],
+   "keywords2": [
+    "couples therapy with an abusive partner",
+    "therapy for abusive behavior",
+    "should an abuser go to therapy"
+   ],
    "decoder": [
-    "weaponized-therapy-speak"
+    "weaponized-therapy-speak",
+    "false-equivalence"
    ],
    "heavy": false,
    "new": true,
@@ -1490,9 +1738,15 @@
    "n": 73,
    "title": "Drinking, drugs and stopping",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "alcohol and domestic violence",
+   "keywords2": [
+    "will getting sober stop the abuse",
+    "alcohol treatment and domestic violence",
+    "abusive when drunk"
+   ],
+   "decoder": [
+    "accountability-reset"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1506,9 +1760,14 @@
    "title": "What accountability means",
    "minutes": 7,
    "keyword": "how to take accountability",
-   "keywords2": [],
+   "keywords2": [
+    "how to take accountability for hurting someone",
+    "what does accountability mean in a relationship",
+    "taking accountability for emotional abuse"
+   ],
    "decoder": [
-    "accountability-reset"
+    "accountability-reset",
+    "weaponized-therapy-speak"
    ],
    "heavy": false,
    "new": true,
@@ -1523,7 +1782,11 @@
    "title": "What an apology is for",
    "minutes": 8,
    "keyword": "how to apologize to someone you hurt",
-   "keywords2": [],
+   "keywords2": [
+    "how to apologize to your partner",
+    "how to give a sincere apology",
+    "what to say in an apology"
+   ],
    "decoder": [
     "non-apology-apologies"
    ],
@@ -1539,9 +1802,15 @@
    "n": 76,
    "title": "When amends would harm them",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "should I reach out to apologize",
+   "keywords2": [
+    "should I apologize to my ex",
+    "should I contact my ex to apologize",
+    "making amends when they want no contact"
+   ],
+   "decoder": [
+    "hoovering-relief-bait"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1554,8 +1823,12 @@
    "n": 77,
    "title": "The letter you don’t send",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "unsent apology letter",
+   "keywords2": [
+    "unsent letter to ex",
+    "writing a letter you don't send",
+    "apology letter to ex"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -1569,9 +1842,15 @@
    "n": 78,
    "title": "Living amends",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "living amends",
+   "keywords2": [
+    "what is a living amends",
+    "how to make amends without contact",
+    "making amends to someone you can't contact"
+   ],
+   "decoder": [
+    "martyrdom-display"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1585,11 +1864,16 @@
    "title": "Real change or performed change",
    "minutes": 7,
    "keyword": "signs an abuser is really changing",
-   "keywords2": [],
+   "keywords2": [
+    "how to show my wife I've changed",
+    "how to prove you've changed",
+    "signs of real change in an abusive partner"
+   ],
    "decoder": [
     "future-faking",
     "love-bombing",
-    "weaponized-therapy-speak"
+    "weaponized-therapy-speak",
+    "performative-public-affection-dr-jekyll-and-mr-hyde"
    ],
    "heavy": false,
    "new": true,
@@ -1603,9 +1887,15 @@
    "n": 80,
    "title": "If they never forgive you",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "how to live with what you did",
+   "keywords2": [
+    "what if they never forgive me",
+    "living with guilt after hurting someone",
+    "how to forgive yourself for abuse"
+   ],
+   "decoder": [
+    "forced-forgiveness-weaponized-forgiveness"
+   ],
    "heavy": false,
    "new": false,
    "status": "kept",
@@ -1618,8 +1908,12 @@
    "n": 81,
    "title": "If they do",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "forgiveness after abuse",
+   "keywords2": [
+    "they forgave me now what",
+    "forgiveness after emotional abuse",
+    "is it okay to get back together after abuse"
+   ],
    "decoder": [
     "forced-forgiveness-weaponized-forgiveness"
    ],
@@ -1635,10 +1929,15 @@
    "n": 82,
    "title": "Being wrong in public",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "reputation after abuse allegations",
+   "keywords2": [
+    "everyone knows I was abusive",
+    "will domestic violence show up on a background check",
+    "how to face people after abuse allegations"
+   ],
    "decoder": [
-    "smear-campaigns"
+    "smear-campaigns",
+    "legal-abuse"
    ],
    "heavy": false,
    "new": false,
@@ -1652,10 +1951,15 @@
    "n": 83,
    "title": "Telling the people in your life",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "should I tell my family I was abusive",
+   "keywords2": [
+    "how to tell my parents I was abusive",
+    "my family says I wasn't abusive",
+    "should I tell friends about my abusive past"
+   ],
    "decoder": [
-    "smear-campaigns"
+    "smear-campaigns",
+    "flying-monkeys-proxy-recruitment"
    ],
    "heavy": false,
    "new": true,
@@ -1670,8 +1974,15 @@
    "title": "Work and friendships",
    "minutes": 7,
    "keyword": "am I a toxic friend",
-   "keywords2": [],
-   "decoder": [],
+   "keywords2": [
+    "am I a controlling boss",
+    "signs you are a toxic friend",
+    "abusive supervisor signs"
+   ],
+   "decoder": [
+    "credit-theft",
+    "scapegoating"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1684,8 +1995,12 @@
    "n": 85,
    "title": "New relationships, honestly",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "should I tell my new partner I was abusive",
+   "keywords2": [
+    "when to tell a new partner about past abuse",
+    "can abusers change with a new partner",
+    "dating after being abusive"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -1699,8 +2014,12 @@
    "n": 86,
    "title": "Not becoming your worst month",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "how to move on from being abusive",
+   "keywords2": [
+    "how to forgive yourself for being abusive",
+    "feel like a monster for what I did",
+    "how to not let your past define you"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -1714,8 +2033,12 @@
    "n": 87,
    "title": "The people who use this book as a shield",
    "minutes": 8,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "weaponized therapy speak",
+   "keywords2": [
+    "using therapy language to manipulate",
+    "abuser using self help books",
+    "can I tell my partner I'm reading about abuse"
+   ],
    "decoder": [
     "weaponized-therapy-speak"
    ],
@@ -1731,8 +2054,12 @@
    "n": 88,
    "title": "What you can still be",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "good life after hurting someone",
+   "keywords2": [
+    "can an abuser have a good life",
+    "how to live with hurting someone you love",
+    "can I forgive myself for being abusive"
+   ],
    "decoder": [],
    "heavy": false,
    "new": false,
@@ -1746,9 +2073,16 @@
    "n": 89,
    "title": "For the person who was hurt",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "my ex says he's changed",
+   "keywords2": [
+    "my abuser says he is getting help",
+    "is my abusive ex really changing",
+    "ex using therapy words against me"
+   ],
+   "decoder": [
+    "weaponized-therapy-speak",
+    "darvo"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",
@@ -1761,8 +2095,12 @@
    "n": 90,
    "title": "What this book might have wrong",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
+   "keyword": "limits of this book",
+   "keywords2": [
+    "do abuser programs work",
+    "can abusive people change research",
+    "evidence on domestic violence programs"
+   ],
    "decoder": [],
    "heavy": false,
    "new": true,
@@ -1776,9 +2114,15 @@
    "n": 91,
    "title": "Terms and who coined them",
    "minutes": 7,
-   "keyword": "",
-   "keywords2": [],
-   "decoder": [],
+   "keyword": "who coined coercive control",
+   "keywords2": [
+    "who coined the term gaslighting",
+    "who coined DARVO",
+    "who coined emotional labor"
+   ],
+   "decoder": [
+    "hoovering-relief-bait"
+   ],
    "heavy": false,
    "new": true,
    "status": "new",

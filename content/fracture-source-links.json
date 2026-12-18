@@ -2,1366 +2,1366 @@
  {
   "episode": "src-ep1",
   "citation": "Price, C. C., and Edwards, K. A. (2020). Trends in Income From 1975 to 2018. RAND Corporation Working Paper WR-A516-1. Referenced for the figure of approximately $50 trillion transferred from the bottom 90 percent of American households to the top 1 percent between 1975 and 2018.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.rand.org/pubs/working_papers/WRA516-1.html",
+  "verified": true,
+  "note": "RAND page title matches; 200."
  },
  {
   "episode": "src-ep1",
   "citation": "U.S. Census Bureau, Historical Income Tables. Most recent edition. Referenced for median household income figures across the 1975–2023 period.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.census.gov/data/tables/time-series/demo/income-poverty/historical-income-households.html",
+  "verified": true,
+  "note": "Census Historical Income Tables: Households (landing page; edition not fixed)."
  },
  {
   "episode": "src-ep1",
   "citation": "Federal Reserve Board, Survey of Consumer Finances. Most recent release. Referenced for median household wealth and savings figures.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.federalreserve.gov/econres/scfindex.htm",
+  "verified": true,
+  "note": "Fed SCF landing page (release not fixed)."
  },
  {
   "episode": "src-ep1",
   "citation": "Federal Reserve Board, Distributional Financial Accounts. Most recent quarterly release. Referenced for U.S. household wealth distribution by percentile — top 1 percent holding approximately 30 percent of household wealth, bottom 50 percent holding approximately 2.5 percent.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.federalreserve.gov/releases/z1/dataviz/dfa/",
+  "verified": true,
+  "note": "Fed DFA overview page (release not fixed)."
  },
  {
   "episode": "src-ep1",
   "citation": "Economic Policy Institute. Mishel, L., and Kandra, J., CEO Pay annual report. Most recent edition. Referenced for the CEO-to-worker pay ratio of approximately 344 to 1 and for the productivity-wage divergence data since 1979.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.epi.org/publication/ceo-pay-in-2022/",
+  "verified": true,
+  "note": "EPI 'CEO pay slightly declined in 2022' (Sept 2023), the report with the 344-to-1 figure; 403 to bots (Cloudflare), URL/title confirmed via search. CITATION ISSUE: that report is by Bivens and Kandra, not Mishel and Kandra."
  },
  {
   "episode": "src-ep1",
   "citation": "National Association of Realtors and FRED Economic Data (Federal Reserve Bank of St. Louis). Referenced for historical U.S. median home sale price data, 1975 through 2026.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://fred.stlouisfed.org/series/MSPUS",
+  "verified": true,
+  "note": "FRED MSPUS (median sales price of houses sold, 1963-). CITATION ISSUE: this series is Census/HUD new-home data, not NAR existing-home data; NAR long-run series is not public on FRED."
  },
  {
   "episode": "src-ep1",
   "citation": "BlackRock, Inc. Most recent quarterly earnings release and 10-K filing with the U.S. Securities and Exchange Commission. Referenced for assets under management exceeding $11.5 trillion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://ir.blackrock.com/financials/sec-filings/default.aspx",
+  "verified": true,
+  "note": "BlackRock investor-relations SEC filings page (10-K/earnings; edition not fixed); 403 to bots (Cloudflare)."
  },
  {
   "episode": "src-ep1",
   "citation": "The Vanguard Group. Most recent corporate fact sheet and SEC disclosures. Referenced for assets under management of approximately $9 trillion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/who-we-are/facts-and-figures.html",
+  "verified": true,
+  "note": "Vanguard 'Vanguard by the numbers' corporate facts page; 200."
  },
  {
   "episode": "src-ep1",
   "citation": "State Street Corporation. Most recent 10-K filing. Referenced for State Street Global Advisors assets under management of approximately $4.5 trillion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://investors.statestreet.com/financial-information/sec-filings/default.aspx",
+  "verified": true,
+  "note": "State Street investor-relations SEC filings page (10-K; edition not fixed); 403 to bots (Cloudflare)."
  },
  {
   "episode": "src-ep1",
   "citation": "Bebchuk, L., and Hirst, S. (2019). Index Funds and the Future of Corporate Governance: Theory, Evidence, and Policy. Columbia Law Review, 119(8). Referenced for documentation that the Big Three are among the top three shareholders in roughly 90 percent of S&P 500 companies.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://columbialawreview.org/content/index-funds-and-the-future-of-corporate-governance-theory-evidence-and-policy/",
+  "verified": true,
+  "note": "Columbia Law Review article page; title matches; 200."
  },
  {
   "episode": "src-ep1",
   "citation": "Forbes World’s Billionaires List. Most recent annual edition. Referenced for the approximate count of 2,800 global billionaires and combined wealth exceeding $14 trillion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.forbes.com/billionaires/",
+  "verified": true,
+  "note": "Forbes World's Billionaires list page (edition not fixed); 200."
  },
  {
   "episode": "src-ep1",
   "citation": "Centers for Medicare and Medicaid Services, National Health Expenditure Accounts. Most recent data. Referenced for U.S. healthcare system annual expenditure of approximately $4.5 trillion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data",
+  "verified": true,
+  "note": "CMS National Health Expenditure Data landing page; 200."
  },
  {
   "episode": "src-ep1",
   "citation": "Kaiser Family Foundation. Medical debt analysis, most recent edition. Referenced for U.S. household medical debt exceeding $220 billion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.healthsystemtracker.org/brief/the-burden-of-medical-debt-in-the-united-states/",
+  "verified": true,
+  "note": "Peterson-KFF Health System Tracker 'The burden of medical debt in the United States' ($220B figure); 200 after redirect."
  },
  {
   "episode": "src-ep1",
   "citation": "Federal Reserve Bank of New York, Quarterly Report on Household Debt and Credit. Most recent release. Referenced for U.S. household debt exceeding $17 trillion and student loan debt exceeding $1.7 trillion across approximately 43 million borrowers.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.newyorkfed.org/microeconomics/hhdc",
+  "verified": true,
+  "note": "NY Fed Household Debt and Credit Report landing page; 200."
  },
  {
   "episode": "src-ep1",
   "citation": "Sherman Antitrust Act of 1890 (26 Stat. 209); Clayton Antitrust Act of 1914 (15 U.S.C. §§ 12–27); Federal Trade Commission Act of 1914 (15 U.S.C. §§ 41–58). Referenced for Progressive Era antitrust enforcement framework.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/antitrust-laws",
+  "verified": true,
+  "note": "FTC 'The Antitrust Laws' page describing the Sherman Act, Clayton Act and FTC Act together (one page for the three statutes); content confirmed via fetch (curl gets 404 to bots)."
  },
  {
   "episode": "src-ep1",
   "citation": "Glass-Steagall Act (Banking Act of 1933), Public Law 73-66; National Labor Relations Act (Wagner Act) of 1935, Public Law 74-198; Social Security Act of 1935, Public Law 74-271; Fair Labor Standards Act of 1938, Public Law 75-718. Referenced for New Deal architecture.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Several New Deal statutes; no single page."
  },
  {
   "episode": "src-ep1",
   "citation": "Internal Revenue Service, Historical Highest Marginal Income Tax Rates. Referenced for the 94 percent wartime top marginal rate and subsequent postwar rates above 90 percent.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.irs.gov/statistics/soi-tax-stats-historical-table-23",
+  "verified": true,
+  "note": "IRS SOI Historical Table 23 (lowest/highest bracket rates by year); 200."
  },
  {
   "episode": "src-ep1",
   "citation": "Civil Rights Act of 1964, Public Law 88-352; Voting Rights Act of 1965, Public Law 89-110; Fair Housing Act of 1968 (Title VIII of the Civil Rights Act of 1968), Public Law 90-284.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Three civil-rights statutes; no single page."
  },
  {
   "episode": "src-ep1",
   "citation": "Office of the Special Prosecutor of Iceland (Embætti sérstaks saksóknara). Records of prosecutions following the 2008 Icelandic banking collapse, including the approximately 26 banker convictions.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Records of an office (the Special Prosecutor, now District Prosecutor), not a single publication; no official page listing the convictions found."
  },
  {
   "episode": "src-ep1",
   "citation": "Goulão, J., et al. (2001). National Strategy for the Fight against Drugs. Portuguese Ministry of Health. And European Monitoring Centre for Drugs and Drug Addiction (EMCDDA), Portugal country drug reports, most recent. Referenced for Portugal’s 2001 drug decriminalization framework and its documented outcomes.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.emcdda.europa.eu/system/files/media/publications/documents/11331/portugal-cdr-2019.pdf",
+  "verified": true,
+  "note": "EMCDDA Portugal Country Drug Report 2019 (last edition of that series), the second work cited; 403 to bots (Cloudflare), URL/title confirmed via search. Goulão et al. strategy not found online. CITATION ISSUE: Portugal's National Strategy for the Fight Against Drugs is from 1999 (Council of Ministers Resolution 46/99); decriminalisation law 30/2000 took effect in 2001."
  },
  {
   "episode": "src-ep1",
   "citation": "Costa Rica, Constitution of 1949, Article 12. Referenced for the constitutional abolition of the standing military.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.constituteproject.org/constitution/Costa_Rica_2020",
+  "verified": true,
+  "note": "Constitute Project English text of Costa Rica's 1949 Constitution (rev. 2020), which contains Article 12; 200."
  },
  {
   "episode": "src-ep1",
   "citation": "Montan-Mitbestimmungsgesetz (1951) and Mitbestimmungsgesetz (1976), Federal Republic of Germany.Referenced for the German codetermination framework.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Two German statutes. Official texts at https://www.gesetze-im-internet.de/montanmitbestg/ and https://www.gesetze-im-internet.de/mitbestg/ (found via search) but the server timed out / returned 503 on every check, so not verified."
  },
  {
   "episode": "src-ep1",
   "citation": "Mondragón Corporation, annual report, most recent. Referenced for over 80,000 worker-owners across the cooperative federation.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.mondragon-corporation.com/en/anual-report/business-areas/",
+  "verified": true,
+  "note": "Mondragon Corporation annual report section on its own site; 200. NOTE: 2025 report lists ~71,400 people, not 80,000+ worker-owners."
  },
  {
   "episode": "src-ep1",
   "citation": "Cooperation Jackson. Jackson Rising: The Struggle for Economic Democracy and Black Self-Determination in Jackson, Mississippi. (2017, Akuno and Nangwaya, eds.) Daraja Press.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://darajapress.com/publication/jackson-rising/",
+  "verified": true,
+  "note": "Daraja Press book page; 200."
  },
  {
   "episode": "src-ep1",
   "citation": "Amazon Labor Union, JFK8 Staten Island facility National Labor Relations Board certification, April 2022.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.nlrb.gov/case/29-RC-288020",
+  "verified": true,
+  "note": "NLRB case page Amazon.com Services LLC, 29-RC-288020 (JFK8 election/certification); 200."
  },
  {
   "episode": "src-ep1",
   "citation": "United Auto Workers 2023 Stand Up Strike contract outcomes, as reported in public union documents and ratified contract summaries.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Several contracts (Ford, Stellantis, GM) and union summaries; no single document to link."
  },
  {
   "episode": "src-ep2",
   "citation": "BlackRock, Inc. Most recent 10-K filing and quarterly earnings release, U.S. Securities and Exchange Commission. Referenced for assets under management exceeding $11.5 trillion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://ir.blackrock.com/financials/sec-filings/default.aspx",
+  "verified": true,
+  "note": "BlackRock investor-relations SEC filings page (10-K/earnings; edition not fixed); 403 to bots (Cloudflare)."
  },
  {
   "episode": "src-ep2",
   "citation": "The Vanguard Group. Most recent corporate disclosures. Referenced for assets under management of approximately $9 trillion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/who-we-are/facts-and-figures.html",
+  "verified": true,
+  "note": "Vanguard 'Vanguard by the numbers' corporate facts page; 200."
  },
  {
   "episode": "src-ep2",
   "citation": "State Street Corporation. Most recent 10-K filing. Referenced for State Street Global Advisors assets under management of approximately $4.5 trillion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://investors.statestreet.com/financial-information/sec-filings/default.aspx",
+  "verified": true,
+  "note": "State Street investor-relations SEC filings page (10-K; edition not fixed); 403 to bots (Cloudflare)."
  },
  {
   "episode": "src-ep2",
   "citation": "Bebchuk, L., and Hirst, S. (2019). Index Funds and the Future of Corporate Governance: Theory, Evidence, and Policy. Columbia Law Review, 119(8). Referenced for documentation that the Big Three hold top-three shareholder positions in approximately 90 percent of S&P 500 companies.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://columbialawreview.org/content/index-funds-and-the-future-of-corporate-governance-theory-evidence-and-policy/",
+  "verified": true,
+  "note": "Columbia Law Review article page; title matches; 200."
  },
  {
   "episode": "src-ep2",
   "citation": "BlackRock annual letters from Larry Fink to CEOs, 2018–2025. Referenced for BlackRock’s role in shaping corporate governance through shareholder engagement.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.blackrock.com/corporate/investor-relations/larry-fink-annual-chairmans-letter",
+  "verified": true,
+  "note": "BlackRock's Larry Fink annual letter page (current letter; the 2018-2021 CEO letters are at year URLs, e.g. /2018-larry-fink-ceo-letter, verified 200). No single archive page found."
  },
  {
   "episode": "src-ep2",
   "citation": "Proxy statements (DEF 14A filings) for Meta Platforms, Alphabet, Oracle, Dell Technologies, and Ford Motor Company. Referenced for dual-class share structures conferring founder-family voting control.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Proxy statements for five companies; no single document."
  },
  {
   "episode": "src-ep2",
   "citation": "Forbes World’s Billionaires List. Most recent edition. Referenced for individual net worth estimates across the founder-oligarch and dynastic family sections.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.forbes.com/billionaires/",
+  "verified": true,
+  "note": "Forbes World's Billionaires list page (edition not fixed); 200."
  },
  {
   "episode": "src-ep2",
   "citation": "Bloomberg Billionaires Index. Ongoing. Referenced for real-time billionaire wealth tracking including the Walton family combined figure and Mars family combined figure.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.bloomberg.com/billionaires/",
+  "verified": true,
+  "note": "Bloomberg Billionaires Index page; 403 to bots, URL/title confirmed via search."
  },
  {
   "episode": "src-ep2",
   "citation": "Federal Election Commission records, 2024 election cycle. Referenced for Timothy Mellon’s political donations.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "FEC database query results, not a stable publication."
  },
  {
   "episode": "src-ep2",
   "citation": "U.S. Department of Defense leadership records. Referenced for Stephen Feinberg’s appointment as Deputy Secretary of Defense.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://history.defense.gov/DOD-History/Deputy-Secretaries-of-Defense/Article-View/Article/4244309/stephen-a-feinberg",
+  "verified": true,
+  "note": "DoD Historical Office bio of Stephen A. Feinberg, Deputy Secretary of Defense (sworn in Mar 17, 2025); 403 to bots (Akamai), URL/title confirmed via search."
  },
  {
   "episode": "src-ep2",
   "citation": "White House staff appointments, 2025. Referenced for David Sacks’ appointment as AI and Crypto Czar.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "No official White House appointment document found."
  },
  {
   "episode": "src-ep2",
   "citation": "Nevada probate court ruling, December 2024, regarding the Murdoch Family Trust. Referenced for the rejection of Rupert Murdoch’s attempted trust restructuring.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Sealed probate ruling (Dec 2024); no public court document online."
  },
  {
   "episode": "src-ep2",
   "citation": "Mayer, J. (2016). Dark Money: The Hidden History of the Billionaires Behind the Rise of the Radical Right.Doubleday. Referenced for documentation of the Koch political infrastructure.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.penguinrandomhouse.com/books/215462/dark-money-by-jane-mayer/9780307947901/",
+  "verified": true,
+  "note": "Publisher (PRH) book page; book, no free online copy; 200."
  },
  {
   "episode": "src-ep2",
   "citation": "Skocpol, T., and Hertel-Fernandez, A. (2016). The Koch Network and Republican Party Extremism. Perspectives on Politics, 14(3). Continuing reference from earlier episodes.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://doi.org/10.1017/S1537592716001122",
+  "verified": true,
+  "note": "DOI; Crossref metadata matches (Perspectives on Politics 14(3), 2016)."
  },
  {
   "episode": "src-ep2",
   "citation": "Keefe, P. R. (2021). Empire of Pain: The Secret History of the Sackler Dynasty. Doubleday. Referenced for Sackler family documentation.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.penguinrandomhouse.com/books/612861/empire-of-pain-by-patrick-radden-keefe/9780385545686/",
+  "verified": true,
+  "note": "Publisher (PRH) book page; book, no free online copy; 200."
  },
  {
   "episode": "src-ep2",
   "citation": "Harrington v. Purdue Pharma, 603 U.S. ___ (2024). U.S. Supreme Court ruling on bankruptcy-based non-debtor releases.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.supremecourt.gov/opinions/23pdf/23-124_8nk0.pdf",
+  "verified": true,
+  "note": "Supreme Court slip opinion PDF, Harrington v. Purdue Pharma L.P., No. 23-124 (2024); 200."
  },
  {
   "episode": "src-ep2",
   "citation": "Gupta, A., Howell, S. T., Yannelis, C., and Gupta, A. (2021). Does Private Equity Investment in Healthcare Benefit Patients? Evidence from Nursing Homes. National Bureau of Economic Research Working Paper 28474. Referenced for nursing home mortality finding.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.nber.org/papers/w28474",
+  "verified": true,
+  "note": "NBER WP 28474 page; 403 to bots, confirmed via search. NOTE: NBER now lists it under its revised title 'Owner Incentives and Performance in Healthcare: Private Equity Investment in Nursing Homes' (published Review of Financial Studies 2024); cited title is the original Feb 2021 title."
  },
  {
   "episode": "src-ep2",
   "citation": "Kannan, S., Bruch, J. D., and Song, Z. (2023). Changes in Hospital Adverse Events and Patient Outcomes Associated With Private Equity Acquisition. JAMA, 330(24). Referenced for hospital-acquired condition findings.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://doi.org/10.1001/jama.2023.23147",
+  "verified": true,
+  "note": "DOI; Crossref metadata matches (JAMA 330(24), 2023); publisher 403 to bots."
  },
  {
   "episode": "src-ep2",
   "citation": "Forbes America’s Largest Private Companies list. Most recent edition. Referenced for Koch Industries and Cargill revenue figures.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.forbes.com/lists/largest-private-companies/",
+  "verified": true,
+  "note": "Forbes private companies list; redirects (200) to 'America's Top Private Companies 2026' (list renamed)."
  },
  {
   "episode": "src-ep2",
   "citation": "U.S. Centers for Disease Control and Prevention, WONDER Database. Referenced for U.S. opioid-related deaths since 1999.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://wonder.cdc.gov/",
+  "verified": true,
+  "note": "CDC WONDER home; 403 to bots (Akamai), official CDC database."
  },
  {
   "episode": "src-ep2",
   "citation": "Blackstone, KKR, Apollo Global Management, Carlyle Group, Bain Capital, Cerberus Capital Management, and TPG most recent earnings releases and annual reports. Referenced for private equity firm assets under management and portfolio information.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Earnings releases of seven firms; no single document."
  },
  {
   "episode": "src-ep2",
   "citation": "Saudi Public Investment Fund annual reporting and announced transactions, 2020–2025. Referenced for PIF holdings in U.S. companies.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.pif.gov.sa/en/annual-report-2025/",
+  "verified": true,
+  "note": "PIF 2025 annual report page; 403 to bots (Cloudflare), URL/title confirmed via search. Older reports: https://www.pif.gov.sa/en/Pages/About-AnnualReport.aspx"
  },
  {
   "episode": "src-ep2",
   "citation": "Norway Ministry of Finance, Government Pension Fund Global annual report. Referenced for NBIM assets under management.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.nbim.no/en/publications/reports/",
+  "verified": true,
+  "note": "NBIM (Norges Bank Investment Management) reports page incl. GPFG annual reports; 200 after redirect. NOTE: annual report is published by NBIM/Norges Bank, not the Ministry of Finance."
  },
  {
   "episode": "src-ep2",
   "citation": "Fidelity Charitable, Schwab Charitable, and Vanguard Charitable annual reports. Referenced for donor-advised fund assets.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Annual reports of three DAF sponsors; no single document."
  },
  {
   "episode": "src-ep2",
   "citation": "Hertel-Fernandez, A. (2019). State Capture: How Conservative Activists, Big Businesses, and Wealthy Donors Reshaped the American States — and the Nation. Oxford University Press. Referenced for the broader political infrastructure analysis.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://global.oup.com/academic/product/state-capture-9780190870799",
+  "verified": true,
+  "note": "Oxford University Press book page; title/author/2019 confirmed; book, no free online copy."
  },
  {
   "episode": "src-ep2",
   "citation": "Giridharadas, A. (2018). Winners Take All: The Elite Charade of Changing the World. Knopf. Referenced as background for the philanthropic-industrial complex critique.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.penguinrandomhouse.com/books/539747/winners-take-all-by-anand-giridharadas/9781101972670/",
+  "verified": true,
+  "note": "Publisher (PRH) book page; 200."
  },
  {
   "episode": "src-ep3",
   "citation": "U.S. Centers for Medicare and Medicaid Services, National Health Expenditure Accounts. Most recent data. Referenced for U.S. healthcare annual expenditure of approximately $4.5 trillion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data",
+  "verified": true,
+  "note": "CMS National Health Expenditure Data landing page; 200."
  },
  {
   "episode": "src-ep3",
   "citation": "Kaiser Family Foundation, medical debt analysis. Most recent edition. Referenced for U.S. household medical debt exceeding $220 billion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.healthsystemtracker.org/brief/the-burden-of-medical-debt-in-the-united-states/",
+  "verified": true,
+  "note": "Peterson-KFF Health System Tracker 'The burden of medical debt in the United States' ($220B figure); 200 after redirect."
  },
  {
   "episode": "src-ep3",
   "citation": "Kannan, S., Bruch, J. D., and Song, Z. (2023). Changes in Hospital Adverse Events and Patient Outcomes Associated With Private Equity Acquisition. JAMA, 330(24). Referenced for the 25.4 percent increase in hospital-acquired conditions following private equity acquisition.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://doi.org/10.1001/jama.2023.23147",
+  "verified": true,
+  "note": "DOI; Crossref metadata matches (JAMA 330(24), 2023); publisher 403 to bots."
  },
  {
   "episode": "src-ep3",
   "citation": "Gupta, A., Howell, S. T., Yannelis, C., and Gupta, A. (2021). Does Private Equity Investment in Healthcare Benefit Patients? Evidence from Nursing Homes. NBER Working Paper 28474. Referenced for nursing home mortality findings.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.nber.org/papers/w28474",
+  "verified": true,
+  "note": "NBER WP 28474 page; 403 to bots, confirmed via search. NOTE: NBER now lists it under its revised title 'Owner Incentives and Performance in Healthcare: Private Equity Investment in Nursing Homes' (published Review of Financial Studies 2024); cited title is the original Feb 2021 title."
  },
  {
   "episode": "src-ep3",
   "citation": "Hall, K. D., et al. (2019). Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain. Cell Metabolism, 30(1). Referenced for ultra-processed food consumption findings.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://doi.org/10.1016/j.cmet.2019.05.008",
+  "verified": true,
+  "note": "DOI; Crossref matches (Cell Metab 30(1), 2019); full title adds subtitle 'An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake'."
  },
  {
   "episode": "src-ep3",
   "citation": "ProPublica, STAT News, and The New York Times reporting on UnitedHealth, 2022–2025. Referenced for documentation of claims denial practices.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Reporting by several outlets over 2022-2025; no single article identified."
  },
  {
   "episode": "src-ep3",
   "citation": "Global Wellness Institute, Global Wellness Economy Monitor, most recent edition. Referenced for the approximately $5.6 trillion global wellness industry estimate.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://globalwellnessinstitute.org/industry-research/2024-global-wellness-economy-monitor/",
+  "verified": true,
+  "note": "GWI 2024 Global Wellness Economy Monitor page; 200. NOTE: this edition gives $6.3T (2023); the $5.6T figure is the 2022 value from the 2023 edition; a 2025 edition ($6.8T) exists."
  },
  {
   "episode": "src-ep3",
   "citation": "U.S. Centers for Disease Control and Prevention, WONDER Database. Referenced for U.S. opioid-related deaths since 1999.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://wonder.cdc.gov/",
+  "verified": true,
+  "note": "CDC WONDER home; 403 to bots (Akamai), official CDC database."
  },
  {
   "episode": "src-ep3",
   "citation": "Northwestern University Local News Initiative (2024). The State of Local News. Referenced for newspaper closures and newsroom employment statistics.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2024/report/",
+  "verified": true,
+  "note": "'The State of Local News: 2024 Report' (Oct 23, 2024), confirmed via fetch; curl times out from this sandbox."
  },
  {
   "episode": "src-ep3",
   "citation": "Haugen, F. (2021). SEC disclosures and testimony before U.S. Senate Commerce Committee, October 5, 2021. Referenced for Meta/Facebook internal research disclosures.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg54110/pdf/CHRG-117shrg54110.pdf",
+  "verified": true,
+  "note": "GovInfo printed transcript of the Oct 5, 2021 Senate Commerce subcommittee hearing (S. Hrg. 117-769); 200. Hearing page: https://www.commerce.senate.gov/meetings/subcommittee-protecting-kids-online-testimony-from-a-facebook-whistleblower . SEC disclosures not separately linked."
  },
  {
   "episode": "src-ep3",
   "citation": "Federal Trade Commission settlement with BetterHelp (Teladoc), 2023. Referenced for data-sharing violations.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook",
+  "verified": true,
+  "note": "FTC press release Mar 2, 2023 (proposed order, $7.8M); confirmed via fetch (curl gets 404 to bots). Final order July 2023 also on ftc.gov."
  },
  {
   "episode": "src-ep3",
   "citation": "Office of the Director of National Intelligence, annual disclosures of U.S. intelligence community budget.Referenced for the $75 billion+ figure.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "ODNI IC budget page (dni.gov/index.php/what-we-do/ic-budget) now redirects to the ODNI About page. The annual NIP press releases exist (FY2025: $73.3B) but the fetched content was ambiguous, so none is linked."
  },
  {
   "episode": "src-ep3",
   "citation": "Federal Reserve Bank of New York, Quarterly Report on Household Debt and Credit, most recent.Referenced for U.S. mortgage debt and student loan debt figures.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.newyorkfed.org/microeconomics/hhdc",
+  "verified": true,
+  "note": "NY Fed Household Debt and Credit Report landing page; 200."
  },
  {
   "episode": "src-ep3",
   "citation": "Economic Policy Institute, Mishel and Kandra, annual CEO Pay report. Referenced for productivity-wage divergence and CEO-to-worker pay ratio.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.epi.org/publication/ceo-pay-in-2022/",
+  "verified": true,
+  "note": "EPI 'CEO pay slightly declined in 2022' (Sept 2023), the report with the 344-to-1 figure; 403 to bots (Cloudflare), URL/title confirmed via search. CITATION ISSUE: that report is by Bivens and Kandra, not Mishel and Kandra."
  },
  {
   "episode": "src-ep3",
   "citation": "RAND Corporation, Price and Edwards (2020). Trends in Income From 1975 to 2018. Continuing reference.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.rand.org/pubs/working_papers/WRA516-1.html",
+  "verified": true,
+  "note": "RAND page title matches; 200."
  },
  {
   "episode": "src-ep3",
   "citation": "U.S. Department of Defense FY2024 and FY2025 budget documents. Referenced for U.S. defense spending figures.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://comptroller.defense.gov/Budget-Materials/Budget2025/",
+  "verified": true,
+  "note": "DoD Comptroller FY2025 budget materials page; 403 to bots (Akamai), URL/title confirmed via search. FY2024 materials not separately linked."
  },
  {
   "episode": "src-ep3",
   "citation": "Oxfam (2020). Time to Care: Unpaid and Underpaid Care Work and the Global Inequality Crisis. Referenced for the $10.9 trillion unpaid care labor estimate.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://doi.org/10.21201/2020.5419",
+  "verified": true,
+  "note": "DOI; Crossref matches Oxfam 'Time to Care' (Jan 2020); resolves 200 to Oxfam library."
  },
  {
   "episode": "src-ep3",
   "citation": "International Monetary Fund, Black et al. (2023). IMF Fossil Fuel Subsidies Data: 2023 Update. IMF Working Paper WP/23/169. Referenced for the $7 trillion fossil fuel subsidies figure.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.imf.org/en/Publications/WP/Issues/2023/08/22/IMF-Fossil-Fuel-Subsidies-Data-2023-Update-537281",
+  "verified": true,
+  "note": "IMF WP/23/169 page (Black, Liu, Parry, Vernon, Aug 2023); 403 to bots (Akamai), confirmed via search. DOI 10.5089/9798400249006.001 reported but not checked."
  },
  {
   "episode": "src-ep3",
   "citation": "Citizens United v. Federal Election Commission, 558 U.S. 310 (2010). Referenced for the political spending ruling.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/content/pkg/USREPORTS-558/pdf/USREPORTS-558-310.pdf",
+  "verified": true,
+  "note": "Official U.S. Reports PDF, 558 U.S. 310 (GPO); 200 application/pdf."
  },
  {
   "episode": "src-ep3",
   "citation": "OpenSecrets / Center for Responsive Politics, most recent lobbying and political spending data. Referenced for the $4 billion annual lobbying figure and the $20 billion+ post-Citizens United outside spending figure.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.opensecrets.org/federal-lobbying",
+  "verified": true,
+  "note": "OpenSecrets federal lobbying page; 403 to bots (Cloudflare), URL confirmed via search."
  },
  {
   "episode": "src-ep3",
   "citation": "Tax Cuts and Jobs Act of 2017, Public Law 115-97. And scoring from the Tax Policy Center and Congressional Budget Office. Referenced for the $1.9 trillion revenue reduction figure and distributional analysis.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ97/pdf/PLAW-115publ97.pdf",
+  "verified": true,
+  "note": "Public Law 115-97 (Dec 22, 2017) on GovInfo; 200 PDF, title confirmed via GovInfo API. Tax Policy Center/CBO scoring not linked."
  },
  {
   "episode": "src-ep3",
   "citation": "Sentencing Project and Prison Policy Initiative, most recent reports. Referenced for U.S. incarceration, private prison, prison phone, and prison labor figures.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Two organisations, unspecified reports."
  },
  {
   "episode": "src-ep3",
   "citation": "USDA and Open Markets Institute, most recent reports on agricultural concentration. Referenced for the four-company meat processing concentration figure.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Unspecified USDA and Open Markets Institute reports."
  },
  {
   "episode": "src-ep3",
   "citation": "Forbes America’s Largest Private Companies list. Most recent edition. Referenced for Cargill and Koch Industries revenue figures.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.forbes.com/lists/largest-private-companies/",
+  "verified": true,
+  "note": "Forbes private companies list; redirects (200) to 'America's Top Private Companies 2026' (list renamed)."
  },
  {
   "episode": "src-ep3",
   "citation": "Forbes and Sportico franchise valuation databases. Most recent. Referenced for NFL average franchise valuation.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Forbes/Sportico valuation databases; no specific edition."
  },
  {
   "episode": "src-ep3",
   "citation": "The New York Times, The Imprint, and NBC News investigations into private equity ownership of residential treatment facilities, 2022–2025. Referenced for child welfare system extraction patterns.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Investigations by several outlets; no single article identified."
  },
  {
   "episode": "src-ep3",
   "citation": "Mayer, J. (2016). Dark Money. Continuing reference from earlier episodes.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.penguinrandomhouse.com/books/215462/dark-money-by-jane-mayer/9780307947901/",
+  "verified": true,
+  "note": "Publisher (PRH) book page; book, no free online copy; 200."
  },
  {
   "episode": "src-ep3",
   "citation": "Keefe, P. R. (2021). Empire of Pain. Continuing reference.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.penguinrandomhouse.com/books/612861/empire-of-pain-by-patrick-radden-keefe/9780385545686/",
+  "verified": true,
+  "note": "Publisher (PRH) book page; book, no free online copy; 200."
  },
  {
   "episode": "src-ep3",
   "citation": "Bebchuk, L., and Hirst, S. (2019). Index Funds and the Future of Corporate Governance. Columbia Law Review, 119(8). Continuing reference.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://columbialawreview.org/content/index-funds-and-the-future-of-corporate-governance-theory-evidence-and-policy/",
+  "verified": true,
+  "note": "Columbia Law Review article page; title matches; 200."
  },
  {
   "episode": "src-ep3",
   "citation": "IAB/PwC Digital Advertising Revenue Report, most recent annual edition. Referenced for U.S. digital advertising revenue figures.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.iab.com/insights/internet-advertising-revenue-report-2024/",
+  "verified": true,
+  "note": "IAB/PwC Internet Advertising Revenue Report 2024 page; 200. Newer full-year-2024 report (released Apr 2025): https://www.iab.com/wp-content/uploads/2025/04/IAB_PwC-Internet-Ad-Revenue-Report-Full-Year-2024.pdf (200)."
  },
  {
   "episode": "src-ep3",
   "citation": "Carryover references from prior episodes — Price & Edwards (2020) RAND; Mayer (2016); Skocpol & Hertel-Fernandez (2016); BlackRock, Vanguard, State Street corporate disclosures; Bebchuk & Hirst (2019); Keefe (2021); Gupta et al. (2021); Kannan et al. (2023); Hall et al. (2019).",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Carryover list of earlier references; see the individual entries."
  },
  {
   "episode": "src-ep4",
   "citation": "Citizens United v. Federal Election Commission, 558 U.S. 310 (2010). Referenced for the Supreme Court ruling removing limits on independent political spending.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/content/pkg/USREPORTS-558/pdf/USREPORTS-558-310.pdf",
+  "verified": true,
+  "note": "Official U.S. Reports PDF, 558 U.S. 310 (GPO); 200 application/pdf."
  },
  {
   "episode": "src-ep4",
   "citation": "OpenSecrets (Center for Responsive Politics), most recent federal election cycle data. Referenced for outside political spending totals exceeding $20 billion across federal elections since 2010, and for annual lobbying spending of approximately $4 billion.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "OpenSecrets outside-spending page (opensecrets.org/outside-spending) is blocked to bots and no search result confirmed the exact URL."
  },
  {
   "episode": "src-ep4",
   "citation": "Tax Cuts and Jobs Act of 2017, Public Law 115-97. And scoring from the Tax Policy Center and Congressional Budget Office. Referenced for the $1.9 trillion revenue reduction and distributional analysis.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ97/pdf/PLAW-115publ97.pdf",
+  "verified": true,
+  "note": "Public Law 115-97 (Dec 22, 2017) on GovInfo; 200 PDF, title confirmed via GovInfo API. Tax Policy Center/CBO scoring not linked."
  },
  {
   "episode": "src-ep4",
   "citation": "American Legislative Exchange Council (ALEC) and State Policy Network — documented in Mayer (2016), Skocpol & Hertel-Fernandez (2016), and ongoing reporting by the Center for Media and Democracy.Referenced for model legislation infrastructure.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Pointer to other works and ongoing reporting; nothing specific to link."
  },
  {
   "episode": "src-ep4",
   "citation": "eMarketer and GroupM, 2025 Global Advertising Forecasts. Referenced for global digital advertising revenue exceeding $700 billion.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Two commercial forecasts (eMarketer, GroupM), mostly paywalled; not verified."
  },
  {
   "episode": "src-ep4",
   "citation": "Haugen, F. (2021). SEC disclosures and testimony before U.S. Senate Commerce Committee, October 5, 2021. Referenced for internal Meta/Instagram research on teen mental health.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg54110/pdf/CHRG-117shrg54110.pdf",
+  "verified": true,
+  "note": "GovInfo printed transcript of the Oct 5, 2021 Senate Commerce subcommittee hearing (S. Hrg. 117-769); 200. Hearing page: https://www.commerce.senate.gov/meetings/subcommittee-protecting-kids-online-testimony-from-a-facebook-whistleblower . SEC disclosures not separately linked."
  },
  {
   "episode": "src-ep4",
   "citation": "Nielsen Total Audience Report, most recent edition. Referenced for U.S. adult screen time averaging over 7 hours per day.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Nielsen Total Audience Report: no edition or URL confirmed."
  },
  {
   "episode": "src-ep4",
   "citation": "Common Sense Media, Common Sense Census: Media Use by Tweens and Teens, most recent edition.Referenced for adolescent screen time averaging over 9 hours per day.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.commonsensemedia.org/research/the-common-sense-census-media-use-by-tweens-and-teens-2021",
+  "verified": true,
+  "note": "Common Sense Census: Media Use by Tweens and Teens, 2021; redirects (200) to about.commonsensemedia.org report page with matching title."
  },
  {
   "episode": "src-ep4",
   "citation": "Twenge, J. M. (2017). iGen. Atria. And Haidt, J. (2024). The Anxious Generation. Penguin Press. Referenced for rising adolescent mental health crises correlating with smartphone adoption.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.simonandschuster.com/books/iGen/Jean-M-Twenge/9781501151989",
+  "verified": true,
+  "note": "Simon & Schuster/Atria page for iGen (first of two books; 403 to bots, URL confirmed via search). The Anxious Generation (Haidt 2024) not linked."
  },
  {
   "episode": "src-ep4",
   "citation": "Federal Reserve Bank of New York, Quarterly Report on Household Debt and Credit, most recent release.Referenced for U.S. household debt exceeding $17 trillion, including mortgage, student, credit card, auto, and medical debt breakdowns.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.newyorkfed.org/microeconomics/hhdc",
+  "verified": true,
+  "note": "NY Fed Household Debt and Credit Report landing page; 200."
  },
  {
   "episode": "src-ep4",
   "citation": "Kaiser Family Foundation, medical debt analysis, most recent. Referenced for U.S. household medical debt exceeding $220 billion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.healthsystemtracker.org/brief/the-burden-of-medical-debt-in-the-united-states/",
+  "verified": true,
+  "note": "Peterson-KFF Health System Tracker 'The burden of medical debt in the United States' ($220B figure); 200 after redirect."
  },
  {
   "episode": "src-ep4",
   "citation": "Federal Reserve Board, Survey of Consumer Finances, most recent release. Referenced for median household savings of approximately $8,000.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.federalreserve.gov/econres/scfindex.htm",
+  "verified": true,
+  "note": "Fed SCF landing page (release not fixed)."
  },
  {
   "episode": "src-ep4",
   "citation": "Federal Reserve Board, Report on the Economic Well-Being of U.S. Households (SHED), most recent.Referenced for the share of Americans unable to cover a $400 emergency expense.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.federalreserve.gov/consumerscommunities/shed.htm",
+  "verified": true,
+  "note": "Fed SHED landing page (Report on the Economic Well-Being of U.S. Households); 200."
  },
  {
   "episode": "src-ep4",
   "citation": "U.S. Surgeon General, Dr. Vivek Murthy (May 2023). Our Epidemic of Loneliness and Isolation: The U.S. Surgeon General’s Advisory on the Healing Effects of Social Connection and Community.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf",
+  "verified": true,
+  "note": "HHS PDF of the May 2023 advisory; 403 to bots (Akamai), URL/title confirmed via search. Landing page: https://www.hhs.gov/surgeongeneral/reports-and-publications/connection/index.html"
  },
  {
   "episode": "src-ep4",
   "citation": "Putnam, R. (2000). Bowling Alone: The Collapse and Revival of American Community. Simon & Schuster.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.simonandschuster.com/books/Bowling-Alone/Robert-D-Putnam/9780743219037",
+  "verified": true,
+  "note": "Simon & Schuster book page; 403 to bots (Cloudflare), URL/title confirmed via search."
  },
  {
   "episode": "src-ep4",
   "citation": "Centers for Disease Control and Prevention, National Center for Chronic Disease Prevention and Health Promotion. Referenced for chronic disease prevalence among U.S. adults.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.cdc.gov/chronic-disease/",
+  "verified": true,
+  "note": "CDC Chronic Disease page (NCCDPHP); title confirmed via fetch (curl gets 403)."
  },
  {
   "episode": "src-ep4",
   "citation": "Hall, K. D., et al. (2019). Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain. Cell Metabolism, 30(1).",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://doi.org/10.1016/j.cmet.2019.05.008",
+  "verified": true,
+  "note": "DOI; Crossref matches (Cell Metab 30(1), 2019); full title adds subtitle 'An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake'."
  },
  {
   "episode": "src-ep4",
   "citation": "U.S. Centers for Medicare and Medicaid Services, National Health Expenditure Accounts, most recent.Referenced for U.S. prescription drug spending exceeding $600 billion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data",
+  "verified": true,
+  "note": "CMS National Health Expenditure Data landing page; 200."
  },
  {
   "episode": "src-ep4",
   "citation": "National Center for Health Statistics, polypharmacy data, most recent. Referenced for approximately two-thirds of U.S. adults over 65 taking five or more prescription medications.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.cdc.gov/nchs/hus/topics/rx-drug-use.htm",
+  "verified": true,
+  "note": "NCHS Health, United States 'Prescription Drug Use' topic page; confirmed via fetch (curl gets 403). CITATION ISSUE: it gives 43.0% of adults 65+ taking five or more drugs (2017-Mar 2020), not about two-thirds."
  },
  {
   "episode": "src-ep4",
   "citation": "Bureau of Labor Statistics, College Graduate Employment Data, most recent release. Referenced for the share of recent college graduates in jobs historically not requiring a four-year degree.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "CITATION ISSUE: BLS publishes no 'College Graduate Employment Data' on underemployment. The usual source is the NY Fed 'The Labor Market for Recent College Graduates'. Not linked because the cited agency does not match."
  },
  {
   "episode": "src-ep4",
   "citation": "Glass-Steagall Act (Banking Act of 1933), Public Law 73-66. And Gramm-Leach-Bliley Act (1999), Public Law 106-102. Referenced for the establishment and repeal of commercial/investment banking separation.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Two statutes (Banking Act of 1933, Gramm-Leach-Bliley 1999); no single page."
  },
  {
   "episode": "src-ep4",
   "citation": "Financial Crisis Inquiry Commission (2011). The Financial Crisis Inquiry Report. U.S. Government Printing Office.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/app/details/GPO-FCIC",
+  "verified": true,
+  "note": "GovInfo package GPO-FCIC; API title 'The Financial Crisis Inquiry Report: Final Report of the National Commission...' dated 2011-02-25. PDF: https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf (200)."
  },
  {
   "episode": "src-ep4",
   "citation": "Carryover references from prior episodes — Price & Edwards (2020) RAND; Mayer (2016); Skocpol & Hertel-Fernandez (2016); Bebchuk & Hirst (2019); Kannan et al. (2023); Gupta et al. (2021); BlackRock, Vanguard, State Street corporate disclosures.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Carryover list of earlier references; see the individual entries."
  },
  {
   "episode": "src-ep5",
   "citation": "Fink, L. A Fundamental Reshaping of Finance. BlackRock CEO Letter, January 2020. And BlackRock CEO Letters, 2021–2025, all publicly archived at BlackRock.com.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.blackrock.com/corporate/investor-relations/2020-larry-fink-ceo-letter",
+  "verified": true,
+  "note": "BlackRock '2020 Larry Fink CEO Letter' (A Fundamental Reshaping of Finance); 200. Later letters not separately linked."
  },
  {
   "episode": "src-ep5",
   "citation": "Majority Action. Climate in the Boardroom 2023: How Asset Manager Voting Shaped Corporate Climate Action.Annual report. Referenced for BlackRock’s 2023 climate proxy voting record.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.majorityaction.us/reports#CITB-2023",
+  "verified": true,
+  "note": "Majority Action reports page, anchor for 'Climate in the Boardroom: How Asset Manager Voting Shaped Corporate Climate Action in 2023'; 200, anchor confirmed."
  },
  {
   "episode": "src-ep5",
   "citation": "Climate Action 100+. Membership records and public disclosures, 2017–2024. Referenced for BlackRock’s February 2024 withdrawal.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Membership records and disclosures, no single document; BlackRock's Feb 2024 withdrawal was reported in the press."
  },
  {
   "episode": "src-ep5",
   "citation": "Supran, G., and Oreskes, N. (2017). Assessing ExxonMobil’s climate change communications (1977–2014).Environmental Research Letters, 12(8). And Supran, G., Rahmstorf, S., and Oreskes, N. (2023). Assessing ExxonMobil’s global warming projections. Science, 379(6628). Referenced for the documented gap between Exxon’s internal science and public communications.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://doi.org/10.1088/1748-9326/aa815f",
+  "verified": true,
+  "note": "DOI of the 2017 ERL paper (first of two works); metadata matches. Second work: https://doi.org/10.1126/science.abk0063 (Science 379(6628), 2023, metadata matches). Publishers 403 to bots."
  },
  {
   "episode": "src-ep5",
   "citation": "Inside Climate News investigative series “Exxon: The Road Not Taken” (2015–2016). Referenced for the release of Exxon’s internal climate research documents.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://insideclimatenews.org/content/exxon-the-road-not-taken",
+  "verified": true,
+  "note": "Inside Climate News series page 'Exxon: The Road Not Taken'; title confirmed via fetch (curl gets 403)."
  },
  {
   "episode": "src-ep5",
   "citation": "Keefe, P. R. (2021). Empire of Pain: The Secret History of the Sackler Dynasty. Doubleday. And Meier, B. (2003/2018). Pain Killer. Referenced for the documented history of Purdue Pharma’s OxyContin marketing.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.penguinrandomhouse.com/books/612861/empire-of-pain-by-patrick-radden-keefe/9780385545686/",
+  "verified": true,
+  "note": "Publisher page for Empire of Pain (first of two books). Publisher (PRH) book page; book, no free online copy; 200. Meier, Pain Killer, not linked."
  },
  {
   "episode": "src-ep5",
   "citation": "Massachusetts Attorney General’s office complaint against Purdue Pharma and members of the Sackler family, 2018–2019. Referenced for the release of Purdue internal documents.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.mass.gov/doc/january-31-2019-first-amended-complaint-file-ref-nbr-43/download",
+  "verified": true,
+  "note": "Mass. AG First Amended Complaint v. Purdue and Sackler defendants (unredacted, Jan 31, 2019); 403 to bots, URL/title confirmed via search. Original June 2018 complaint: https://www.mass.gov/doc/purdue-complaint-filed/download"
  },
  {
   "episode": "src-ep5",
   "citation": "Porter, J., and Jick, H. (1980). Addiction Rare in Patients Treated with Narcotics. New England Journal of Medicine, 302(2). Referenced for the single-paragraph letter misrepresented in Purdue marketing.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://doi.org/10.1056/NEJM198001103020221",
+  "verified": true,
+  "note": "DOI; Crossref matches (NEJM 302(2), 1980); publisher 403 to bots."
  },
  {
   "episode": "src-ep5",
   "citation": "Harrington v. Purdue Pharma, 603 U.S. ___ (2024). Supreme Court ruling on non-debtor releases.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.supremecourt.gov/opinions/23pdf/23-124_8nk0.pdf",
+  "verified": true,
+  "note": "Supreme Court slip opinion PDF, Harrington v. Purdue Pharma L.P., No. 23-124 (2024); 200."
  },
  {
   "episode": "src-ep5",
   "citation": "Haugen, F. (2021). SEC disclosures and testimony before U.S. Senate Commerce Committee, October 5, 2021.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg54110/pdf/CHRG-117shrg54110.pdf",
+  "verified": true,
+  "note": "GovInfo printed transcript of the Oct 5, 2021 Senate Commerce subcommittee hearing (S. Hrg. 117-769); 200. Hearing page: https://www.commerce.senate.gov/meetings/subcommittee-protecting-kids-online-testimony-from-a-facebook-whistleblower . SEC disclosures not separately linked."
  },
  {
   "episode": "src-ep5",
   "citation": "Wall Street Journal, “The Facebook Files” investigative series (2021). Referenced for direct quotations from internal Facebook research disclosed by Haugen.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "WSJ 'The Facebook Files' series (Sept 2021, 14 parts) exists, but no landing-page URL could be confirmed (wsj.com blocks fetches)."
  },
  {
   "episode": "src-ep5",
   "citation": "Consumer Financial Protection Bureau Consent Order against Wells Fargo, September 8, 2016. And subsequent federal and state enforcement actions through 2020.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.consumerfinance.gov/enforcement/actions/wells-fargo-bank-2016/",
+  "verified": true,
+  "note": "CFPB enforcement action page, Wells Fargo Bank, N.A. (2016); 200."
  },
  {
   "episode": "src-ep5",
   "citation": "Johnson & Johnson internal talc documentation and litigation record. Referenced through Reuters investigative series (Lisa Girion, December 2018) and subsequent court filings. Current litigation status as of 2026: Reuters (Dietrich Knauth), on the U.S. Bankruptcy Court in Houston rejecting the third bankruptcy, March 31, 2025; and Johnson & Johnson, “Johnson & Johnson Announces a Proposed Resolution of Ovarian Talc Litigation,” July 27, 2026.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.reuters.com/investigates/special-report/johnsonandjohnson-cancer/",
+  "verified": true,
+  "note": "Reuters special report by Lisa Girion, 'J&J knew for decades that asbestos lurked in its Baby Powder' (Dec 14, 2018); 401 to bots, URL confirmed via search. The 2025 Knauth article and the 2026 J&J release are not linked."
  },
  {
   "episode": "src-ep5",
   "citation": "State Attorneys General settlements with McKinsey & Company regarding opioid advisory work, 2021–2024. Total settlement figures exceeding $640 million across 49 states.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Multiple state AG settlements (2021-2024); no single document."
  },
  {
   "episode": "src-ep5",
   "citation": "Bogdanich, W., and Forsythe, M. (2022). When McKinsey Comes to Town: The Hidden Influence of the World’s Most Powerful Consulting Firm. Doubleday. Referenced for documentation of McKinsey’s advisory relationships.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.penguinrandomhouse.com/books/634029/when-mckinsey-comes-to-town-by-walt-bogdanich-and-michael-forsythe/9780593081877/",
+  "verified": true,
+  "note": "Publisher (PRH) book page; 200."
  },
  {
   "episode": "src-ep5",
   "citation": "Strategic Organizing Center (2024). The Injury Machine: How Amazon’s Production System Hurts Workers.Annual report using OSHA 300A data. Continuing reference from earlier episodes.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://thesoc.org/resources/the-injury-machine-how-amazons-production-system-hurts-workers/",
+  "verified": true,
+  "note": "SOC report page; 200, title matches. CITATION ISSUE: this report was published April 2022 (2021 OSHA data), not 2024."
  },
  {
   "episode": "src-ep5",
   "citation": "U.S. Occupational Safety and Health Administration, enforcement records against Amazon facilities, 2020–2025.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "OSHA enforcement records 2020-2025; no single document."
  },
  {
   "episode": "src-ep5",
   "citation": "JPMorgan Chase consent order and penalty history, 2012–2024. Including the London Whale CFTC action, the precious metals manipulation settlement, and the Epstein victim settlements.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Several consent orders and settlements 2012-2024; no single document."
  },
  {
   "episode": "src-ep5",
   "citation": "Brown and Williamson Tobacco Company internal memorandum (1969). Smoking and Health Proposal.Referenced for the “doubt is our product” quotation. Available through the University of California Truth Tobacco Industry Documents Library.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.industrydocuments.ucsf.edu/docs/xhvf0040",
+  "verified": true,
+  "note": "UCSF Industry Documents Library record xhvf0040, 'Smoking and Health Proposal', Bates 690010951-690010959, 1969 B&W, contains the 'Doubt is our product' line (confirmed via UCSF metadata API; page is JS-rendered, 200)."
  },
  {
   "episode": "src-ep5",
   "citation": "University of California San Francisco, Truth Tobacco Industry Documents Library. Referenced for access to tobacco industry internal documents released through litigation.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.industrydocuments.ucsf.edu/tobacco/",
+  "verified": true,
+  "note": "UCSF Truth Tobacco Industry Documents home; 200."
  },
  {
   "episode": "src-ep5",
   "citation": "Michaels, D. (2008). Doubt is Their Product: How Industry’s Assault on Science Threatens Your Health. Oxford University Press. Referenced for the systematic analysis of corporate doubt-manufacturing strategies.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://global.oup.com/academic/product/doubt-is-their-product-9780195300673",
+  "verified": true,
+  "note": "Oxford University Press book page; title/author/2008 confirmed."
  },
  {
   "episode": "src-ep5",
   "citation": "The Economist, “The ESG investing industry is dangerous.” Leader, July 23, 2022. And related ongoing coverage of ESG fund fossil fuel holdings.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "CITATION ISSUE: no Economist leader titled 'The ESG investing industry is dangerous' found. The 21/23 July 2022 leader is 'ESG should be boiled down to one simple measure: emissions' (print headline 'Three letters that won't save the planet'), likely https://www.economist.com/leaders/2022/07/21/esg-should-be-boiled-down-to-one-simple-measure-emissions (403 to bots). Not linked because the title does not match."
  },
  {
   "episode": "src-ep5",
   "citation": "Berg, F., Koelbel, J. F., and Rigobon, R. (2022). Aggregate Confusion: The Divergence of ESG Ratings. Review of Finance, 26(6). Referenced for the poor correlation between ESG ratings and actual environmental performance.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://doi.org/10.1093/rof/rfac033",
+  "verified": true,
+  "note": "DOI; metadata matches (Review of Finance 26(6), 2022); publisher 403 to bots."
  },
  {
   "episode": "src-ep5",
   "citation": "Ioannou, I., and Serafeim, G. Ongoing research at Harvard Business School on ESG disclosure and performance correlation.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "'Ongoing research' with no specific paper named."
  },
  {
   "episode": "src-ep5",
   "citation": "Carryover references from prior episodes — Price & Edwards (2020) RAND; Mayer (2016); Skocpol & Hertel-Fernandez (2016); Bebchuk & Hirst (2019); Kannan et al. (2023); Gupta et al. (2021); BlackRock, Vanguard, State Street corporate disclosures; Federal Reserve Bank of New York Household Debt and Credit Report.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Carryover list of earlier references; see the individual entries."
  },
  {
   "episode": "src-ep6",
   "citation": "Kantor, J., and Twohey, M. (2017, October 5). Harvey Weinstein Paid Off Sexual Harassment Accusers for Decades. The New York Times. And Farrow, R. (2017, October 10). From Aggressive Overtures to Sexual Assault: Harvey Weinstein’s Accusers Tell Their Stories. The New Yorker.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Kantor & Twohey NYT article (Oct 5, 2017) exists (Pulitzer 2018), but the URL could not be fetched or confirmed via search (nytimes.com blocks bots). Farrow New Yorker piece not linked."
  },
  {
   "episode": "src-ep6",
   "citation": "New York Supreme Court, People v. Weinstein, 2020 conviction; California, People v. Weinstein, 2022 conviction; New York Court of Appeals, 2024 reversal; 2025 retrial proceedings. Referenced for the legal chronology.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Several court proceedings in two states; no single document."
  },
  {
   "episode": "src-ep6",
   "citation": "Hollywood Commission (2020). Progress Report: Measuring Harassment, Discrimination, and Bullying in the Entertainment Industry. Referenced for the two-thirds finding on workers’ fear of retaliation.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Hollywood Commission 2020 survey reports exist (e.g. 'Hollywood Survey Report #1: Accountability') but no copy on the Commission's own site was found; only an LA Times CDN copy. CITATION ISSUE: report title 'Progress Report: Measuring Harassment...' not found; reported retaliation figure is 41% (two-thirds relates to harassment/accountability)."
  },
  {
   "episode": "src-ep6",
   "citation": "Consumer Financial Protection Bureau Consent Order against Wells Fargo, September 8, 2016. And subsequent federal and state enforcement actions through February 2020.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.consumerfinance.gov/enforcement/actions/wells-fargo-bank-2016/",
+  "verified": true,
+  "note": "CFPB enforcement action page, Wells Fargo Bank, N.A. (2016); 200."
  },
  {
   "episode": "src-ep6",
   "citation": "U.S. Department of Justice settlement with Wells Fargo (February 2020) for $3 billion. Referenced for the total accumulated penalty figure.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.justice.gov/archives/opa/pr/wells-fargo-agrees-pay-3-billion-resolve-criminal-and-civil-investigations-sales-practices",
+  "verified": true,
+  "note": "DOJ press release (Feb 21, 2020); DOJ serves a bot challenge to curl, URL/title confirmed via search."
  },
  {
   "episode": "src-ep6",
   "citation": "Federal Reserve Board consent order with Wells Fargo (February 2018) imposing the asset cap.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20180202a.htm",
+  "verified": true,
+  "note": "Fed press release Feb 2, 2018 restricting Wells Fargo's growth (asset cap); 200, title matches."
  },
  {
   "episode": "src-ep6",
   "citation": "Financial Crisis Inquiry Commission (2011). The Financial Crisis Inquiry Report. U.S. Government Printing Office.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/app/details/GPO-FCIC",
+  "verified": true,
+  "note": "GovInfo package GPO-FCIC; API title 'The Financial Crisis Inquiry Report: Final Report of the National Commission...' dated 2011-02-25. PDF: https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf (200)."
  },
  {
   "episode": "src-ep6",
   "citation": "Eisinger, J. (2017). The Chickenshit Club: Why the Justice Department Fails to Prosecute Executives. Simon & Schuster. Referenced for the documented analysis of DOJ’s failure to prosecute financial crisis executives.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.simonandschuster.com/books/The-Chickenshit-Club/Jesse-Eisinger/9781508243090",
+  "verified": true,
+  "note": "Simon & Schuster page (audiobook edition listing; hardcover ISBN 9781501121364); 403 to bots (Cloudflare), URL confirmed via search."
  },
  {
   "episode": "src-ep6",
   "citation": "Securities and Exchange Commission and Department of Justice enforcement records following the 2008 financial crisis. Referenced for the absence of senior executive prosecutions.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "General enforcement records; no specific document."
  },
  {
   "episode": "src-ep6",
   "citation": "U.S. Supreme Court, Harrington v. Purdue Pharma, 603 U.S. ___ (2024). Continuing reference.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.supremecourt.gov/opinions/23pdf/23-124_8nk0.pdf",
+  "verified": true,
+  "note": "Supreme Court slip opinion PDF, Harrington v. Purdue Pharma L.P., No. 23-124 (2024); 200."
  },
  {
   "episode": "src-ep6",
   "citation": "Purdue Pharma bankruptcy proceedings, U.S. Bankruptcy Court for the Southern District of New York, through 2025 revised settlement.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Case site restructuring.ra.kroll.com/purduepharma (Bankr. S.D.N.Y. No. 19-23649) found via search but redirected to a maintenance page / 403 on check; not verified."
  },
  {
   "episode": "src-ep6",
   "citation": "Centers for Disease Control and Prevention, WONDER Database. Continuing reference.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://wonder.cdc.gov/",
+  "verified": true,
+  "note": "CDC WONDER home; 403 to bots (Akamai), official CDC database."
  },
  {
   "episode": "src-ep6",
   "citation": "Keefe, P. R. (2021). Empire of Pain. Continuing reference.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.penguinrandomhouse.com/books/612861/empire-of-pain-by-patrick-radden-keefe/9780385545686/",
+  "verified": true,
+  "note": "Publisher (PRH) book page; book, no free online copy; 200."
  },
  {
   "episode": "src-ep6",
   "citation": "U.S. District Court for the Southern District of New York, People v. Maxwell, December 2021 conviction; June 2022 sentencing.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse",
+  "verified": true,
+  "note": "SDNY press release on Maxwell's June 2022 sentencing; DOJ bot challenge to curl, URL confirmed via search/200. CITATION ISSUE: case is United States v. Maxwell (federal), not 'People v. Maxwell'."
  },
  {
   "episode": "src-ep6",
   "citation": "Brown, J. K. (2018). Perversion of Justice: The Jeffrey Epstein Story. Miami Herald investigative series. Referenced for the documentation of the 2008 non-prosecution agreement.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Miami Herald 'Perversion of Justice' (Nov 2018) exists, but the URL could not be confirmed (miamiherald.com times out/blocks). CITATION ISSUE: it was a newspaper series in 2018; Brown's book Perversion of Justice came out in 2021 (Dey Street)."
  },
  {
   "episode": "src-ep6",
   "citation": "Financial Crisis Inquiry Commission Report (2011). Continuing reference. And Lewis, M. (2010). The Big Short. W. W. Norton.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/app/details/GPO-FCIC",
+  "verified": true,
+  "note": "GovInfo package GPO-FCIC; API title 'The Financial Crisis Inquiry Report: Final Report of the National Commission...' dated 2011-02-25. PDF: https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf (200). Lewis, The Big Short (2010), not linked."
  },
  {
   "episode": "src-ep6",
   "citation": "Tobacco Master Settlement Agreement (November 1998). Referenced for the structural reforms that accompanied the industry settlement.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.naag.org/our-work/naag-center-for-tobacco-and-public-health/the-master-settlement-agreement/",
+  "verified": true,
+  "note": "NAAG 'The Tobacco Master Settlement Agreement (MSA)' page; title confirmed via fetch (curl gets 403)."
  },
  {
   "episode": "src-ep6",
   "citation": "Volkswagen diesel emissions settlement documents, U.S. Department of Justice, 2016–2017. Total global penalties exceeding $30 billion.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.justice.gov/opa/pr/volkswagen-ag-agrees-plead-guilty-and-pay-43-billion-criminal-and-civil-penalties-six",
+  "verified": true,
+  "note": "DOJ press release Jan 11, 2017 (VW $4.3B plea); DOJ bot challenge, title confirmed via search. Same release on EPA (200, title verified): https://www.epa.gov/archive/epa/newsreleases/volkswagen-agrees-plead-guilty-pay-43-billion-criminal-and-civil-penalties.html"
  },
  {
   "episode": "src-ep6",
   "citation": "Sarbanes-Oxley Act of 2002 (Public Law 107-204). Referenced for the structural corporate reform response to Enron.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ204/pdf/PLAW-107publ204.pdf",
+  "verified": true,
+  "note": "Public Law 107-204 (Sarbanes-Oxley Act of 2002) on GovInfo; 200 PDF, title confirmed via GovInfo API."
  },
  {
   "episode": "src-ep6",
   "citation": "Boeing 737 MAX investigations and Department of Justice deferred prosecution agreements, 2021–2024, and 2024 criminal plea agreement. Referenced for ongoing aviation safety case.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Several DOJ agreements 2021-2024; no single document."
  },
  {
   "episode": "src-ep6",
   "citation": "Watkins, S. (August 2001). Internal memorandum to Kenneth Lay, Enron Corporation. Released through Enron congressional investigations.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "No official online copy of the Aug 2001 Watkins memo found; DOJ Enron exhibits list other Watkins emails, not this memo."
  },
  {
   "episode": "src-ep6",
   "citation": "Potter, W. (2010). Deadly Spin: An Insurance Company Insider Speaks Out. Bloomsbury Press. And his June 24, 2009 testimony before the U.S. Senate Committee on Commerce, Science, and Transportation.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Book, no online copy; Bloomsbury publisher page could not be found/verified (bloomsbury.com blocks bots). Senate testimony June 24, 2009 not separately found."
  },
  {
   "episode": "src-ep6",
   "citation": "Rost, P. (2006). The Whistleblower: Confessions of a Healthcare Hitman. Soft Skull Press.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.penguinrandomhouse.com/books/673940/the-whistleblower-by-peter-rost/",
+  "verified": true,
+  "note": "PRH (distributor for Soft Skull/Counterpoint) book page, ISBN 9781933368399; 200."
  },
  {
   "episode": "src-ep6",
   "citation": "Markopolos, H. (2010). No One Would Listen: A True Financial Thriller. John Wiley & Sons. Referenced for the Madoff warnings ignored by the SEC.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Book, no online copy; Wiley product page could not be verified (wiley.com blocks bots)."
  },
  {
   "episode": "src-ep6",
   "citation": "Haugen, F. (2021). SEC disclosures and Senate Commerce Committee testimony, October 5, 2021.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg54110/pdf/CHRG-117shrg54110.pdf",
+  "verified": true,
+  "note": "GovInfo printed transcript of the Oct 5, 2021 Senate Commerce subcommittee hearing (S. Hrg. 117-769); 200. Hearing page: https://www.commerce.senate.gov/meetings/subcommittee-protecting-kids-online-testimony-from-a-facebook-whistleblower . SEC disclosures not separately linked."
  },
  {
   "episode": "src-ep6",
   "citation": "Carryover references from prior episodes — Price & Edwards (2020) RAND; Bebchuk & Hirst (2019); Mayer (2016); Skocpol & Hertel-Fernandez (2016); Gupta et al. (2021); Kannan et al. (2023); Meier (2018); Supran & Oreskes (2017, 2023); Brown & Williamson Tobacco Company internal memorandum (1969).",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Carryover list of earlier references; see the individual entries."
  },
  {
   "episode": "src-ep7",
   "citation": "Freyd, J. J. (1997). Violations of Power, Adaptive Blindness, and Betrayal Trauma Theory. Feminism & Psychology, 7(1). And subsequent development in Freyd and Birrell, Blind to Betrayal (2013). Referenced for the DARVO framework.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://doi.org/10.1177/0959353597071004",
+  "verified": true,
+  "note": "DOI of Freyd 1997 (first of two works); Crossref matches (Feminism & Psychology 7(1)); publisher 403 to bots. Blind to Betrayal (2013) not linked."
  },
  {
   "episode": "src-ep7",
   "citation": "Aspen Institute, Sports & Society Program. State of Play annual reports. Referenced for the professionalization of youth sports.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://projectplay.org/state-of-play-2025",
+  "verified": true,
+  "note": "Aspen Institute Project Play 'State of Play 2025' annual report; 200 (redirects to /introduction)."
  },
  {
   "episode": "src-ep7",
   "citation": "Yankelovich Consumer Research and SJ Insights. Referenced for estimates of U.S. adult daily advertising exposure in the 4,000–10,000 range.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Proprietary market-research estimates; no public source found."
  },
  {
   "episode": "src-ep7",
   "citation": "U.S. Census Bureau, Current Population Survey Voting and Registration Supplement, and the University of Florida Election Lab. Referenced for U.S. voter turnout figures in the 2020 and 2024 presidential elections.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.census.gov/topics/public-sector/voting.html",
+  "verified": true,
+  "note": "Census Bureau Voting and Registration (CPS Voting Supplement) page, first of two sources; 200. UF Election Lab not linked."
  },
  {
   "episode": "src-ep7",
   "citation": "Gallup polling on sports fandom, most recent release. Referenced for the statistic that roughly six in ten U.S. adults identify as sports fans.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://news.gallup.com/poll/183689/industry-grows-percentage-sports-fans-steady.aspx",
+  "verified": true,
+  "note": "Gallup 'As Industry Grows, Percentage of U.S. Sports Fans Steady' (59% sports fans); 200. NOTE: this is a 2015 release, the latest found with an overall sports-fan figure."
  },
  {
   "episode": "src-ep7",
   "citation": "NFL league revenue figures, publicly reported in Sportico and Forbes annual team valuations. Referenced for NFL annual revenue of approximately $20 billion.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Figure reported in media; no specific article named."
  },
  {
   "episode": "src-ep7",
   "citation": "Pew Research Center Religious Landscape Study, most recent release (2023–2024). Referenced for U.S. religious identification figures.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-executive-summary/",
+  "verified": true,
+  "note": "Pew 2023-24 Religious Landscape Study executive summary (Feb 26, 2025); 200. Full report: https://www.pewresearch.org/religion/2025/02/26/decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off/"
  },
  {
   "episode": "src-ep7",
   "citation": "Hartford Institute for Religion Research, megachurch database and financial data. Referenced for megachurch revenue patterns.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://hirr.hartfordinternational.edu/research/megachurch-database/",
+  "verified": true,
+  "note": "Hartford Institute megachurch database page (moved to hartfordinternational.edu); 200."
  },
  {
   "episode": "src-ep7",
   "citation": "Williams, D. K. (2012). God’s Own Party: The Making of the Christian Right. Oxford University Press. And FitzGerald, F. (2017). The Evangelicals: The Struggle to Shape America. Simon & Schuster. Referenced for documentation of the religious right’s organizational history.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://global.oup.com/academic/product/gods-own-party-9780199929061",
+  "verified": true,
+  "note": "OUP page for God's Own Party (first of two books); confirmed via fetch: paperback 2012, hardcover Oct 2010. FitzGerald, The Evangelicals (2017) not linked."
  },
  {
   "episode": "src-ep7",
   "citation": "Balmer, R. (2021). Bad Faith: Race and the Rise of the Religious Right. Eerdmans. Referenced alongside the above for the architecture of religious political mobilization.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.eerdmans.com/9780802879349/bad-faith/",
+  "verified": true,
+  "note": "Eerdmans book page; 200, title/author confirmed."
  },
  {
   "episode": "src-ep7",
   "citation": "Haugen, F. (2021). SEC disclosures and testimony before U.S. Senate Commerce Committee, October 5, 2021. Continuing reference.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg54110/pdf/CHRG-117shrg54110.pdf",
+  "verified": true,
+  "note": "GovInfo printed transcript of the Oct 5, 2021 Senate Commerce subcommittee hearing (S. Hrg. 117-769); 200. Hearing page: https://www.commerce.senate.gov/meetings/subcommittee-protecting-kids-online-testimony-from-a-facebook-whistleblower . SEC disclosures not separately linked."
  },
  {
   "episode": "src-ep7",
   "citation": "Pew Research Center, “Teens, Social Media and Technology,” most recent release. Referenced for the finding that approximately 95 percent of U.S. teens ages 13–17 use social media.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/",
+  "verified": true,
+  "note": "Pew 'Teens, Social Media and Technology 2024'; 200, title matches."
  },
  {
   "episode": "src-ep7",
   "citation": "NielsenIQ and Euromonitor International, U.S. and global beauty and personal care market data, most recent. Referenced for the approximately $580 billion global beauty industry.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Proprietary market data (NielsenIQ, Euromonitor)."
  },
  {
   "episode": "src-ep7",
   "citation": "Horton, D., and Wohl, R. R. (1956). Mass Communication and Para-Social Interaction. Psychiatry, 19(3). Foundational reference for parasocial interaction.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://doi.org/10.1080/00332747.1956.11023049",
+  "verified": true,
+  "note": "DOI; Crossref matches (Psychiatry 19(3), 1956); publisher 403 to bots."
  },
  {
   "episode": "src-ep7",
   "citation": "Sports franchise ownership records, as documented by Forbes and Sportico. Referenced for Walton family ownership of the Denver Broncos, Ricketts family ownership of the Chicago Cubs, Cohen’s ownership of the Mets, Tepper’s ownership of the Panthers, and Dolan family ownership of the Knicks and Rangers.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Ownership records from several franchises; no single document."
  },
  {
   "episode": "src-ep7",
   "citation": "Putnam, R. (2000). Bowling Alone: The Collapse and Revival of American Community. Continuing reference.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.simonandschuster.com/books/Bowling-Alone/Robert-D-Putnam/9780743219037",
+  "verified": true,
+  "note": "Simon & Schuster book page; 403 to bots (Cloudflare), URL/title confirmed via search."
  },
  {
   "episode": "src-ep7",
   "citation": "Carryover references from prior episodes — Bebchuk & Hirst (2019); Mayer (2016); Skocpol & Hertel-Fernandez (2016); Price & Edwards (2020); Kannan et al. (2023); Gupta et al. (2021); Citizens United v. FEC.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Carryover list of earlier references; see the individual entries."
  },
  {
   "episode": "src-ep12",
   "citation": "National Credit Union Administration, most recent annual report. Referenced for U.S. credit union membership exceeding 140 million.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://ncua.gov/news/publication-search/annual-report/2025-annual-report",
+  "verified": true,
+  "note": "NCUA 2025 Annual Report page (144.7M members); 200. PDF: https://ncua.gov/files/annual-reports/annual-report-2025.pdf"
  },
  {
   "episode": "src-ep12",
   "citation": "Bank of North Dakota annual reports. Referenced as the only state-owned public bank operating continuously since 1919.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://bnd.nd.gov/bank-of-north-dakota-releases-2025-annual-report/",
+  "verified": true,
+  "note": "BND release of its 2025 annual report; 200. PDF: https://bnd.nd.gov/wp-content/uploads/2025-BND-Annual-Report.pdf (200)."
  },
  {
   "episode": "src-ep12",
   "citation": "California Public Banking Act of 2019 (Assembly Bill 857). Referenced for enabling California municipal public banks.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "AB 857 (2019, Ch. 442, Stats. 2019) confirmed via secondary sources; leginfo.legislature.ca.gov returns 403 to bots and the exact page could not be confirmed."
  },
  {
   "episode": "src-ep12",
   "citation": "Institute for Local Self-Reliance, Community Broadband Networks Initiative, most recent data. Referenced for the figure of over 600 municipalities operating their own broadband networks.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://communitynets.org/",
+  "verified": true,
+  "note": "ILSR Community Broadband Networks Initiative; now redirects (200) to communitynetworks.org, an ILSR site."
  },
  {
   "episode": "src-ep12",
   "citation": "American Public Power Association, Public Power Statistical Report, most recent. Referenced for the approximately 49 million Americans served by municipal electric utilities.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.publicpower.org/resource/public-power-statistical-report",
+  "verified": true,
+  "note": "APPA Public Power Statistical Report page; 200. NOTE: 49 million is the late-2010s figure; current APPA reports say 55+ million."
  },
  {
   "episode": "src-ep12",
   "citation": "U.S. Federation of Worker Cooperatives, State of the Sector Report, most recent. Referenced for the approximately 1,000 worker cooperatives operating in the United States.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.usworker.coop/blog/the-2025-state-of-the-sector-report-is-here/",
+  "verified": true,
+  "note": "USFWC 'The 2025 State of the Sector Report is here!' (Feb 2, 2026); confirmed via fetch (curl times out). NOTE: the 2025 report counts about 820 worker co-ops, not about 1,000."
  },
  {
   "episode": "src-ep12",
   "citation": "Mondragón Corporation, most recent annual report. Referenced for over 80,000 worker-owners across the federation.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.mondragon-corporation.com/en/anual-report/business-areas/",
+  "verified": true,
+  "note": "Mondragon Corporation annual report section on its own site; 200. NOTE: 2025 report lists ~71,400 people, not 80,000+ worker-owners."
  },
  {
   "episode": "src-ep12",
   "citation": "Grounded Solutions Network, Community Land Trust Survey, most recent. Referenced for over 300 community land trusts in the United States.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Grounded Solutions site returned 429/404 on every check. Their 2022 Census of CLTs and Shared Equity programs (with Lincoln Institute and U. Toronto) reports 314 CLT and shared-equity organisations. Not verified."
  },
  {
   "episode": "src-ep12",
   "citation": "City of Vienna, Municipal Housing Authority (Wiener Wohnen). Referenced for Vienna’s social housing system serving over 60 percent of residents.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.wienerwohnen.at/",
+  "verified": true,
+  "note": "Wiener Wohnen home page; 200."
  },
  {
   "episode": "src-ep12",
   "citation": "Participatory Budgeting Project, U.S. implementation data, most recent.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.participatorybudgeting.org/",
+  "verified": true,
+  "note": "Participatory Budgeting Project home page; 200 (no specific data report named)."
  },
  {
   "episode": "src-ep12",
   "citation": "FairVote, Ranked Choice Voting statistics, most recent.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://fairvote.org/resources/data-on-rcv/",
+  "verified": true,
+  "note": "FairVote 'Research and data on RCV in practice'; 200."
  },
  {
   "episode": "src-ep12",
   "citation": "Northwestern University Local News Initiative (2024). The State of Local News.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2024/report/",
+  "verified": true,
+  "note": "'The State of Local News: 2024 Report' (Oct 23, 2024), confirmed via fetch; curl times out from this sandbox."
  },
  {
   "episode": "src-ep12",
   "citation": "Stone, L. B. (2013). The Milwaukee Socialists: A Brief History. And historical studies of American municipal socialism.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "CITATION ISSUE: no work 'Stone, L. B. (2013). The Milwaukee Socialists: A Brief History' could be found. Closest known work: Elmer Axel Beck, The Sewer Socialists (1982)."
  },
  {
   "episode": "src-ep12",
   "citation": "Sherman Antitrust Act of 1890; Clayton Antitrust Act of 1914; Hart-Scott-Rodino Antitrust Improvements Act of 1976.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/antitrust-laws",
+  "verified": true,
+  "note": "FTC 'The Antitrust Laws' page (Sherman, Clayton, FTC Act; it also notes the Hart-Scott-Rodino amendments); confirmed via fetch."
  },
  {
   "episode": "src-ep12",
   "citation": "Federal Trade Commission enforcement actions, 2021–2026.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "FTC enforcement actions 2021-2026; no single document."
  },
  {
   "episode": "src-ep12",
   "citation": "OECD/G20 Inclusive Framework on Base Erosion and Profit Shifting, Two-Pillar Solution (2021), and subsequent implementation status.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://www.oecd.org/tax/beps/statement-on-a-two-pillar-solution-to-address-the-tax-challenges-arising-from-the-digitalisation-of-the-economy-october-2021.htm",
+  "verified": true,
+  "note": "OECD statement page (Oct 8, 2021), cited at this URL by PwC; 403 to bots (Cloudflare). Implementation status not linked."
  },
  {
   "episode": "src-ep12",
   "citation": "Move to Amend and American Promise, state and municipal resolution counts, most recent.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Resolution counts from two organisations; no edition specified."
  },
  {
   "episode": "src-ep12",
   "citation": "Environmental Protection Agency and state-level climate legislation data, with status as of 2026.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Unspecified EPA and state data."
  },
  {
   "episode": "src-ep12",
   "citation": "International Energy Agency (IEA) and Intergovernmental Panel on Climate Change (IPCC), most recent reports.",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Two bodies, unspecified reports."
  },
  {
   "episode": "src-ep12",
   "citation": "U.N. Human Development Report, most recent edition.",
-  "url": null,
-  "verified": false,
-  "note": ""
+  "url": "https://hdr.undp.org/content/human-development-report-2023-24",
+  "verified": true,
+  "note": "UNDP Human Development Report 2023-24 page; 200. A newer edition may exist."
  },
  {
   "episode": "src-ep12",
   "citation": "Carryover references from prior episodes — particularly Episode 2 (Big Three ownership concentration and dynasty roster); Episode 3 (thirty-sector pipeline analysis); Episode 4 (Citizens United v. FEC; household debt data; loneliness advisory); Episode 7 (enforcer roles); Episode 9 (middle tiers analysis); Episode 10 (differential analysis); Episode 11 (Progressive Era, New Deal, civil rights legislation, Mondragón, Porto Alegre, Cooperation Jackson, labor revival); Bebchuk & Hirst (2019); Price & Edwards (2020); Mayer (2016).",
   "url": null,
   "verified": false,
-  "note": ""
+  "note": "Carryover list of earlier references; see the individual entries."
  }
 ]
