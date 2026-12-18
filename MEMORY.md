@@ -5365,3 +5365,12 @@ Festie Bible, Repair, Fractal; remakes Silence → At Will → Slow Take → Loo
 casting, NFC). New `docs/BOOK-FLOW-V4.md`: 5-layer architecture, phases with gates, definition of done, lessons→gates,
 Step 0 shared tooling (generic build_book.py proven on Long After, pipeline.sh --book, shared guards) to build with The Silence.
 Wookbook archive checked: prose files are copies of the books; codex packets are Decoder prompts (finished text already in Books).
+
+## 2026-12-18 — Homepage order 11 built, committed, NOT deployed
+- Built the hub v23.2/v23.3 (design/hub-v23/): Newsreader font (replaces Fraunces; Literata, EB Garamond and Crimson Pro candidates kept in tools/fonts/), the full Noble Father Creations wordmark as a hero crest that hands off to the bar, a one-line statement under each book (BOOK-COPY.json shelfLine, 15 books), ten effects with reduced-motion fallbacks, and the footer index, note form and social links styled (they had no CSS since the first v23 commit).
+- Commit 5fdb304e6 on claude/laughing-lamport-n1mgkw, pushed. release-check hub PASS. Staged at /tmp/stage-hub-5fdb304e6. Playwright check.js passes on 5 configs (0 errors, no overflow); effects checked with motion on and off.
+- Not deployed. The owner typed "Deploy homepage"; the rule needs the exact words "deploy the homepage", so the owner was asked for them.
+- sites.json hub is still v21; the order-11 work is appended to the v21 changelog entry because v21 has not shipped.
+- Owner's open calls: hero art, an illustrated Sources cover, an "All" shelf row, the Fracture source count (195 vs 184).
+- Known: about 20 other sites still carry the tracking beacon until rebuilt. The host keeps server logs and form submissions, so the "100% no tracking" claim has that caveat.
+- Lesson: a CSS block for a footer section can be missing for weeks without any check failing. Playwright screenshots of every section, not just the hero, are needed before calling a page done.
