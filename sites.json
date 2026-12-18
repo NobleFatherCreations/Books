@@ -682,12 +682,12 @@
       "liveVerifiedNote": "Deployed via netlify-deploy-services-updater deploy-site + the returned one-shot proxy command, run from library/wook/. Live bytes (md5, 71a7871f...) confirmed identical to library/wook/index.html, both directly against the Netlify site URL and through the noblefathercreations.com/wook proxy path (200, 14,119,027 bytes all three). v14 patch note text and the rewritten Chapter 32 Save (the 'THEY FEEL SAFER THAN THEY ARE' line) both confirmed present on the live page. This field records what is actually live; 'version' records what has been built.",
       "reviewInProgress": "Full chapter-by-chapter review under content/wook-audits/wook-full-review-plan.md complete, including pass D2. v10 deployed 2026-09-15; see changelog.",
       "lastDeploy": {
-        "date": "2026-12-14",
-        "version": "v15.1",
-        "deployId": "6b1f6d9efd904aa8a813936b",
-        "commit": "ac2e2942b",
-        "branch": "claude/keen-cori-4y85ei",
-        "note": "14 Dec round: fix passes A-C, research, last checks; every live page md5 = repo"
+        "date": "2026-12-18",
+        "version": "v15.3",
+        "deployId": "6b24c3c0e6e4e56c6687492b",
+        "commit": "86f2ae6f3",
+        "branch": "claude/laughing-lamport-n1mgkw",
+        "note": "Removed the analytics beacon only; rest is the exact previous live copy"
       }
     },
     {

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18 04:54 UTC",
+ "checked": "2026-12-18 05:26 UTC",
  "quick": false,
  "sites": [
   {
@@ -106,7 +106,7 @@
    "title": "The Festie Codex: Free Festival Safety &amp; Manipulation Guide",
    "url": "https://noblefathercreations.com/wook",
    "repo": "library/wook",
-   "ledgerVersion": "v15.2",
+   "ledgerVersion": "v15.3",
    "state": "DRIFT",
    "pagesChecked": 66,
    "pagesDiffer": [
@@ -184,10 +184,8 @@
     335
    ],
    "traditions": [],
-   "beacon": true,
-   "problems": [
-    "tracking beacon still live (owner removed all tracking 2026-12-18)"
-   ]
+   "beacon": false,
+   "problems": []
   },
   {
    "slug": "fractal",
