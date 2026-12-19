@@ -1,0 +1,98 @@
+{
+ "slug": "loop",
+ "state": "open",
+ "started": "2026-12-19",
+ "passed": {
+  "order": {
+   "at": "2026-12-19 13:58",
+   "sha": null
+  },
+  "before": {
+   "at": "2026-12-19 13:59",
+   "sha": null
+  },
+  "strategy": {
+   "at": "2026-12-19 13:59",
+   "sha": null
+  },
+  "references": {
+   "at": "2026-12-19 14:00",
+   "sha": null
+  },
+  "ideas": {
+   "at": "2026-12-19 14:04",
+   "sha": null
+  },
+  "directions": {
+   "at": "2026-12-19 14:11",
+   "sha": null
+  }
+ },
+ "skills": [
+  {
+   "name": "impeccable",
+   "at": "2026-12-19 14:00",
+   "returned": "shape + new-work roll a538f0de: assigned the opened slot-machine cabinet; 4 challengers fused, all fuse poorly (rejected looks or stored-state mechanic)"
+  },
+  {
+   "name": "frontend-design",
+   "at": "2026-12-19 14:01",
+   "returned": "plan pass + review: till roll, mono for the machine's voice / serif for the author, one red = the way out"
+  },
+  {
+   "name": "taste-skill",
+   "at": "2026-12-19 14:01",
+   "returned": "largely off-brief (company-site kit; its motion rules break the book's stance); kept: one section per screen on the front door, equal edges, copy and one-system rules"
+  },
+  {
+   "name": "emil-design-eng",
+   "at": "2026-12-19 14:01",
+   "returned": "decision framework: reel stops dead on release (no momentum, the lesson), receipt 1:1 then 180ms snap to a line, damping at the torn end, Leave unanimated"
+  },
+  {
+   "name": "apple-design",
+   "at": "2026-12-19 14:01",
+   "returned": "1:1 direct manipulation, deliberately no momentum projection (the feed's trick), rubber-band at the torn end, one Leave, solid paper not glass, size-specific tracking"
+  },
+  {
+   "name": "ui-ux-pro-max",
+   "at": "2026-12-19 14:03",
+   "returned": "design-system + typography + 3 ux searches; palette, fonts, carousel and scroll reveal refused as off-brief; kept drag button twin, line length, skip link, word labels, density split, reduced-motion forms"
+  }
+ ],
+ "decisions": [
+  "Live book has eleven parts, not nine as BRIEF/CONCEPTS say; comps follow the live book. Reverse: none needed, BRIEF to be corrected at spec."
+ ],
+ "tools_at": "2026-12-19 13:57",
+ "kind": "book",
+ "out": "design/loop-rd/site",
+ "base": "/loop",
+ "live_dir": "library/loop",
+ "pages": [
+  "index.html",
+  "terms-and-who-coined-them.html",
+  "if-its-happening-right-now.html",
+  "contents.html"
+ ],
+ "manifest": {
+  "before": {
+   "contents--desk-light.jpg": "9d12fe68184584e6",
+   "contents--phone-dark.jpg": "a04046be8595bd45",
+   "contents--phone-light.jpg": "6cbf779f72f0d116",
+   "if-its-happening-right-now--desk-light.jpg": "4a1710067a7b81d5",
+   "if-its-happening-right-now--phone-dark.jpg": "cce927a2cf81d7da",
+   "if-its-happening-right-now--phone-light.jpg": "24e26724076ae245",
+   "index--desk-light.jpg": "85c5bc99d1d9e767",
+   "index--phone-dark.jpg": "d49f807378eee2cf",
+   "index--phone-light.jpg": "2f8f36c442bb3e19",
+   "index--phone-reduced.jpg": "a5d7637fbba5b5c9",
+   "terms-and-who-coined-them--desk-light.jpg": "e9219584c51c5ba0",
+   "terms-and-who-coined-them--phone-dark.jpg": "ab81ca6c2cccbcd8",
+   "terms-and-who-coined-them--phone-light.jpg": "01a076f7ccf7a907",
+   "terms-and-who-coined-them--phone-reduced.jpg": "400139aa417e8a15"
+  },
+  "directions": {
+   "directions-sheet.png": "5450c2fc3417f58f"
+  }
+ }
+}

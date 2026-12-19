@@ -5010,5 +5010,63 @@
    "bodySize": 19.2
   },
   "reachable": true
+ },
+ "95-page": {
+  "n": "95-page",
+  "name": "GOV.UK Design System (inner page)",
+  "url": "https://design-system.service.gov.uk/components/exit-this-page/",
+  "at": "2026-12-19T13:59:17.277Z",
+  "status": 200,
+  "finalUrl": "https://design-system.service.gov.uk/components/exit-this-page/",
+  "title": "Exit this page – GOV.UK Design System",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#F4F8FB": 0.28,
+   "#1D70B8": 0.07
+  },
+  "read": {
+   "font": "GDS Transport",
+   "size": 19,
+   "lineHeight": 1.32,
+   "charsPerLine": 77,
+   "widthPx": 722,
+   "color": "#0B0C0C",
+   "bg": "#FFFFFF",
+   "contrast": 19.59
+  },
+  "heading": {
+   "font": "GDS Transport",
+   "size": 24,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "GDS Transport"
+  ],
+  "borders": [
+   "#CECECE 1px x30",
+   "rgba(0,0,0,0) 2px x4",
+   "rgba(0,0,0,0) 3px x4",
+   "#FFFFFF 2px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 93
+  },
+  "phone": {
+   "bodySize": 19
+  },
+  "reachable": true
  }
 }

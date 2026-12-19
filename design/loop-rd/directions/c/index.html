@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Loop: A Free Book on How Apps and Algorithms Hold Your Attention</title>
+<!-- Direction C: the card drawer. The file a broker keeps on you, turned round: one ruled card per chapter. -->
+<style>
+@font-face{font-family:"Bodoni Moda";src:url(../fonts/bodonimoda.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(../fonts/bodonimoda-italic.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Literata";src:url(../fonts/literata.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(../fonts/spacemono.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(../fonts/spacemono-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --desk:#E9ECE8; --card:#FFFEFA; --rule:#C3D3E5; --head:#2D5A86; --ink:#1A1C20; --soft:#4F5560; --edge:#B9BEC2;
+  --leave:#B4231B; --onleave:#fff;
+  --display:"Bodoni Moda",Didot,Georgia,serif; --read:"Literata",Georgia,serif; --mono:"Space Mono",ui-monospace,monospace;
+  --s1:clamp(.85rem,.82rem + .14vw,.95rem); --s2:clamp(1.125rem,1.08rem + .2vw,1.25rem);
+  --s3:clamp(1.35rem,1.15rem + 1vw,1.9rem); --s5:clamp(2.7rem,1.8rem + 4.8vw,5.2rem); --lh:28px;
+}
+@media (prefers-color-scheme:dark){:root{--desk:#15181B;--card:#20242A;--rule:#33414F;--head:#8FB3D9;--ink:#E6E8EB;--soft:#A3AAB4;--edge:#3A4048;--leave:#E2483E;--onleave:#140505}}
+*{box-sizing:border-box}
+html,body{background:var(--desk);color:var(--ink)}
+body{margin:0;font:400 var(--s2)/1.6 var(--read);padding-bottom:84px}
+a{color:inherit}.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;z-index:9;background:var(--card);padding:8px 12px}
+.label{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font:400 var(--s1)/1 var(--mono)}
+.label a{text-decoration:none;padding:14px 0}
+.label b{font:italic 600 1.3rem/1 var(--display)}
+.catalogue{margin:0 12px;background:var(--card);border:1px solid var(--edge);border-radius:3px;padding:16px 18px 22px;
+  background-image:linear-gradient(var(--head),var(--head)),repeating-linear-gradient(180deg,transparent 0 calc(var(--lh) - 1px),var(--rule) calc(var(--lh) - 1px) var(--lh));
+  background-size:100% 2px,100% 100%;background-position:0 78px,0 82px;background-repeat:no-repeat,repeat;box-shadow:0 2px 0 var(--edge)}
+.call{display:flex;justify-content:space-between;font:400 var(--s1)/1.3 var(--mono);color:var(--soft);margin:0 0 10px}
+h1{font:italic 500 var(--s5)/.98 var(--display);letter-spacing:-.02em;margin:22px 0 14px;max-width:11ch}
+.typed{font:400 var(--s1)/var(--lh) var(--mono);margin:0}
+.stance{font:400 var(--s2)/1.55 var(--read);margin:16px 0 0}
+.now{display:flex;gap:16px;flex-wrap:wrap;margin:14px 0 0}
+.now a{font:600 var(--s2)/1.2 var(--read);padding:10px 0;text-decoration-thickness:2px;text-underline-offset:4px}
+.drawer{margin:22px 12px 0}.cards{list-style:none;margin:0;padding:0}
+.drawer h2{font:italic 500 var(--s3)/1.1 var(--display);margin:0 4px 4px}
+.drawer p.lede{font:400 var(--s1)/1.5 var(--mono);color:var(--soft);margin:0 4px 14px}
+.card{position:relative;background:var(--card);border:1px solid var(--edge);border-radius:3px 3px 0 0;margin-top:-58px;padding:12px 16px 18px;
+  box-shadow:0 -1px 0 rgba(0,0,0,.03);transition:transform 180ms cubic-bezier(.23,1,.32,1);touch-action:none;user-select:none}
+.card:first-of-type{margin-top:0}
+.tab{display:flex;gap:12px;align-items:baseline;min-height:44px;font:700 var(--s1)/1.2 var(--mono);color:var(--head);background:none;border:0;padding:0;width:100%;text-align:left;cursor:grab}
+.tab span{font:500 var(--s2)/1.25 var(--read);color:var(--ink)}
+.card ul{list-style:none;margin:8px 0 0;padding:0;font:400 var(--s1)/1.5 var(--read)}
+.card li{padding:6px 0;border-top:1px solid var(--rule)}
+.card li a{text-decoration:none}
+.card.up{transform:translateY(-34px);z-index:3;box-shadow:0 18px 28px -18px rgba(0,0,0,.35)}
+[data-exit]{position:fixed;right:12px;bottom:14px;z-index:10;font:700 var(--s1)/1 var(--mono);background:var(--leave);color:var(--onleave);text-decoration:none;border-radius:3px;padding:0 20px;min-height:52px;display:inline-flex;align-items:center;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+[data-exit]:active{transform:translateY(2px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
+.thread{margin:26px 16px 0;font:400 var(--s1)/1.6 var(--mono);color:var(--soft)}
+@media (min-width:900px){
+  body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 28px;max-width:1200px;margin:0 auto;padding:0 24px 90px}
+  .label{grid-column:1/-1}.catalogue{margin:0}.drawer{margin:0}.thread{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){.card{margin-top:12px;transition:none}.card.up{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<div class="label"><b>The Loop</b><a href="#contents">Contents</a><a href="#search">Search</a></div>
+<section class="catalogue" id="text" aria-labelledby="t">
+  <p class="call"><span>A free book</span><span>How apps and algorithms hold your attention</span></p>
+  <h1 id="t">The machine that learns you</h1>
+  <p class="typed">How feeds, apps and ad systems are built to hold your attention, what that does to you, and what you can change. Explained by how the machine works, not by how scary it is.</p>
+  <p class="stance">This book uses none of the tools it describes: no streaks, no progress bar, no badges, no saved place, nothing stored on your device.</p>
+  <div class="now"><a href="#start">Start here</a><a href="#now">If it’s happening right now</a></div>
+</section>
+<section class="drawer" id="contents" aria-labelledby="c">
+  <h2 id="c">Contents</h2>
+  <p class="lede">Eleven parts, then the back of the book. Every chapter stands alone, with its sources.</p>
+  <ol class="cards" data-signature aria-label="One card per part. Drag a card up, or press its tab, to lift it.">
+  <li class="card"><button class="tab" type="button" aria-expanded="false">I <span>The machine that has no motive</span></button>
+    <ul><li><a href="#">You are reading this on it</a></li><li><a href="#">Nobody designed this</a></li><li><a href="#">How a feed decides</a></li></ul></li>
+  <li class="card up"><button class="tab" type="button" aria-expanded="true">II <span>The mechanics</span></button>
+    <ul><li><a href="chapter.html">Variable reward</a></li><li><a href="#">The removal of stopping cues</a></li><li><a href="#">The interrupt</a></li></ul></li>
+  <li class="card"><button class="tab" type="button" aria-expanded="false">III <span>The economy</span></button>
+    <ul><li><a href="#">You are not the customer</a></li><li><a href="#">The auction in two hundred milliseconds</a></li></ul></li>
+  <li class="card"><button class="tab" type="button" aria-expanded="false">IV <span>The machine in other rooms</span></button>
+    <ul><li><a href="#">Algorithmic management</a></li><li><a href="#">The gambling convergence</a></li></ul></li>
+  </ol>
+</section>
+<p class="thread" data-thread>Part of the <a href="/">Noble Father Creations</a> library. Read alongside <a href="/playbook">The Pattern Decoder</a>.</p>
+<a data-exit href="about:blank" id="leave">Leave this site</a>
+<script>
+(function(){
+  var esc=0;function go(e){if(e)e.preventDefault();document.body.innerHTML='';location.replace('about:blank')}
+  document.getElementById('leave').addEventListener('click',go);
+  addEventListener('keydown',function(e){if(e.key==='Escape'){if(++esc>1)go();setTimeout(function(){esc=0},800)}});
+  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  [].forEach.call(document.querySelectorAll('.card'),function(c){
+    var t=c.querySelector('.tab'),y0=null,moved=false;
+    function lift(on){c.classList.toggle('up',on);c.style.transform='';t.setAttribute('aria-expanded',on)}
+    t.addEventListener('click',function(){if(!moved)lift(!c.classList.contains('up'));moved=false});
+    if(rm)return;
+    c.addEventListener('pointerdown',function(e){y0=e.clientY;moved=false;c.setPointerCapture(e.pointerId);c.style.transition='none'});
+    c.addEventListener('pointermove',function(e){if(y0===null)return;var d=Math.min(0,e.clientY-y0);if(d<-6)moved=true;
+      var k=d<-90?-90+(d+90)*.3:d;c.style.transform='translateY('+k+'px) rotateX('+(k*-.04)+'deg)';c.style.zIndex=4});
+    function end(e){if(y0===null)return;var d=e.clientY-y0;y0=null;c.style.transition='';c.style.zIndex='';if(moved)lift(d<-30)}
+    c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);
+  });
+})();
+</script>
+</body>
+</html>

@@ -96,4 +96,17 @@ c, o = std("lenis");                                  case("23 smooth-scroll on 
 r = subprocess.run(["node", str(HERE / "tools/vendor/smoke.mjs")], cwd=HERE, capture_output=True, text=True)
 case("24 vendored GSAP, ScrollTrigger, Lenis and Three.js start offline", r.returncode == 0 and "PASS" in r.stdout, r.stdout + r.stderr)
 
+# 25-26: the "no repeating benchmark set" lock refuses another run's set but not a re-check of this same run
+S2 = "selftest-refs"; D2 = ROOT / "design" / f"{S2}-rd"; D2.mkdir(parents=True)
+(D2 / "LEDGER.json").write_text(json.dumps({"slug": S2, "state": "open", "started": "2026-01-01", "skills": [], "decisions": [],
+    "passed": {p: {"at": "x", "sha": None} for p in ["order", "before", "strategy"]}, "manifest": {}}))
+refs = "".join(f"### ref{i}\ntags: {t}\nseen: from memory\nmeasured: 70 ch\nsteal: x\nwhy here: y\n\n" for i, t in enumerate(["COLOR", "MOTION", "UI", "TYPOGRAPHY", "NAV"]))
+(D2 / "REFERENCES.md").write_text(refs)
+same = "|".join(sorted(f"ref{i}" for i in range(5)))
+(ROOT / "content/design").mkdir(parents=True, exist_ok=True)
+(ROOT / "content/design/last-benchmarks.txt").write_text(f"other:2025-12-01\t{same}\n")
+c, o = rd("pass", S2, "references");                  case("25 the same benchmark set as the last redesign is refused", c != 0 and "same set" in o, o)
+(ROOT / "content/design/last-benchmarks.txt").write_text(f"{S2}:2026-01-01\t{same}\n")
+c, o = rd("pass", S2, "references");                  case("26 re-checking the same run's own set is not a repeat", c == 0 and "PASSED" in o, o)
+
 print(f"\n{sum(results)} of {len(results)} passed"); sys.exit(0 if all(results) else 1)

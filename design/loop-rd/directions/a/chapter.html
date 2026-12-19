@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variable reward on social media: why you keep checking</title>
+<style>
+@font-face{font-family:"Gloock";src:url(../fonts/gloock.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(../fonts/sourceserif4.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(../fonts/sourceserif4-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(../fonts/plexmono.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(../fonts/plexmono-medium.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--steel:#C3CBC2;--panel:#E6EAE3;--face:#F8F8F4;--ink:#14191A;--soft:#4A5450;--rule:#9AA59F;--leave:#B3261E;--onleave:#fff;--screw:#8D978F;
+  --display:"Gloock",Georgia,serif;--read:"Source Serif 4",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,monospace;
+  --s1:clamp(.875rem,.84rem + .18vw,1rem);--s2:clamp(1.125rem,1.08rem + .2vw,1.25rem);--s3:clamp(1.4rem,1.2rem + 1vw,2rem);--s4:clamp(2.2rem,1.6rem + 3vw,4rem)}
+@media (prefers-color-scheme:dark){:root{--steel:#1A201E;--panel:#262D2A;--face:#111513;--ink:#E8ECE6;--soft:#A9B3AD;--rule:#4B5651;--screw:#55605A;--leave:#E0453B;--onleave:#120606}}
+*{box-sizing:border-box}
+html,body{background:var(--steel);color:var(--ink)}
+body{margin:0;font:400 var(--s2)/1.6 var(--read)}
+a{color:inherit}
+.skip{position:absolute;left:-999px}
+header.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:10px 16px;background:var(--steel);border-bottom:1px solid var(--rule)}
+.mark{font:400 1.35rem/1 var(--display);text-decoration:none;margin-right:auto}
+.bar nav a{font:500 var(--s1)/1 var(--mono);text-decoration:none;padding:14px 4px;display:inline-block}
+[data-exit]{font:500 var(--s1)/1 var(--mono);background:var(--leave);color:var(--onleave);text-decoration:none;border-radius:4px;padding:15px 14px;min-height:44px;display:inline-flex;align-items:center}
+main{padding:18px 14px 40px;max-width:760px;margin:0 auto}
+.plate{position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:22px 20px}
+.plate::before,.plate::after{content:"";position:absolute;top:10px;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--face),var(--screw) 70%)}
+.plate::before{left:10px}.plate::after{right:10px}
+.part{font:500 var(--s1)/1.4 var(--mono);color:var(--soft);margin:6px 0 10px}
+h1{font:400 var(--s4)/1.02 var(--display);letter-spacing:-.02em;margin:0 0 12px}
+.q{font:italic 400 var(--s3)/1.3 var(--read);margin:0 0 16px}
+.by{font:400 var(--s1)/1.6 var(--mono);color:var(--soft);margin:0}
+.reel{display:flex;gap:6px;margin:18px 0 0}
+.reel span{flex:1;height:52px;border:2px solid var(--ink);border-radius:6px;background:var(--face);display:grid;place-items:center;font:400 var(--s1)/1 var(--mono);color:var(--soft)}
+.modes{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.modes a{font:500 var(--s1)/1 var(--mono);text-decoration:none;border:1.5px solid var(--ink);border-radius:4px;padding:14px 12px;min-height:44px}
+.short{margin:22px 0 0;padding:0 2px}
+.short h2{font:400 var(--s3)/1.15 var(--display);margin:0 0 8px}
+.short p{margin:0 0 1em;max-width:68ch}
+footer{padding:26px 16px 40px;font:400 var(--s1)/1.6 var(--mono);color:var(--soft);max-width:760px;margin:0 auto}
+</style>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<header class="bar"><a class="mark" href="index.html">The Loop</a><nav><a href="index.html#contents">Contents</a> <a href="#search">Search</a></nav><a data-exit href="about:blank">Leave</a></header>
+<main id="text">
+  <section class="plate">
+    <p class="part">Part II: The mechanics</p>
+    <h1>Variable reward</h1>
+    <p class="q">Why do I keep checking my phone for no reason?</p>
+    <p class="by">By Shae Stovell<br>Last reviewed December 14, 2026<br>6 min read</p>
+    <div class="reel" aria-hidden="true"><span>nothing</span><span>nothing</span><span>something</span></div>
+    <div class="modes"><a href="#">Full read</a><a href="#">Just the steps</a><a href="#">Discreet mode</a></div>
+  </section>
+  <section class="short">
+    <h2>The short answer</h2>
+    <p>Why do you keep checking? Social media pays off on a variable reward schedule. Most checks bring nothing, and now and then one brings something good. Behavior rewarded at unpredictable times is the slowest kind to fade, which Ferster and Skinner showed in 1957. Fewer alerts and set times to check weaken the pull.</p>
+  </section>
+</main>
+<footer data-thread>Part of the <a href="/">Noble Father Creations</a> library. Read alongside <a href="/playbook">The Pattern Decoder</a>.</footer>
+</body>
+</html>

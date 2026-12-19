@@ -158,6 +158,9 @@ def check_references(L, D):
     tags = {t for t in TAGS if re.search(r"^tags:.*\b" + t + r"\b", r, re.M | re.I)}
     need(len(tags) >= 3, f"REFERENCES.md: 3-4 benchmarks from docs/design-catalogue/TOP-100-BENCHMARKS.md across at least 3 different tags ('tags: COLOR'); has {sorted(tags)}", e)
     last = text(ROOT / "content/design/last-benchmarks.txt").strip()
+    run, _, last = last.rpartition("\t")          # "slug:started<TAB>set"; a re-check of this same run is not a repeat
+    if run == f"{L['slug']}:{L['started']}":
+        last = ""
     names = sorted(x.strip().lower() for x in re.findall(r"^### (.+)$", r, re.M))
     need(not last or "|".join(names) != last, "REFERENCES.md uses exactly the same set as the last redesign: change at least one (no repeating looks)", e)
     return e
@@ -603,7 +606,7 @@ def cmd_pass(slug, phase):
     if phase == "references":
         r = text(D / "REFERENCES.md")
         (ROOT / "content/design").mkdir(parents=True, exist_ok=True)
-        (ROOT / "content/design/last-benchmarks.txt").write_text("|".join(sorted(x.strip().lower() for x in re.findall(r"^### (.+)$", r, re.M))) + "\n")
+        (ROOT / "content/design/last-benchmarks.txt").write_text(f"{slug}:{L['started']}\t" + "|".join(sorted(x.strip().lower() for x in re.findall(r"^### (.+)$", r, re.M))) + "\n")
 
 
 def cmd_skill(slug, name, note):

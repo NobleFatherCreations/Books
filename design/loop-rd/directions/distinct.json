@@ -1,0 +1,29 @@
+{
+ "info": {
+  "a": {
+   "ground": "rgb(195, 203, 194)",
+   "display": "Gloock",
+   "reading": "IBM Plex Mono",
+   "shape": "a.skip > header.bar > main. > footer."
+  },
+  "b": {
+   "ground": "rgb(156, 151, 141)",
+   "display": "Instrument Serif",
+   "reading": "DM Mono",
+   "shape": "a.skip > a. > div.till > p.thread"
+  },
+  "c": {
+   "ground": "rgb(233, 236, 232)",
+   "display": "Bodoni Moda",
+   "reading": "Space Mono",
+   "shape": "a.skip > div.label > section.catalogue > section.drawer > p.thread > a."
+  }
+ },
+ "groundDifference": {
+  "ab": 18.9,
+  "ac": 12.7,
+  "bc": 30.8
+ },
+ "siblings": {},
+ "fails": []
+}

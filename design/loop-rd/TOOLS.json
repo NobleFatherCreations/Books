@@ -1,0 +1,17 @@
+{
+ "vendored:gsap": true,
+ "vendored:scrolltrigger": true,
+ "vendored:lenis": true,
+ "vendored:three": true,
+ "skill:impeccable": true,
+ "skill:frontend-design": true,
+ "skill:taste-skill": true,
+ "skill:emil-design-eng": true,
+ "skill:apple-design": true,
+ "skill:ui-ux-pro-max": true,
+ "skill:better-accessibility": true,
+ "skill:web-perf": true,
+ "skill:no-ai-slop": true,
+ "browser": true,
+ "image library": true
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Loop: A Free Book on How Apps and Algorithms Hold Your Attention</title>
+<!-- Direction A: the opened cabinet. A slot machine with its back off: one reel that pays nothing. -->
+<style>
+@font-face{font-family:"Gloock";src:url(../fonts/gloock.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(../fonts/sourceserif4.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(../fonts/sourceserif4-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(../fonts/plexmono.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(../fonts/plexmono-medium.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{
+  --steel:#C3CBC2; --panel:#E6EAE3; --face:#F8F8F4; --ink:#14191A; --soft:#4A5450; --rule:#9AA59F;
+  --leave:#B3261E; --onleave:#fff; --screw:#8D978F;
+  --display:"Gloock",Georgia,serif; --read:"Source Serif 4",Georgia,serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --s1:clamp(.875rem,.84rem + .18vw,1rem);
+  --s2:clamp(1.125rem,1.08rem + .2vw,1.25rem);
+  --s3:clamp(1.4rem,1.2rem + 1vw,2rem);
+  --s5:clamp(2.6rem,1.7rem + 4.6vw,5.4rem);
+  --reel:clamp(1.25rem,1.05rem + 1vw,1.9rem);
+}
+@media (prefers-color-scheme:dark){:root{--steel:#1A201E;--panel:#262D2A;--face:#111513;--ink:#E8ECE6;--soft:#A9B3AD;--rule:#4B5651;--screw:#55605A;--leave:#E0453B;--onleave:#120606}}
+*{box-sizing:border-box}
+html{background:var(--steel);color:var(--ink)}
+body{margin:0;font:400 var(--s2)/1.6 var(--read);background:var(--steel);-webkit-text-size-adjust:100%}
+a{color:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:var(--face);padding:8px 12px}
+header.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:10px 16px;background:var(--steel);border-bottom:1px solid var(--rule)}
+.mark{font:400 1.35rem/1 var(--display);text-decoration:none;margin-right:auto}
+.bar nav a{font:500 var(--s1)/1 var(--mono);text-decoration:none;padding:14px 4px;display:inline-block}
+[data-exit]{font:500 var(--s1)/1 var(--mono);background:var(--leave);color:var(--onleave);text-decoration:none;border-radius:4px;padding:15px 14px;min-height:44px;display:inline-flex;align-items:center}
+[data-exit]:active{filter:brightness(.88)}
+main{padding:18px 14px 40px;max-width:1180px;margin:0 auto}
+.cabinet{position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:26px 20px 24px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 1px 0 rgba(0,0,0,.08)}
+.cabinet::before,.cabinet::after{content:"";position:absolute;top:10px;width:9px;height:9px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,var(--face),var(--screw) 70%)}
+.cabinet::before{left:10px}.cabinet::after{right:10px}
+h1{font:400 var(--s5)/1.02 var(--display);letter-spacing:-.02em;margin:0 0 18px;max-width:12ch}
+.window{position:relative;height:calc(var(--reel) * 1.6 * 3 + 12px);overflow:hidden;border-radius:12px;background:var(--face);
+  border:6px solid var(--ink);box-shadow:inset 0 14px 14px -10px rgba(0,0,0,.35),inset 0 -14px 14px -10px rgba(0,0,0,.35),0 0 0 3px var(--rule);touch-action:none;cursor:grab;user-select:none}
+.window::before,.window::after{content:"";position:absolute;left:0;right:0;height:34%;pointer-events:none;z-index:2}
+.window::before{top:0;background:linear-gradient(var(--face),transparent)}
+.window::after{bottom:0;background:linear-gradient(transparent,var(--face))}
+.strip{list-style:none;margin:0;padding:0;position:absolute;left:0;right:0;top:0;will-change:transform}
+.strip li{height:calc(var(--reel) * 1.6);display:flex;align-items:center;padding:0 16px;font:400 var(--reel)/1.2 var(--read);white-space:nowrap}
+.under{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 0}
+.under small{font:400 var(--s1)/1.45 var(--mono);color:var(--soft)}
+button.next{white-space:nowrap;font:500 var(--s1)/1 var(--mono);min-height:44px;padding:0 16px;border-radius:4px;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+button.next:active{background:var(--ink);color:var(--face)}
+.stance{margin:22px 0 0;padding:14px 16px;border:1px solid var(--rule);border-radius:6px;font:400 var(--s1)/1.55 var(--mono);background:var(--face)}
+.ways{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
+.ways a{font:500 var(--s2)/1.2 var(--read);text-decoration:none;border-bottom:2px solid var(--ink);padding:10px 0}
+.table{margin:22px 0 0;background:var(--face);border:1px solid var(--rule);border-radius:10px;padding:18px 18px 6px}
+.table h2{font:400 var(--s3)/1.1 var(--display);margin:0 0 4px}
+.table p.lede{font:400 var(--s1)/1.5 var(--mono);color:var(--soft);margin:0 0 12px}
+.row{display:grid;grid-template-columns:3.2rem 1fr;gap:10px;border-top:1px solid var(--rule);padding:12px 0}
+.row b{font:500 var(--s1)/1.4 var(--mono)}
+.row a{text-decoration:none;font:400 var(--s2)/1.35 var(--read)}
+.row span{display:block;font:italic 400 var(--s1)/1.45 var(--read);color:var(--soft)}
+footer{padding:26px 16px 40px;font:400 var(--s1)/1.6 var(--mono);color:var(--soft);max-width:1180px;margin:0 auto}
+@media (min-width:900px){
+  main{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start;padding:28px 28px 60px}
+  .table{margin:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .window{height:auto;cursor:default;touch-action:auto}
+  .window::before,.window::after{display:none}
+  .strip{position:static;transform:none!important}
+  button.next{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<header class="bar">
+  <a class="mark" href="./">The Loop</a>
+  <nav><a href="#contents">Contents</a> <a href="#search">Search</a></nav>
+  <a data-exit href="about:blank" id="leave">Leave</a>
+</header>
+<main id="text">
+  <section class="cabinet" aria-labelledby="t">
+    <h1 id="t">The machine that learns you</h1>
+    <div class="window" data-signature tabindex="0" role="group" aria-label="The book's promise, one line at a time. Drag, use the arrow keys or the Next line button.">
+      <ul class="strip" id="strip">
+        <li>How feeds, apps and</li>
+        <li>ad systems are built</li>
+        <li>to hold your attention,</li>
+        <li>what that does to you,</li>
+        <li>and what you can change.</li>
+        <li>Explained by how</li>
+        <li>the machine works,</li>
+        <li>not by how scary it is.</li>
+      </ul>
+    </div>
+    <div class="under">
+      <small>This reel turns only when you turn it.</small>
+      <button class="next" type="button" id="next">Next line</button>
+    </div>
+    <p class="stance">This book uses none of the tools it describes: no streaks, no progress bar, no badges, no saved place, nothing stored on your device.</p>
+    <div class="ways"><a href="#start">Start here</a><a href="#now">If it’s happening right now</a></div>
+  </section>
+  <section class="table" id="contents" aria-labelledby="c">
+    <h2 id="c">Contents</h2>
+    <p class="lede">Eleven parts, then the back of the book. Every chapter stands alone, with its sources.</p>
+    <div class="row"><b>I</b><div><a href="#">The machine that has no motive</a><span>You are reading this on it</span></div></div>
+    <div class="row"><b>II</b><div><a href="chapter.html">The mechanics</a><span>Variable reward</span></div></div>
+    <div class="row"><b>III</b><div><a href="#">The economy</a><span>You are not the customer</span></div></div>
+    <div class="row"><b>IV</b><div><a href="#">The machine in other rooms</a><span>Algorithmic management</span></div></div>
+  </section>
+</main>
+<footer data-thread>Part of the <a href="/">Noble Father Creations</a> library. Read alongside <a href="/playbook">The Pattern Decoder</a>.</footer>
+<script>
+(function(){
+  var leave=document.getElementById('leave'),esc=0;
+  function go(e){if(e)e.preventDefault();document.body.innerHTML='';location.replace('about:blank')}
+  leave.addEventListener('click',go);
+  addEventListener('keydown',function(e){if(e.key==='Escape'){if(++esc>1)go();setTimeout(function(){esc=0},800)}});
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var win=document.querySelector('[data-signature]'),strip=document.getElementById('strip'),items=strip.children;
+  var lh=items[0].getBoundingClientRect().height,max=(items.length-1)*lh,y=0,start=null,y0=0;
+  var off=function(){return (win.clientHeight-lh)/2};
+  function set(v,t){y=Math.max(0,Math.min(max,v));strip.style.transition=t?'transform 120ms cubic-bezier(.23,1,.32,1)':'none';strip.style.transform='translateY('+(off()-y)+'px)'}
+  set(0);
+  win.addEventListener('pointerdown',function(e){start=e.clientY;y0=y;win.setPointerCapture(e.pointerId)});
+  win.addEventListener('pointermove',function(e){if(start!==null)set(y0+(start-e.clientY),false)});
+  function end(){if(start===null)return;start=null;set(Math.round(y/lh)*lh,true)}
+  win.addEventListener('pointerup',end);win.addEventListener('pointercancel',end);
+  function step(d){set((Math.round(y/lh)+d)*lh,true)}
+  document.getElementById('next').addEventListener('click',function(){step(y>=max?-items.length:1)});
+  win.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){step(1);e.preventDefault()}if(e.key==='ArrowUp'){step(-1);e.preventDefault()}});
+})();
+</script>
+</body>
+</html>
