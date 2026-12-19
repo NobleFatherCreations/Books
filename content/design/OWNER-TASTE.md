@@ -119,3 +119,4 @@ catalogue or any link or screenshot the owner sends, and never repeat the same s
   `content/design/rejected/2026-12-18-loop-directions.jpg`. Do not offer this look or a repaint of it again.
 
 ## Decisions log (written by `scripts/redesign/rd.py owner`; one line per owner answer at a gate)
+- 2026-12-19 loop [pick] **none**: "I don't see how any of the design skills were used to come up with that look" (rejected sheet: content/design/rejected/2026-12-19-loop-1.png)

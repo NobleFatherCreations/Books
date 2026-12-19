@@ -17,6 +17,8 @@ in the session's own record of the owner's messages. Nobody else's pick counts. 
   rd.py build  <slug>                             staging build (refused before the owner approved the hero)
   rd.py gates  <slug> <url> [click]               design-gates.mjs (and film-gate.sh for scroll films) on the current build
   rd.py deploy-ok <slug>                          exits 0 only if the owner approved this exact build
+  rd.py sheethash <slug>                          hash of the directions sheet, for directions/GENERIC-REVIEW.md
+  rd.py lint   <file.html> ...                    the craft-floor lint on any page
   rd.py report <slug> / close <slug>
 
 Phases: order, before, strategy, references, ideas, directions, PICK, spec, hero, HEROPICK, build, verify, critic,
@@ -183,6 +185,7 @@ def check_ideas(L, D):
         need(s in logged, f"skill '{s}' has not been run and logged (Skill tool, then `rd.py skill {L['slug']} {s} \"...\"`)", e)
         n = len(re.findall(r"^- IDEA:", text(D / "ideas" / f"{s}.md"), re.M))
         need(n >= 5, f"ideas/{s}.md: at least 5 lines starting '- IDEA:' that came out of that skill for THIS site (has {n})", e)
+        e += loaded_bad(s, text(D / "ideas" / f"{s}.md"))
     c = text(D / "ideas" / "CONCEPTS.md")
     n = min(len(re.findall(r"^%s:" % k, c, re.M | re.I)) for k in ("seed", "signature", "structure"))
     need(n >= 12, f"ideas/CONCEPTS.md: 12 concept seeds, each with 'seed:', 'signature:' and 'structure:' lines (has {n})", e)
@@ -215,6 +218,221 @@ def check_directions(L, D):
             e.append("directions are not distinct enough: " + f)
     need((dd / "directions-sheet.png").exists(), "directions/directions-sheet.png: the side-by-side picture the owner sees (rd.py verify <slug> --directions)", e)
     e += manifest_bad(L, "directions", [dd / "directions-sheet.png"])
+    if not e:
+        e += directions_craft(L, D)
+    return e
+
+
+# ---------- 19 Dec 2026: rules added after the owner rejected three Loop directions on sight
+# ("I don't see how any of the design skills were used to come up with that look"). Running a skill is not using it.
+
+SKILLS_HOME = HERE / ".claude" / "skills"
+PLAYBOOKS = {"impeccable": ["reference/new-work.md", "reference/craft-floor.md"]}   # must be read, not only the SKILL.md
+
+
+def loaded_bad(skill, body):
+    """ideas/<skill>.md names the skill files it actually read ('loaded: reference/new-work.md') and quotes what the
+    skill returned ('returned: ...'). Paths must exist under the skill's folder."""
+    e = []
+    paths = [x.strip() for x in re.findall(r"^loaded:\s*(.+)$", body, re.M | re.I)]
+    need(paths, f"ideas/{skill}.md: 'loaded: <file>' lines naming the skill's own files you read (start with SKILL.md)", e)
+    for x in paths:
+        need((SKILLS_HOME / skill / x).exists(), f"ideas/{skill}.md: loaded '{x}' does not exist in .claude/skills/{skill}/", e)
+    for x in PLAYBOOKS.get(skill, []):
+        need(x in paths, f"ideas/{skill}.md: the playbook '{x}' must be read and named on a 'loaded:' line", e)
+    need(len(re.findall(r"^returned:", body, re.M | re.I)) >= 3,
+         f"ideas/{skill}.md: at least 3 'returned:' lines saying what the skill actually gave back (off-brief parts included)", e)
+    return e
+
+
+def sections(body):
+    """'## a' / '## b' / '## c' blocks of a directions file"""
+    out = {}
+    for m in re.finditer(r"^## ([abc])\b.*?\n(.*?)(?=^## [abc]\b|\Z)", body, re.M | re.S):
+        out[m[1]] = m[2]
+    return out
+
+
+def craft_lint(html):
+    """The impeccable craft floor's refuse list, the parts a script can see (reference/craft-floor.md). Every one of these
+    was on the three Loop directions the owner rejected on 19 Dec 2026."""
+    css = " ".join(re.findall(r"<style[^>]*>(.*?)</style>", html, re.S))
+    rules = re.findall(r"([^{}]+)\{([^{}]*)\}", css)
+    bad = []
+    boxed = [sel.strip() for sel, body in rules if re.search(r"(^|;)\s*border\s*:\s*[\d.]+px", body) and "border-radius" in body]
+    if len(boxed) >= 5:
+        bad.append(f"bordered-box kit: {len(boxed)} rules draw a bordered rounded box ({', '.join(boxed[:5])}...); cards and outlined boxes are the lazy container")
+    mono = [sel.strip() for sel, body in rules if re.search(r"var\(--mono\)|monospace|\bMono\b", body) and not re.search(r"\b(code|pre|kbd|samp|data|num|figure|table|td)\b|@font-face|:root", sel)]
+    if len(mono) >= 5:
+        bad.append(f"monospace as a costume: {len(mono)} non-data rules set mono ({', '.join(mono[:5])}...); mono is for code, data or measurement")
+    if re.search(r"box-shadow\s*:(?:[^;{}]*,)?\s*(?:inset\s+)?-?[\d.]+(?:px)?\s+-?(?:[2-9]|\d{2,})(?:\.\d+)?px\s+0(?:px)?\s+(?!-?[\d.]+px)", css):
+        bad.append("hard offset shadow (zero blur): a costume, not a depth system")
+    if re.search(r"text-transform\s*:\s*uppercase", css) and re.search(r"letter-spacing\s*:\s*0?\.\d+em", css):
+        bad.append("tracked uppercase label (eyebrow): banned by the craft floor")
+    if re.search(r"(-webkit-)?background-clip\s*:\s*text", css):
+        bad.append("gradient text")
+    if re.search(r"border-(left|right)\s*:\s*([2-9]|\d\d)px", css):
+        bad.append("coloured side border above 1px on a block")
+    return bad
+
+
+def run_node(args):
+    r = subprocess.run(["node", *args], cwd=HERE, capture_output=True, text=True)
+    return r.returncode, r.stdout + r.stderr
+
+
+def _rgb(hexs):
+    h = hexs.lstrip("#"); return [int(h[i:i + 2], 16) for i in (0, 2, 4)]
+
+
+def _lab(c):
+    v = [x / 255 for x in c]; v = [((x + 0.055) / 1.055) ** 2.4 if x > 0.04045 else x / 12.92 for x in v]
+    x = (v[0] * .4124 + v[1] * .3576 + v[2] * .1805) / .95047; y = v[0] * .2126 + v[1] * .7152 + v[2] * .0722
+    z = (v[0] * .0193 + v[1] * .1192 + v[2] * .9505) / 1.08883
+    f = lambda t: t ** (1 / 3) if t > 0.008856 else 7.787 * t + 16 / 116
+    return (116 * f(y) - 16, 500 * (f(x) - f(y)), 200 * (f(y) - f(z)))
+
+
+def page_grounds(css):
+    """the page's background colours: html, body and :root backgrounds, with var() resolved from the CSS"""
+    vars_ = {}
+    for n, v in re.findall(r"(--[\w-]+)\s*:\s*(#[0-9a-fA-F]{6})\b", css):
+        vars_.setdefault(n, []).append(v)                  # every theme's value (light and dark)
+    out = set()
+    for sel, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
+        if re.search(r"(^|[\s,])(html|body|:root)\b", sel):
+            for v in re.findall(r"background(?:-color)?\s*:\s*([^;}]+)", body):
+                out |= {c.upper() for c in re.findall(r"#[0-9a-fA-F]{6}\b", v)}
+                for name in re.findall(r"var\((--[\w-]+)\)", v):
+                    out |= {c.upper() for c in vars_.get(name, [])}
+    return out
+
+
+def negatives_bad(slug, html):
+    """content/design/HARD-NEGATIVES.md: rejected faces, grounds, colours and css patterns, by site or for all."""
+    neg = text(ROOT / "content/design/HARD-NEGATIVES.md") or text(HERE / "content/design/HARD-NEGATIVES.md")
+    scope_as = os.environ.get("RD_NEG_SCOPE") if TESTING else None      # self-test only: check a test run as a real site
+    css = " ".join(re.findall(r"<style[^>]*>(.*?)</style>", html, re.S))
+    fams = {norm(x) for x in re.findall(r"font-family\s*:\s*[\"']?([^;\"',}]+)", css)}
+    cols = {c.upper() for c in re.findall(r"#[0-9a-fA-F]{6}\b", css)}
+    grounds = page_grounds(css)
+    dist = lambda a, b: sum((x - y) ** 2 for x, y in zip(_lab(_rgb(a)), _lab(_rgb(b)))) ** .5
+    bad = []
+    for kind, val, scope, why in re.findall(r"^- (font|ground|colour|css):\s*(.+?)\s*\|\s*([\w-]+)\s*\|\s*(.+)$", neg, re.M):
+        if scope not in ("all", slug, scope_as):
+            continue
+        if kind == "font" and any(f == norm(val) or f.startswith(norm(val)) for f in fams):
+            bad.append(f"hard negative: the face '{val}' ({why})")
+        elif kind in ("ground", "colour"):
+            for c in (grounds if kind == "ground" else cols):
+                if dist(c, val) < (3 if kind == "ground" else 5):
+                    bad.append(f"hard negative: {kind} {c} is {dist(c, val):.1f} from {val} ({why})"); break
+        elif kind == "css" and re.search(val, css, re.I | re.S):
+            bad.append(f"hard negative: {why}")
+    return bad
+
+
+def floor_shots(D):
+    """phone screenshots of the benchmarks named in REFERENCES.md (references/benchmarks/<n>-<slug>/phone.jpg)"""
+    out = []
+    for p in re.findall(r"references/benchmarks/[\w.-]+", text(D / "REFERENCES.md")):
+        f = HERE / p / "phone.jpg" if (HERE / p / "phone.jpg").exists() else None
+        if f and f not in out:
+            out.append(f)
+    return out[:4]
+
+
+def directions_craft(L, D):
+    """Everything a direction set must prove before the owner sees it."""
+    e = []
+    dd = D / "directions"
+    pages = {k: [dd / k / "index.html", dd / k / "chapter.html"] for k in "abc"}
+    html = {k: " ".join(text(f) for f in fs) for k, fs in pages.items()}
+    # 1. frontend-design's own two-pass plan, per direction, before code
+    plan = sections(text(dd / "PLAN.md"))
+    for k in "abc":
+        b = plan.get(k, "")
+        need(len(set(re.findall(r"#[0-9a-fA-F]{6}\b", b))) >= 4, f"directions/PLAN.md '## {k}': 4-6 named colours as hex (frontend-design plan pass)", e)
+        need(re.search(r"^type:", b, re.M) and "```" in b, f"directions/PLAN.md '## {k}': a 'type:' line and a text wireframe in a ``` block", e)
+        m = re.search(r"^craft:\s*(.+)$", b, re.M)
+        need(m and re.search(r"shader|glsl|webgl|svg filter|feturbulence|procedural|canvas|spring|physics", m[1], re.I),
+             f"directions/PLAN.md '## {k}': 'craft:' the custom shader, procedural SVG or canvas, or spring physics this direction is built on (owner's lock-down: not stock CSS effects)", e)
+        m = re.search(r"^review:\s*(.+)$", b, re.M)
+        need(m and len(m[1]) >= 60, f"directions/PLAN.md '## {k}': 'review:' what in the first plan was a generic default and what you changed (frontend-design second pass)", e)
+    # 2. every idea that reaches a picture is traced to the skill that gave it
+    ideas = {s: norm(" ".join(re.findall(r"^- IDEA:(.*)$", text(D / "ideas" / f"{s}.md"), re.M))) for s in IDEA_SKILLS}
+    tr = sections(text(dd / "TRACE.md"))
+    for k in "abc":
+        rows = re.findall(r"^- uses ([\w-]+):\s*\"([^\"]+)\"\s*->\s*(\S+)", tr.get(k, ""), re.M)
+        need(len(rows) >= 8, f"directions/TRACE.md '## {k}': at least 8 lines '- uses <skill>: \"<words from an IDEA line>\" -> <selector on the page>' (has {len(rows)})", e)
+        need({r[0] for r in rows} >= set(IDEA_SKILLS), f"directions/TRACE.md '## {k}': every idea skill used at least once; missing {sorted(set(IDEA_SKILLS) - {r[0] for r in rows})}", e)
+        for sk, q, sel in rows:
+            if sk not in ideas:
+                e.append(f"directions/TRACE.md '## {k}': '{sk}' is not an idea skill"); continue
+            need(len(q) >= 25 and norm(q) in ideas[sk], f"directions/TRACE.md '## {k}': \"{q[:50]}\" is not found in an IDEA line of ideas/{sk}.md (quote at least 25 characters word for word)", e)
+            tok = sel.strip("[].#")
+            need(tok and tok in html[k], f"directions/TRACE.md '## {k}': '{sel}' is not on the page {k}/index.html or chapter.html (the idea did not reach the picture)", e)
+    # 3. sizes come from the measured references, not from the eye
+    refs = [x.strip().lower() for x in re.findall(r"^### (.+)$", text(D / "REFERENCES.md"), re.M)]
+    tk = sections(text(dd / "TOKENS.md"))
+    for k in "abc":
+        b = tk.get(k, "")
+        for key in ("scale", "measure", "leading", "spacing"):
+            m = re.search(r"^%s:\s*(.+)$" % key, b, re.M | re.I)
+            need(m and any(r.split("(")[0].strip() in m[1].lower() for r in refs if r),
+                 f"directions/TOKENS.md '## {k}': '{key}:' with the number and the REFERENCES.md reference it was measured from", e)
+        m = re.search(r"^measure:\s*([\d.]+)\s*ch", b, re.M | re.I)
+        need(m and re.search(r"max-width\s*:\s*%sch" % re.escape(m[1]), html[k]), f"directions/TOKENS.md '## {k}': the measure (Nch) must be the reading column's max-width on the page", e)
+        m = re.search(r"^leading:\s*([\d.]+)", b, re.M | re.I)
+        need(m and re.search(r"/\s*%s\b|line-height\s*:\s*%s\b" % (re.escape(m[1]), re.escape(m[1])), html[k]), f"directions/TOKENS.md '## {k}': the leading must be the body line-height on the page", e)
+    # 4. the craft floor a script can see, the impeccable detector, and the four standards, on every page
+    waive = text(dd / "WAIVERS.md")
+    for k, fs in pages.items():
+        for f in fs:
+            for b in craft_lint(text(f)):
+                e.append(f"{k}/{f.name}: craft floor: {b}")
+    rc, out = run_node([str(SKILLS_HOME / "impeccable/scripts/detect.mjs"), "--no-config", "--no-advisory", "--json"] + [str(f) for fs in pages.values() for f in fs if f.exists()])
+    try:
+        for x in json.loads(out[out.index("["):]):
+            if not re.search(r"^- %s:.{20,}" % re.escape(x["antipattern"]), waive, re.M):
+                e.append(f"impeccable detector: {x['antipattern']} in {Path(x['file']).parent.name}/{Path(x['file']).name} (fix it, or waive it in directions/WAIVERS.md '- {x['antipattern']}: <reason>')")
+    except Exception:
+        e.append("impeccable detector did not run: " + out[-200:])
+    for k in "abc":
+        f = dd / k / "index.html"
+        if not f.exists():
+            continue
+        o = dd / "standards" / k
+        run_node([str(HERE / "scripts/redesign/standards.mjs"), "file://" + str(f.resolve()), str(o)])
+        try:
+            for x in json.loads((o / "standards.json").read_text())["results"]:
+                if x["result"] == "FAIL":
+                    e.append(f"{k}/index.html standard {x['std']}: {x['what']} -- {x['detail']}")
+        except Exception:
+            e.append(f"{k}/index.html: standards.mjs did not run")
+    for k in "abc":
+        for b in negatives_bad(L["slug"], html[k]):
+            e.append(f"direction {k}: {b}")
+        need(re.search(r"<canvas|getContext\(|<fe(Turbulence|DisplacementMap|Morphology)|requestAnimationFrame", html[k]),
+             f"direction {k}: no canvas, SVG filter or animation-frame physics on the page; a bordered box is not the subject's object", e)
+    # 4b. the Top 100 floor: the benchmarks' own pictures sit on the sheet, and the reviewer holds each direction to them
+    need(len(floor_shots(D)) >= 2, "REFERENCES.md: name at least 2 benchmark folders (references/benchmarks/<n>-<slug>) on 'seen:' lines; their phone shots are the floor row of the sheet", e)
+    # 5. not a repaint of a rejected set
+    info = json.loads(text(dd / "distinct.json") or "{}").get("info", {})
+    for rj in sorted((D / "rejected").glob("*/distinct.json")) if (D / "rejected").is_dir() else []:
+        old = json.loads(rj.read_text()).get("info", {})
+        for k, v in info.items():
+            for ok, ov in old.items():
+                need(v.get("display") != ov.get("display"), f"direction {k} uses the display face of rejected set {rj.parent.name} ({ov.get('display')}): do not repaint a rejected look", e)
+    # 6. a fresh pictures-only reviewer finds nothing generic in THESE pictures
+    g = text(dd / "GENERIC-REVIEW.md"); sheet = dd / "directions-sheet.png"
+    m = re.search(r"^sheet:\s*([0-9a-f]{16})", g, re.M)
+    need(m and sheet.exists() and m[1] == fhash(sheet), "directions/GENERIC-REVIEW.md: 'sheet: <hash>' of the current directions-sheet.png (`rd.py sheethash <slug>`); a review of older pictures does not count", e)
+    for k in "abc":
+        need(re.search(r"^floor %s:\s*(at|above) the floor\b.{20,}" % k, g, re.M | re.I),
+             f"directions/GENERIC-REVIEW.md: 'floor {k}: at the floor, <why>' or 'above the floor, <why>': the reviewer holds direction {k} against the benchmark row on the sheet; 'below the floor' stops the sheet", e)
+    need(re.search(r"^verdict:\s*no generic items", g, re.M | re.I) and not re.findall(r"^- ", g, re.M),
+         "directions/GENERIC-REVIEW.md: a FRESH agent, given only the pictures, lists every generic, templated or unfinished item; the sheet goes to the owner only when it lists none ('verdict: no generic items')", e)
     return e
 
 
@@ -269,6 +487,12 @@ def check_hero(L, D):
         m = re.search(re.escape(k) + r"\s*\n(.*?)(?=\n## |\Z)", a, re.S)
         need(m and len(m[1].strip()) >= 40, f"hero/AUDIT.md needs '{k}' (argue against your own work; 40+ characters)", e)
     need(len(re.findall(r"^round \d+:", a, re.M | re.I)) >= 3, "hero/AUDIT.md: at least 3 'round N:' lines, one per rework of the hero against the reference", e)
+    for b in craft_lint(text(h / "index.html")):
+        e.append("hero/index.html: craft floor: " + b)
+    tr = text(h / "TRACE.md")
+    rows = re.findall(r"^- uses ([\w-]+):\s*\"([^\"]+)\"\s*->\s*(\S+)", tr, re.M)
+    need(len(rows) >= 8 and all(r[2].strip("[].#") in text(h / "index.html") for r in rows),
+         "hero/TRACE.md: at least 8 '- uses <skill>: \"<IDEA words>\" -> <selector>' lines whose selectors are on the hero (the picked direction's trace, carried over)", e)
     return e
 
 
@@ -315,6 +539,11 @@ def check_verify(L, D):
     need(len(text(v / "AUDITS.md").strip()) > 80, f"verify/{sha}/AUDITS.md: findings of better-accessibility and web-perf on this build (and no-ai-slop for any words you wrote)", e)
     g = L.get("gates", {}).get(str(sha))
     need(g and g.get("ok"), f"the gates have not passed on this build: rd.py gates {L['slug']} <url of the staging build> [click]", e)
+    out = ROOT / L.get("out", "") if L.get("out") else None
+    if out and out.is_dir():
+        for f in sorted(out.rglob("*.html"))[:40]:
+            for b in craft_lint(text(f)):
+                e.append(f"{f.relative_to(out)}: craft floor: {b}")
     read = text(v / "READ.md")
     for s in M.get("sheets", []):
         mm = re.search(re.escape(s) + r"\s*[:|-]\s*(.{40,})", read)
@@ -670,6 +899,13 @@ def cmd_verify(slug, extra):
                 elif x["result"] != "PASS": print(f"note (standard {x['std']}, must pass by the build): {x['what']}")
         except Exception:
             fails.append("standards check did not run: " + (sr.stdout + sr.stderr)[-300:])
+        for b in craft_lint(text(h / "index.html")) + negatives_bad(slug, text(h / "index.html")):
+            fails.append(b)
+        gd = h / "gates"      # the owner's lock-down: the hero is checked by design-gates.mjs (and its pixel checks) before it is shown
+        gr = subprocess.run(["node", str(HERE / "scripts/design-gates.mjs"), "file://" + str((h / "index.html").resolve()), str(gd),
+                             "--profiles", "phone-light,phone-dark,phone-reduced", "--max", "4"], cwd=ROOT, capture_output=True, text=True)
+        if gr.returncode != 0:
+            fails.append("design-gates.mjs failed on the hero (read " + str(gd / "report.json") + "): " + (gr.stdout + gr.stderr)[-300:])
         ref = Image.open(h / "reference.jpg").convert("RGB"); mine = Image.open(h / "hero-phone.png").convert("RGB")
         H = 1200; ims = [im.resize((int(im.width * H / im.height), H)) for im in (ref, mine)]
         sheet = Image.new("RGB", (ims[0].width + ims[1].width + 60, H + 40), (128, 128, 128))
@@ -690,8 +926,18 @@ def cmd_verify(slug, extra):
     out.mkdir(parents=True, exist_ok=True)
     r = subprocess.run(["node", str(HERE / "scripts/redesign/rd-shoot.mjs"), json.dumps(cfg)], cwd=ROOT)
     if mode == "--directions" and (out / "sheet.jpg").exists():
-        from PIL import Image
-        Image.open(out / "sheet.jpg").save(out / "directions-sheet.png")
+        from PIL import Image, ImageDraw
+        sh = Image.open(out / "sheet.jpg").convert("RGB"); fl = floor_shots(D)
+        if fl:
+            cw = sh.width // 6; ims = []
+            for f in fl:
+                im = Image.open(f).convert("RGB"); ims.append(im.resize((cw - 20, int(im.height * (cw - 20) / im.width))).crop((0, 0, cw - 20, sh.height - 60)))
+            new = Image.new("RGB", (sh.width, sh.height * 2), (128, 128, 128)); new.paste(sh, (0, 0))
+            dr = ImageDraw.Draw(new); dr.text((12, sh.height + 8), "THE FLOOR: the measured benchmarks (references/benchmarks). Every direction must hold up beside these.", fill=(255, 255, 255))
+            for i, im in enumerate(ims):
+                new.paste(im, (10 + i * cw, sh.height + 40)); dr.text((10 + i * cw, sh.height + 26), fl[i].parent.name, fill=(255, 255, 255))
+            sh = new
+        sh.save(out / "directions-sheet.png")
         record_manifest(L, "directions", out, ("directions-sheet.png",))
     elif mode == "--before":
         record_manifest(L, "before", out, ("*.jpg",))
@@ -822,6 +1068,8 @@ def main(a):
     elif c == "gates": cmd_gates(a[1], a[2], a[3] if len(a) > 3 else None)
     elif c == "deploy-ok": cmd_deploy_ok(a[1])
     elif c == "sha": print(build_sha(load(a[1])))
+    elif c == "sheethash": print(fhash(run_dir(a[1]) / "directions" / "directions-sheet.png"))
+    elif c == "lint": [print(f"{f}: " + ("; ".join(craft_lint(text(Path(f)))) or "craft floor clean")) for f in a[1:]]
     elif c == "verify": cmd_verify(a[1], a[2:])
     elif c == "report": cmd_report(a[1])
     elif c == "close":

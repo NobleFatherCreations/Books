@@ -18,14 +18,6 @@
   "references": {
    "at": "2026-12-19 14:00",
    "sha": null
-  },
-  "ideas": {
-   "at": "2026-12-19 14:04",
-   "sha": null
-  },
-  "directions": {
-   "at": "2026-12-19 14:11",
-   "sha": null
   }
  },
  "skills": [
@@ -100,5 +92,6 @@
    "at": 1797689511.3311734,
    "stamp": "5450c2fc3417f58f"
   }
- }
+ },
+ "owner_file": "1baebd059425aab0"
 }

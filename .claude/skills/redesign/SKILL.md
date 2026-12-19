@@ -25,7 +25,7 @@ order > before > strategy > references > ideas > directions > [PICK] > spec > he
 
 Small choices are not questions: decide, `rd.py decide <slug> "<choice and how to reverse it>"`, carry on. If a skill or tool will not load, stop that phase and tell the owner in one sentence.
 
-Standing inputs, read before phase 2: `content/design/OWNER-TASTE.md` (the four permanent standards, the Gold Standard studios, every past pick and rejected look) and `docs/design-catalogue/INDEX-FOR-CLAUDE.md` (what to read at each phase).
+Standing inputs, read before phase 2: `content/design/HARD-NEGATIVES.md` (what may never come back), `content/design/OWNER-TASTE.md` (the four permanent standards, the Gold Standard studios, every past pick and rejected look) and `docs/design-catalogue/INDEX-FOR-CLAUDE.md` (what to read at each phase).
 
 ## 0. Order
 `rd.py start <slug> "<owner's message, word for word>"`, `rd.py tools <slug>`, `rd.py set <slug> kind=book|scroll-film|tool|hub|page out=design/<slug>-rd/site base=</path> pages=<first>,<long page>,<safety or densest page>,<list page> text=<snapshot>`.
@@ -43,17 +43,25 @@ Pick **3 to 4 benchmarks from `docs/design-catalogue/TOP-100-BENCHMARKS.md` acro
 The numbers in the Top 100 file are leads, not facts. Measure before you use one.
 
 ## 4. Ideas (wide, then narrow)
-1. Run each idea skill with the **Skill tool**, giving it STRATEGY and GENERIC: `impeccable` (shape), `frontend-design`, `taste-skill`, `emil-design-eng`, `apple-design`, `ui-ux-pro-max`. Write `ideas/<skill>.md` (five or more `- IDEA:` lines for this site), then `rd.py skill ...`. An off-brief result is recorded as off-brief.
+1. Run each idea skill with the **Skill tool**, giving it STRATEGY and GENERIC: `impeccable` (shape), `frontend-design`, `taste-skill`, `emil-design-eng`, `apple-design`, `ui-ux-pro-max`. **Running a skill is not using it.** Read the skill's own files, not only its summary: `impeccable` needs `reference/new-work.md` and `reference/craft-floor.md`. In `ideas/<skill>.md` write `loaded:` lines (the skill's files you read), three or more `returned:` lines (what it actually gave back, off-brief parts included) and five or more `- IDEA:` lines for this site, then `rd.py skill ...`.
 2. `ideas/CONCEPTS.md`: **twelve seeds**, at least one per lens: object from the subject's world · material · place · a medium outside the web · an era or craft · the reader's own action as the interface · the genre's convention reversed · the site's stance made visible · type alone · image or shader alone · structure alone · time, stillness or silence. Each: `seed:` one sentence, `signature:` the tactile interaction a visitor would describe to a friend, `structure:` how the page is built differently because of it, `verdict: kept` or `verdict: killed, why`.
 3. Kill every seed that could belong to another site with the title covered, or that is a colour and font choice with no change to structure.
 4. `TECHNIQUES.md`: one row per category `rd.py status` lists; technique, `USE` or `NOT`, and the catalogue section or benchmark it came from.
 
 ## 5. Directions (three hero screens, real words)
-Three survivors that differ in **structure, type pairing and signature interaction**. For each, in `directions/DIRECTIONS.md`: `concept:` `structure:` (with a small text wireframe) `type:` `material:` `signature:` `motion:` `stance:` `risk:` `benchmarks:`. Build each as `directions/<a|b|c>/index.html` (the first screen) and `chapter.html` (the first screen of an inner page), phone first, self-contained. `rd.py verify <slug> --directions` photographs them, rejects look-alikes and writes `directions/directions-sheet.png`. Open it. If one embarrasses you, replace it before sending.
+On 19 Dec 2026 three directions passed every check and the owner rejected them on sight: the skills' ideas never reached the pictures, sizes were picked by eye, and each "object" was a bordered box. Each step below now stops that, in this order, **before** any HTML:
+1. `directions/PLAN.md`, `## a` `## b` `## c` (frontend-design's two passes): 4-6 named hex colours, `type:`, a ``` wireframe, `craft:` (the custom shader, procedural SVG or canvas, or spring physics the direction is built on; never stock CSS effects), and `review:` (what in the first plan was a generic default and what changed).
+2. `directions/TOKENS.md`, per direction: `scale:` `measure:` (Nch) `leading:` `spacing:`, each with its number and the REFERENCES.md benchmark it was measured from. The page must use that measure and leading.
+3. `directions/TRACE.md`, per direction: eight or more `- uses <skill>: "<words from an IDEA line>" -> <selector>` lines, every idea skill at least once; the selector must be on the page. An idea that is not on the page is not used.
+4. Build `directions/<a|b|c>/index.html` and `chapter.html` (phone first, self-contained, real words, no face or colour in `content/design/HARD-NEGATIVES.md`). Make the subject's object, do not box it: each page carries a canvas, SVG filter or frame-driven physics.
+5. `DIRECTIONS.md`: `concept:` `structure:` `type:` `material:` `signature:` `motion:` `stance:` `risk:` `benchmarks:`.
+6. `rd.py verify <slug> --directions`: the sheet gets a second row, **the floor**: the phone screenshots of the measured benchmarks named on REFERENCES `seen:` lines. Open it.
+7. One **fresh** agent, given only the sheet, writes `directions/GENERIC-REVIEW.md`: `sheet: <rd.py sheethash>`, every generic, templated or unfinished item as `- ` lines, and `floor a|b|c: at the floor / above the floor / below the floor, <why>` against the benchmark row. Fix and repeat until it says `verdict: no generic items` with no `- ` lines and nothing below the floor.
+8. `rd.py pass <slug> directions` then also runs the impeccable detector, the craft-floor lint (`rd.py lint`), the hard negatives and `standards.mjs` on every page. Waive a detector finding only in `directions/WAIVERS.md` with a reason.
 
 ## 6. HUMAN GATE: pick
 Send `directions-sheet.png` (SendUserFile), one plain line per direction, any conflict, and "Reply A, B, C, a mix, or none." `rd.py wait <slug> pick`. **End your turn.**
-Next turn: `rd.py owner <slug> pick <a|b|c|mix|none> "<exact words>"`. **None** files the three as rejected looks and reopens phase 4; after three rejections ask the owner for one site or object they love and restart from phase 3.
+Next turn: `rd.py owner <slug> pick <a|b|c|mix|none> "<exact words>"`. **None** files the three as rejected looks and reopens phase 4; add their display and reading faces and grounds to `content/design/HARD-NEGATIVES.md` with the owner's words; after three rejections ask the owner for one site or object they love and restart from phase 3.
 
 ## 7. Spec (the arithmetic)
 `DESIGN.md`: token front matter (colours, type scale, spacing, radii, motion), then:
@@ -67,7 +75,7 @@ Next turn: `rd.py owner <slug> pick <a|b|c|mix|none> "<exact words>"`. **None** 
 **Banned mechanics** (each shipped a fault): images inside a scaled or `will-change` parent · `will-change` or filters on many small elements · canvases sized by percentage · re-layout on every resize · text positioned by script along the scroll · smooth-scroll on reading text · values that snap back under a damped follower · reduced motion as a stripped page · more than one WebGL canvas, or one that keeps drawing off-screen.
 
 ## 8. Hero (one screen, reworked against the reference)
-Build only `hero/index.html`. Put the measured benchmark's screenshot at `hero/reference.jpg`. `rd.py verify <slug> --hero` writes `hero/side-by-side.jpg` (reference left, ours right) and fails on outside requests, script errors or no text before scripts. **Open the picture every round.** In `hero/AUDIT.md` argue against your own work: `round N:` what was weaker than the reference and what changed (three rounds at least), then `## Reference fidelity`, `## Phone GPU and memory`, `## Contrast`, `## Trauma-safety`, `## What is still weak`.
+Build only `hero/index.html`, carrying the picked direction's trace into `hero/TRACE.md` (same format, selectors on the hero). The craft-floor lint and hard negatives run on it. Put the measured benchmark's screenshot at `hero/reference.jpg`. `rd.py verify <slug> --hero` writes `hero/side-by-side.jpg` (reference left, ours right) and fails on outside requests, script errors or no text before scripts. **Open the picture every round.** In `hero/AUDIT.md` argue against your own work: `round N:` what was weaker than the reference and what changed (three rounds at least), then `## Reference fidelity`, `## Phone GPU and memory`, `## Contrast`, `## Trauma-safety`, `## What is still weak`.
 
 ## 9. HUMAN GATE: heropick
 Send `hero/side-by-side.jpg` and the "still weak" list. `rd.py wait <slug> heropick`. **End your turn.** Then `rd.py owner <slug> heropick <approved|rejected> "<exact words>"`.

@@ -109,4 +109,35 @@ c, o = rd("pass", S2, "references");                  case("25 the same benchmar
 (ROOT / "content/design/last-benchmarks.txt").write_text(f"{S2}:2026-01-01\t{same}\n")
 c, o = rd("pass", S2, "references");                  case("26 re-checking the same run's own set is not a repeat", c == 0 and "PASSED" in o, o)
 
+# 27-33: the rules added after the owner rejected the 19 Dec Loop directions. The rejected pages themselves are fed in.
+import shutil
+S3 = "selftest-dirs"; D3 = ROOT / "design" / f"{S3}-rd"; REJ = HERE / "design/loop-rd/rejected/1"
+shutil.copytree(REJ, D3 / "directions", ignore=shutil.ignore_patterns("shots", "standards"))
+(D3 / "directions/shots").mkdir()
+for k in "abc": (D3 / f"directions/shots/{k}-phone-index.jpg").write_bytes(b"x")
+(D3 / "directions/directions-sheet.png").write_bytes((REJ / "directions-sheet.png").read_bytes() if (REJ / "directions-sheet.png").exists() else b"sheet")
+(D3 / "ideas").mkdir()
+for sk in ["impeccable", "frontend-design", "taste-skill", "emil-design-eng", "apple-design", "ui-ux-pro-max"]:
+    (D3 / f"ideas/{sk}.md").write_text((HERE / f"design/loop-rd/ideas/{sk}.md").read_text())
+(D3 / "REFERENCES.md").write_text((HERE / "design/loop-rd/REFERENCES.md").read_text())
+(D3 / "LEDGER.json").write_text(json.dumps({"slug": S3, "state": "open", "started": "2026-01-02", "skills": [], "decisions": [],
+    "passed": {p: {"at": "x", "sha": None} for p in ["order", "before", "strategy", "references", "ideas"]},
+    "manifest": {"directions": {"directions-sheet.png": h(D3 / "directions/directions-sheet.png")}}}))
+c, o = rd("pass", S3, "directions", env=dict(ENV, RD_NEG_SCOPE="loop"))
+case("27 the rejected 19 Dec directions are refused (no plan, no trace, no tokens, craft floor, hard negatives, no procedural art)",
+     c != 0 and all(k in o for k in ("PLAN.md", "TRACE.md", "TOKENS.md", "craft floor", "hard negative", "no canvas", "GENERIC-REVIEW")), o)
+c, o = rd("pass", S3, "directions", env=dict(ENV, RD_NEG_SCOPE="loop"))
+case("28 the 18 Dec faces are refused too (Instrument Serif in the rejected set B)", "Instrument Serif" in o and "hard negative" in o, o)
+(D3 / "directions/TRACE.md").write_text("## a\n" + "".join(f'- uses {sk}: "a line that no skill ever said for this site at all" -> .cabinet\n' for sk in ["impeccable", "frontend-design", "taste-skill", "emil-design-eng", "apple-design", "ui-ux-pro-max", "impeccable", "impeccable"]))
+c, o = rd("pass", S3, "directions");                 case("29 a trace quote that is not in the skill's IDEA lines is refused", "is not found in an IDEA line" in o, o)
+(D3 / "directions/GENERIC-REVIEW.md").write_text("sheet: 0000000000000000\nverdict: no generic items\n")
+c, o = rd("pass", S3, "directions");                 case("30 a generic review of other pictures is refused", "a review of older pictures does not count" in o, o)
+(D3 / "directions/GENERIC-REVIEW.md").write_text(f"sheet: {h(D3 / 'directions/directions-sheet.png')}\nverdict: no generic items\nfloor a: below the floor\n")
+c, o = rd("pass", S3, "directions");                 case("31 a review that does not hold each direction above or at the benchmark floor is refused", "the reviewer holds direction a against the benchmark row" in o, o)
+(D3 / "REFERENCES.md").write_text("### x\nseen: from memory\n")
+c, o = rd("pass", S3, "directions");                 case("32 fewer than 2 measured benchmark pictures for the floor row is refused", "floor row of the sheet" in o, o)
+L3 = json.loads((D3 / "LEDGER.json").read_text()); L3["passed"].pop("ideas"); (D3 / "LEDGER.json").write_text(json.dumps(L3))
+(D3 / "ideas/impeccable.md").write_text("- IDEA: one\n- IDEA: two\n- IDEA: three\n- IDEA: four\n- IDEA: five\n")
+c, o = rd("pass", S3, "ideas");                      case("33 an idea file that never read the skill's playbook (new-work.md, craft-floor.md) is refused", "reference/new-work.md" in o and "returned:" in o, o)
+
 print(f"\n{sum(results)} of {len(results)} passed"); sys.exit(0 if all(results) else 1)
