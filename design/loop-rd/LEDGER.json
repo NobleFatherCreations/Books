@@ -94,5 +94,11 @@
   "directions": {
    "directions-sheet.png": "5450c2fc3417f58f"
   }
+ },
+ "waits": {
+  "pick": {
+   "at": 1797689511.3311734,
+   "stamp": "5450c2fc3417f58f"
+  }
  }
 }
