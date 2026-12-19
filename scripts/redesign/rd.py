@@ -249,6 +249,8 @@ def check_spec(L, D):
              "## Budget": " (one lead idea, one signature move, one type system, one accent, at most three effects per screen)",
              "## Signature interaction": " (what the hand does, what answers, the reduced-motion form, the GPU cost)",
              "## First paint and exit": " (how text shows before any script or font; where the exit sits on a phone)"}[h], e)
+    for mk in ("data-exit", "data-signature", "data-thread"):
+        need(mk in d, f"DESIGN.md must name the element that carries [{mk}] (scripts/redesign/standards.mjs checks it on the build)", e)
     return e
 
 
@@ -533,7 +535,7 @@ def cmd_tools(slug):
     t = {}
     for lib, pat in (("gsap", "tools/vendor/gsap*/gsap.min.js"), ("scrolltrigger", "tools/vendor/gsap*/ScrollTrigger.min.js"),
                      ("lenis", "tools/vendor/lenis*/*.js"), ("three", "tools/vendor/three*/*.js")):
-        t["vendored:" + lib] = True if list(ROOT.glob(pat)) else f"not vendored (allowed; needs the owner's yes to download): {pat}"
+        t["vendored:" + lib] = True if list(ROOT.glob(pat)) else f"missing from tools/vendor (it was vendored on 19 Dec 2026; restore it from git): {pat}"
     for s in IDEA_SKILLS + ["better-accessibility", "web-perf", "no-ai-slop"]:
         t["skill:" + s] = (ROOT / ".claude/skills" / s / "SKILL.md").exists() or f"missing: .claude/skills/{s}"
     r = subprocess.run(["node", "scripts/redesign/rd-shoot.mjs", "--probe"], cwd=ROOT, capture_output=True, text=True)
@@ -658,6 +660,13 @@ def cmd_verify(slug, extra):
             if m["external"]: fails.append(f"{n}: asks another server for {m['external'][:3]}")
             if m["errors"]: fails.append(f"{n}: script error {m['errors'][0]}")
             if not m["text_chars_at_dom_ready"]: fails.append(f"{n}: no readable text before scripts ran (standard 2: instant reading)")
+        sr = subprocess.run(["node", str(HERE / "scripts/redesign/standards.mjs"), "file://" + str((h / "index.html").resolve()), str(h / "standards")], cwd=ROOT, capture_output=True, text=True)
+        try:
+            for x in json.loads((h / "standards" / "standards.json").read_text())["results"]:
+                if x["result"] == "FAIL" and x["std"] in (1, 2): fails.append(f"standard {x['std']}: {x['what']} -- {x['detail']}")
+                elif x["result"] != "PASS": print(f"note (standard {x['std']}, must pass by the build): {x['what']}")
+        except Exception:
+            fails.append("standards check did not run: " + (sr.stdout + sr.stderr)[-300:])
         ref = Image.open(h / "reference.jpg").convert("RGB"); mine = Image.open(h / "hero-phone.png").convert("RGB")
         H = 1200; ims = [im.resize((int(im.width * H / im.height), H)) for im in (ref, mine)]
         sheet = Image.new("RGB", (ims[0].width + ims[1].width + 60, H + 40), (128, 128, 128))
@@ -696,6 +705,7 @@ def cmd_gates(slug, url, click=None):
     runs = [["node", str(HERE / "scripts/design-gates.mjs"), url, str(out), "--profiles", "phone-light,phone-dark,phone-reduced,desktop-light"] + (["--click", click] if click else [])]
     if L.get("kind") == "scroll-film":
         runs.append(["sh", str(HERE / "scripts/film-gate.sh"), url] + ([click] if click else []))
+    runs.append(["node", str(HERE / "scripts/redesign/standards.mjs"), url, str(out / "standards")])   # the four permanent standards
     ok, log = True, []
     for cmd in runs:
         r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)

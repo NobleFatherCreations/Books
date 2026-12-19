@@ -2,10 +2,32 @@
 
 Supplied by the owner on 18 Dec 2026. Saved as given, with one fix (entries 48-50 had fallen outside the list).
 
-**Honesty note (added on saving).** The award labels, hex values and ratios below are the owner's notes and were
-not checked against the live sites. Treat every number as a lead, not a fact: before using one, open the site,
-measure it (`rd.py verify --ref`, or a screenshot and computed styles) and write the measured value in
-`REFERENCES.md`. If a site cannot be reached, say "not reachable, from memory" there.
+**Checked against the live sites on 19 Dec 2026** (`scripts/redesign/measure-benchmarks.mjs`; full table in
+`TOP-100-MEASURED.md`, screenshots in `references/benchmarks/`). 81 of the 100 sites opened from the cloud container (tried twice);
+19 did not: bot walls, rate limits or proxy refusals (3, 4, 5, 24, 38, 45, 46, 47, 49, 50, 51, 58, 71, 73, 74, 81, 93,
+94), and 60 has closed. The specific figures in the list, one by one:
+
+| # | the list says | measured | verdict |
+|---|---|---|---|
+| 1 | Pudding: sticky graphic in a 50/50 or 40/60 split | homepage is a card grid; the story checked (wiki-death) is a single 560 px column, Atlas Grotesk 21 px / 1.7, `#3F3F3F` on `#E9E9E9` | not seen on the pages checked; true of some stories, so pick a story that has it and measure that |
+| 2 | Ciechanowski: about 65ch column | 704 px column, IBM Plex Sans 19.2 px / 1.6 (about 70 characters a line), `#444444` on `#F8F8F8` (9.2:1), 93 canvases in one article | close; the real figure is nearer 70ch |
+| 6 | Stripe Press: `#F4F1EA` / `#181715` | page `#E8E7E0` with white panels, ink borders `rgba(33,29,24,0.52)`; one three.js (r185) canvas for the covers | colour not confirmed: use `#E8E7E0`; the 3D covers are confirmed |
+| 9 | Locomotive: weighted scroll | Lenis active, plus a three.js canvas | confirmed |
+| 19 | Studio Freight: Lenis inertia, dark luminance steps 2-4% | studiofreight.com is light (`#FEFDFC`) with Lenis and 966 `clamp()` font sizes; its successor darkroom.engineering is black with a 200 px display face at -10 px tracking | Lenis confirmed; the dark steps were not found on either page |
+| 27 | Linear: `#0B0C0E` to `#16181D`, borders `rgba(255,255,255,0.08)` | base `#08090A`, surfaces `#090A0B`, `#0F1011`, `#101112`, `#131415`, `#1A1A1B`; border `rgba(255,255,255,0.08)` | border confirmed; surfaces are darker than listed (each step about 1-2% luminance) |
+| 29 | Active Theory: GLSL light | the headless browser was sent to `/unsupported` (no WebGL there) | could not measure here; needs a real phone or desktop |
+| 30, 31, 32 | Resn, Lusion, Monopo: WebGL | a three.js or WebGL canvas found on each; Monopo also runs Lenis | confirmed |
+| 37 | Jam3 (jam3.com) | now redirects to monks.com (Media.Monks) | the studio name is out of date |
+| 51 | Aesop: `#F6F5E8`, `#EAE6D7`, `#252525` | 403 from the cloud container | not checked |
+| 58 | Calm: `#0E1726` to `#1B2B44` | 403 from the cloud container | not checked |
+| 60 | Read.cv | 402: the service closed | remove or replace |
+| 67 | Gentler Streak (gentler.app) | redirects to gentlerstories.com | address changed |
+| 70 | Dynamic Island (apple.com) | the same page as 61 | not a separate benchmark |
+| 78 | Practical Typography: 45-75 characters, 130-145% line spacing | its own line-length page: 71 characters, 1.45 | confirmed |
+| 99 | Evil Martians: OKLCH | 126 `oklch()` values in its CSS; background `oklch(0.136 0.065 343)` | confirmed |
+
+Everything else in the list is a description, not a number: the screenshots show it or they do not. Before using any
+figure, still measure the exact page you take it from and write the number in `REFERENCES.md`.
 
 **How to use this file**
 - Never copy a site's surface branding or layout.

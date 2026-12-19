@@ -1,0 +1,5014 @@
+{
+ "1": {
+  "n": 1,
+  "name": "The Pudding",
+  "url": "https://pudding.cool",
+  "at": "2026-12-19T13:42:29.891Z",
+  "status": 200,
+  "finalUrl": "https://pudding.cool/",
+  "title": "The Pudding",
+  "pageBg": "#B91C1C",
+  "pageBgLum": 0.1123,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#93C469": 0.12,
+   "#B91C1C": 0.12,
+   "#4045F3": 0.12
+  },
+  "read": {
+   "font": "Atlas Grotesk",
+   "size": 16,
+   "lineHeight": 1.4,
+   "charsPerLine": 47,
+   "widthPx": 394,
+   "color": "#6D6D6D",
+   "bg": "#FFFFFF",
+   "contrast": 5.17
+  },
+  "heading": null,
+  "fonts": [
+   "Atlas Grotesk",
+   "Atlas Typewriter",
+   "Gooper SemiCondensed"
+  ],
+  "borders": [
+   "#262626 1px x27",
+   "rgba(48,48,48,0.4) 1px x3",
+   "#D6D6D6 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 4,
+   "oklch": 0,
+   "customProps": 115
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": true
+ },
+ "2": {
+  "n": 2,
+  "name": "Bartosz Ciechanowski",
+  "url": "https://ciechanow.ski",
+  "at": "2026-12-19T13:42:29.891Z",
+  "status": 200,
+  "finalUrl": "https://ciechanow.ski/",
+  "title": "Bartosz Ciechanowski",
+  "pageBg": "#F8F8F8",
+  "pageBgLum": 0.9387,
+  "surfaces": {
+   "#F8F8F8": 1,
+   "#2052BB": 0.19,
+   "#000000": 0.37
+  },
+  "read": {
+   "font": "IBM Plex Sans",
+   "size": 19.2,
+   "lineHeight": 1.6,
+   "charsPerLine": 78,
+   "widthPx": 704,
+   "color": "#DDDDDD",
+   "bg": "#000000",
+   "contrast": 15.46
+  },
+  "heading": {
+   "font": "Inter",
+   "size": 38.4,
+   "weight": "600",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "IBM Plex Sans",
+   "Inter"
+  ],
+  "borders": [
+   "#FFFFFF 1px x12",
+   "#333333 1px x2",
+   "#DDDDDD 7px x2",
+   "#EF7F39 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 109,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 19.2
+  },
+  "reachable": true
+ },
+ "3": {
+  "n": 3,
+  "name": "The New York Times Interactive",
+  "url": "https://nytimes.com",
+  "at": "2026-12-19T13:48:03.684Z",
+  "status": 403,
+  "finalUrl": "https://www.nytimes.com/",
+  "title": "nytimes.com",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": null,
+  "heading": null,
+  "fonts": [],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "4": {
+  "n": 4,
+  "name": "Reuters Graphics",
+  "url": "https://reuters.com",
+  "at": "2026-12-19T13:48:13.941Z",
+  "status": 401,
+  "finalUrl": "https://www.reuters.com/",
+  "title": "reuters.com",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": null,
+  "heading": null,
+  "fonts": [],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "5": {
+  "n": 5,
+  "name": "The Washington Post Visual Stories",
+  "url": "https://washingtonpost.com",
+  "at": "2026-12-19T13:48:23.786Z",
+  "status": 502,
+  "finalUrl": "https://www.washingtonpost.com/",
+  "title": "",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": null,
+  "heading": null,
+  "fonts": [],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "6": {
+  "n": 6,
+  "name": "Stripe Press",
+  "url": "https://press.stripe.com",
+  "at": "2026-12-19T13:42:40.054Z",
+  "status": 200,
+  "finalUrl": "https://stripe.press/",
+  "title": "Stripe Press",
+  "pageBg": "#E8E7E0",
+  "pageBgLum": 0.7969,
+  "surfaces": {
+   "#E8E7E0": 1,
+   "#FFFFFF": 1
+  },
+  "read": null,
+  "heading": {
+   "font": "Suisse Mono",
+   "size": 11,
+   "weight": "400",
+   "tracking": "-0.22px"
+  },
+  "fonts": [
+   "Cardinal Fruit",
+   "Suisse Mono",
+   "Suisse",
+   "Ivar Headline"
+  ],
+  "borders": [
+   "rgba(33,29,24,0.52) 1px x11",
+   "rgba(0,0,0,0) 1px x3",
+   "#000000 2px x1",
+   "rgba(247,247,239,0.35) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": "185",
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 2,
+   "oklch": 0,
+   "customProps": 29
+  },
+  "phone": {
+   "bodySize": 15
+  },
+  "reachable": true
+ },
+ "7": {
+  "n": 7,
+  "name": "Nicky Case",
+  "url": "https://ncase.me",
+  "at": "2026-12-19T13:42:40.071Z",
+  "status": 200,
+  "finalUrl": "https://ncase.me/",
+  "title": "It's Nicky Case!",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 0.98
+  },
+  "read": {
+   "font": "Helvetica",
+   "size": 23,
+   "lineHeight": 1.4,
+   "charsPerLine": 74,
+   "widthPx": 800,
+   "color": "#333333",
+   "bg": "#FFFFFF",
+   "contrast": 12.64
+  },
+  "heading": {
+   "font": "Helvetica",
+   "size": 40,
+   "weight": "700",
+   "tracking": "3px"
+  },
+  "fonts": [],
+  "borders": [
+   "#EEEEEE 1px x13",
+   "#333333 5px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 23
+  },
+  "reachable": true
+ },
+ "8": {
+  "n": 8,
+  "name": "Distill",
+  "url": "https://distill.pub",
+  "at": "2026-12-19T13:42:40.261Z",
+  "status": 200,
+  "finalUrl": "https://distill.pub/",
+  "title": "Distill — Latest articles about machine learning",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#0F2E3D": 0.08,
+   "#FFFFFF": 0.86
+  },
+  "read": {
+   "font": "-apple-system",
+   "size": 16,
+   "lineHeight": 1.5,
+   "charsPerLine": 45,
+   "widthPx": 394,
+   "color": "rgba(0,0,0,0.8)",
+   "bg": "#FFFFFF",
+   "contrast": 21
+  },
+  "heading": {
+   "font": "-apple-system",
+   "size": 26,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [],
+  "borders": [
+   "#0F2E3D 1px x18",
+   "rgba(0,0,0,0.4) 1px x10",
+   "rgba(0,0,0,0.1) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": true
+ },
+ "9": {
+  "n": 9,
+  "name": "Locomotive",
+  "url": "https://locomotive.ca",
+  "at": "2026-12-19T13:54:50.381Z",
+  "status": 200,
+  "finalUrl": "https://locomotive.ca/en",
+  "title": "Locomotive | Montreal web agency",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 0.07,
+   "#000000": 0.5
+  },
+  "read": {
+   "font": "HelveticaNowDisplay",
+   "size": 26,
+   "lineHeight": 1.2,
+   "charsPerLine": 21,
+   "widthPx": 440,
+   "color": "#000000",
+   "bg": "#FFFFFF",
+   "contrast": 21
+  },
+  "heading": {
+   "font": "LocomotiveNew",
+   "size": 70,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "HelveticaNowDisplay",
+   "LocomotiveNew"
+  ],
+  "borders": [
+   "#000000 2px x12"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": true,
+   "three": "165",
+   "locomotive": false
+  },
+  "canvases": 2,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 302
+  },
+  "phone": {
+   "bodySize": 18
+  },
+  "reachable": true
+ },
+ "10": {
+  "n": 10,
+  "name": "Obys Agency",
+  "url": "https://obys.agency",
+  "at": "2026-12-19T13:54:50.381Z",
+  "status": 200,
+  "finalUrl": "https://obys.agency/",
+  "title": "Obys Agency",
+  "pageBg": "#000000",
+  "pageBgLum": 0,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#000000": 1
+  },
+  "read": {
+   "font": "Obys",
+   "size": 11,
+   "lineHeight": 1.2,
+   "charsPerLine": 19,
+   "widthPx": 218,
+   "color": "#000000",
+   "bg": "#FFFFFF",
+   "contrast": 21
+  },
+  "heading": null,
+  "fonts": [
+   "Obys",
+   "ObysSans4"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 6
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "11": {
+  "n": 11,
+  "name": "AREA 17",
+  "url": "https://area17.com",
+  "at": "2026-12-19T13:42:50.192Z",
+  "status": 200,
+  "finalUrl": "https://area17.com/",
+  "title": "AREA 17 — Brand, experience, and technology transformation",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#000000": 0.55
+  },
+  "read": null,
+  "heading": {
+   "font": "ui-sans-serif",
+   "size": 16,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "SuisseIntl"
+  ],
+  "borders": [
+   "#E6E6E6 1px x22",
+   "#000000 1px x3"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 493
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "12": {
+  "n": 12,
+  "name": "Pangram Pangram",
+  "url": "https://pangrampangram.com",
+  "at": "2026-12-19T13:42:58.785Z",
+  "status": 200,
+  "finalUrl": "https://pangrampangram.com/",
+  "title": "Pangram Pangram — Free to try, High-Quality Fonts for Designers – Pangram Pangra",
+  "pageBg": "#EDEDED",
+  "pageBgLum": 0.8469,
+  "surfaces": {
+   "#FAFAFA": 0.9
+  },
+  "read": null,
+  "heading": {
+   "font": "Neue Montreal",
+   "size": 14,
+   "weight": "600",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Neue Montreal",
+   "altera-carve-semibold",
+   "stylo-black"
+  ],
+  "borders": [
+   "#000000 1px x21",
+   "#FFFFFF 1px x5",
+   "#FF2F00 1px x1",
+   "#767676 2px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 399
+  },
+  "phone": {
+   "bodySize": 14.4
+  },
+  "reachable": true
+ },
+ "13": {
+  "n": 13,
+  "name": "Pentagram",
+  "url": "https://pentagram.com",
+  "at": "2026-12-19T13:43:01.303Z",
+  "status": 200,
+  "finalUrl": "https://www.pentagram.com/",
+  "title": "Pentagram — The world’s largest independent design consultancy",
+  "pageBg": "#E3E4E5",
+  "pageBgLum": 0.7747,
+  "surfaces": {
+   "#000000": 1,
+   "rgba(227,228,229,0.65)": 1,
+   "#FFFFFF": 0.93,
+   "#E3E4E5": 0.69,
+   "rgba(255,255,255,0.7)": 1,
+   "#222222": 0.14,
+   "#1A1A1A": 0.94
+  },
+  "read": {
+   "font": "Plain",
+   "size": 16,
+   "lineHeight": 1.25,
+   "charsPerLine": 68,
+   "widthPx": 752,
+   "color": "#FFFFFF",
+   "bg": "rgba(40,40,40,0.75)",
+   "contrast": 14.75
+  },
+  "heading": {
+   "font": "Plain",
+   "size": 19,
+   "weight": "500",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Plain"
+  ],
+  "borders": [
+   "#FFFFFF 1px x6",
+   "rgba(255,255,255,0.15) 1px x5"
+  ],
+  "libs": {
+   "gsap": "3.12.7",
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 558
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": true
+ },
+ "14": {
+  "n": 14,
+  "name": "Instrument",
+  "url": "https://instrument.com",
+  "at": "2026-12-19T13:43:03.435Z",
+  "status": 200,
+  "finalUrl": "https://www.instrument.com/",
+  "title": "Instrument | A technology-led brand, product, & marketing agency | Instrument",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#070708": 0.05
+  },
+  "read": {
+   "font": "Instrument-Serif",
+   "size": 64,
+   "lineHeight": 1.13,
+   "charsPerLine": 12,
+   "widthPx": 1039,
+   "color": "#070708",
+   "bg": "#FFFFFF",
+   "contrast": 20.15
+  },
+  "heading": null,
+  "fonts": [
+   "Instrument-Sans",
+   "Instrument-Serif-Italic",
+   "Instrument-Serif"
+  ],
+  "borders": [
+   "rgba(0,0,0,0) 2px x21",
+   "rgba(7,7,8,0.12) 1px x6",
+   "rgba(255,255,255,0.12) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 546
+  },
+  "phone": {
+   "bodySize": 13
+  },
+  "reachable": true
+ },
+ "15": {
+  "n": 15,
+  "name": "Work & Co",
+  "url": "https://work.co",
+  "at": "2026-12-19T13:43:03.723Z",
+  "status": 200,
+  "finalUrl": "https://work.co/",
+  "title": "Work & Co | Digital Product Agency",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#F2F2F2": 0.1
+  },
+  "read": {
+   "font": "adobe-garamond-pro",
+   "size": 20,
+   "lineHeight": 1.5,
+   "charsPerLine": 77,
+   "widthPx": 700,
+   "color": "#000000",
+   "bg": "#FFFFFF",
+   "contrast": 21
+  },
+  "heading": {
+   "font": "HelveticaNowDisplay",
+   "size": 56,
+   "weight": "500",
+   "tracking": "-1.12px"
+  },
+  "fonts": [
+   "adobe-garamond-pro",
+   "HelveticaNowDisplay"
+  ],
+  "borders": [
+   "#EDEDED 1px x6",
+   "#DDDDDD 1px x4",
+   "#A600FF 1px x4",
+   "rgba(0,0,0,0.3) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 35
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "16": {
+  "n": 16,
+  "name": "Build in Amsterdam",
+  "url": "https://buildinamsterdam.com",
+  "at": "2026-12-19T13:43:11.527Z",
+  "status": 200,
+  "finalUrl": "https://www.buildinamsterdam.com/",
+  "title": "Build in Amsterdam",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#000000": 0.75
+  },
+  "read": {
+   "font": "NHaasGroteskDSPro",
+   "size": 20,
+   "lineHeight": 1.3,
+   "charsPerLine": 47,
+   "widthPx": 474,
+   "color": "rgba(0,0,0,0.85)",
+   "bg": "#FFFFFF",
+   "contrast": 21
+  },
+  "heading": {
+   "font": "NHaasGroteskDSPro",
+   "size": 86.4,
+   "weight": "400",
+   "tracking": "-3.456px"
+  },
+  "fonts": [
+   "RecklessNeue-Book",
+   "RecklessNeue-Regular",
+   "NHaasGroteskTXPro",
+   "NHaasGroteskDSPro"
+  ],
+  "borders": [
+   "rgba(255,255,255,0.08) 1px x5",
+   "#FFFFFF 1px x4",
+   "rgba(0,0,0,0) 1px x3",
+   "#000000 1px x2"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 83
+  },
+  "phone": {
+   "bodySize": 16.64
+  },
+  "reachable": true
+ },
+ "17": {
+  "n": 17,
+  "name": "Anton & Irene",
+  "url": "https://antonandirene.com",
+  "at": "2026-12-19T13:43:14.358Z",
+  "status": 200,
+  "finalUrl": "https://antonandirene.com/",
+  "title": "Anton & Irene",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#EEF1F4": 1
+  },
+  "read": null,
+  "heading": {
+   "font": "Plain Regular",
+   "size": 56,
+   "weight": "400",
+   "tracking": "-2.24px"
+  },
+  "fonts": [
+   "Plain Regular",
+   "Degular"
+  ],
+  "borders": [
+   "#FFFFFF 1px x42",
+   "rgba(29,29,30,0.25) 1px x15",
+   "#1D1D1E 1px x10",
+   "#828A92 1px x3"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 4
+  },
+  "phone": {
+   "bodySize": 14.625
+  },
+  "reachable": true
+ },
+ "18": {
+  "n": 18,
+  "name": "Collins",
+  "url": "https://wearecollins.com",
+  "at": "2026-12-19T13:43:14.860Z",
+  "status": 200,
+  "finalUrl": "https://wearecollins.com/",
+  "title": "COLLINS",
+  "pageBg": "#F8F8F7",
+  "pageBgLum": 0.9381,
+  "surfaces": {
+   "#F8F8F7": 1,
+   "#CCCCCC": 0.09
+  },
+  "read": null,
+  "heading": {
+   "font": "COLLINS Portrait Text Web",
+   "size": 72,
+   "weight": "400",
+   "tracking": "-1.44px"
+  },
+  "fonts": [
+   "COLLINS Graphik Web",
+   "COLLINS Portrait Text Web"
+  ],
+  "borders": [
+   "rgba(0,0,0,0) 1px x7",
+   "#514C49 1px x2"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 402
+  },
+  "phone": {
+   "bodySize": 12
+  },
+  "reachable": true
+ },
+ "19": {
+  "n": 19,
+  "name": "Studio Freight / Darkroom",
+  "url": "https://studiofreight.com",
+  "at": "2026-12-19T13:43:15.040Z",
+  "status": 200,
+  "finalUrl": "https://studiofreight.com/",
+  "title": "Studio Freight",
+  "pageBg": "#FEFDFC",
+  "pageBgLum": 0.9835,
+  "surfaces": {
+   "#FEFDFC": 1
+  },
+  "read": null,
+  "heading": {
+   "font": "jjannon-regular",
+   "size": 42,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "publico-text-mono-roman",
+   "jjannon-regular",
+   "publico-text-mono-semibold"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": true,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 966,
+   "oklch": 0,
+   "customProps": 199
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "20": {
+  "n": 20,
+  "name": "Basement Studio",
+  "url": "https://basement.studio",
+  "at": "2026-12-19T13:43:25.470Z",
+  "status": 200,
+  "finalUrl": "https://basement.studio/",
+  "title": "basement.studio | We make cool shit that performs.",
+  "pageBg": "#000000",
+  "pageBgLum": 0,
+  "surfaces": {
+   "rgba(0,0,0,0.9)": 1
+  },
+  "read": {
+   "font": "Geist",
+   "size": 20,
+   "lineHeight": 1,
+   "charsPerLine": 59,
+   "widthPx": 774,
+   "color": "#E6E6E6",
+   "bg": "#000000",
+   "contrast": 16.83
+  },
+  "heading": {
+   "font": "Geist",
+   "size": 87,
+   "weight": "600",
+   "tracking": "-3.48px"
+  },
+  "fonts": [
+   "Geist",
+   "Geist Mono",
+   "flauta"
+  ],
+  "borders": [
+   "rgba(230,230,230,0.3) 1px x4",
+   "#2E2E2E 1px x2",
+   "#FF4D00 1px x2",
+   "rgba(230,230,230,0.2) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": "180",
+   "locomotive": false
+  },
+  "canvases": 2,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 266
+  },
+  "phone": {
+   "bodySize": 15
+  },
+  "reachable": true
+ },
+ "21": {
+  "n": 21,
+  "name": "Aristide Benoist",
+  "url": "https://aristidebenoist.com",
+  "at": "2026-12-19T13:43:25.602Z",
+  "status": 200,
+  "finalUrl": "https://aristidebenoist.com/",
+  "title": "Aristide Benoist — Independent developer",
+  "pageBg": "#141414",
+  "pageBgLum": 0.007,
+  "surfaces": {},
+  "read": {
+   "font": "jws",
+   "size": 11,
+   "lineHeight": 0.91,
+   "charsPerLine": 35,
+   "widthPx": 1440,
+   "color": "#BAC4B8",
+   "bg": "#141414",
+   "contrast": 10.24
+  },
+  "heading": null,
+  "fonts": [
+   "TNY",
+   "jws"
+  ],
+  "borders": [
+   "#000000 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 2,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 11
+  },
+  "reachable": true
+ },
+ "22": {
+  "n": 22,
+  "name": "Dennis Snellenberg",
+  "url": "https://dennissnellenberg.com",
+  "at": "2026-12-19T13:43:25.631Z",
+  "status": 200,
+  "finalUrl": "https://dennissnellenberg.com/",
+  "title": "Dennis Snellenberg • Freelance Designer & Developer",
+  "pageBg": "#999D9E",
+  "pageBgLum": 0.3335,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#999D9E": 1
+  },
+  "read": {
+   "font": "Dennis Sans",
+   "size": 17.28,
+   "lineHeight": 1.66,
+   "charsPerLine": 29,
+   "widthPx": 242,
+   "color": "#1C1D20",
+   "bg": "#FFFFFF",
+   "contrast": 16.85
+  },
+  "heading": {
+   "font": "Dennis Sans",
+   "size": 54,
+   "weight": "450",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Dennis Sans"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": "3.9.1",
+   "scrollTrigger": true,
+   "lenis": false,
+   "three": null,
+   "locomotive": true
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 5,
+   "oklch": 0,
+   "customProps": 29
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": true
+ },
+ "23": {
+  "n": 23,
+  "name": "zajno",
+  "url": "https://zajno.com",
+  "at": "2026-12-19T13:43:25.684Z",
+  "status": 200,
+  "finalUrl": "https://zajno.com/",
+  "title": "Zajno Digital Studio | Web Design, Branding, 3D, Animation & Webflow Development",
+  "pageBg": "#EBEBEB",
+  "pageBgLum": 0.8308,
+  "surfaces": {
+   "#EBEBEB": 1,
+   "#FFFFFF": 1,
+   "#000000": 1,
+   "rgba(0,0,0,0.6)": 1
+  },
+  "read": {
+   "font": "s",
+   "size": 22.0003,
+   "lineHeight": 1.09,
+   "charsPerLine": 38,
+   "widthPx": 456,
+   "color": "#1A1A1A",
+   "bg": "#EBEBEB",
+   "contrast": 14.61
+  },
+  "heading": {
+   "font": "s",
+   "size": 11.9995,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "s"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 58
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "24": {
+  "n": 24,
+  "name": "OFF+BRAND",
+  "url": "https://offbrand.studio",
+  "at": "2026-12-19T13:49:35.081Z",
+  "desktopError": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://offbrand.studio/",
+  "phoneError": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://offbrand.studio/",
+  "reachable": false
+ },
+ "25": {
+  "n": 25,
+  "name": "Cuberto",
+  "url": "https://cuberto.com",
+  "at": "2026-12-19T13:43:38.032Z",
+  "status": 200,
+  "finalUrl": "https://cuberto.com/",
+  "title": "Cuberto | Digital Design & Development Agency",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 0.99,
+   "rgba(255,255,255,0.95)": 0.06
+  },
+  "read": {
+   "font": "Suisse Intl",
+   "size": 18,
+   "lineHeight": 1.4,
+   "charsPerLine": 54,
+   "widthPx": 504,
+   "color": "#FFFFFF",
+   "bg": "#FFFFFF",
+   "contrast": 1
+  },
+  "heading": {
+   "font": "Suisse Intl",
+   "size": 81,
+   "weight": "500",
+   "tracking": "-0.81px"
+  },
+  "fonts": [
+   "Suisse Intl"
+  ],
+  "borders": [
+   "#FFFFFF 1px x5",
+   "#FFFFFF 4px x5",
+   "#000000 1px x2",
+   "#F1F3FA 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": true,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 20.8
+  },
+  "reachable": true
+ },
+ "26": {
+  "n": 26,
+  "name": "Chronicle",
+  "url": "https://chroniclehq.com",
+  "at": "2026-12-19T13:43:38.279Z",
+  "status": 200,
+  "finalUrl": "https://chroniclehq.com/",
+  "title": "Chronicle: AI Presentation Maker for Professional Slides & AI PPT",
+  "pageBg": "#E1E1E1",
+  "pageBgLum": 0.7529,
+  "surfaces": {
+   "#F3F3F3": 1,
+   "#FFFFFF": 1,
+   "#E1E1E1": 0.32
+  },
+  "read": {
+   "font": "Diatype",
+   "size": 16,
+   "lineHeight": 1.4,
+   "charsPerLine": 57,
+   "widthPx": 504,
+   "color": "#000000",
+   "bg": "#F3F3F3",
+   "contrast": 18.93
+  },
+  "heading": {
+   "font": "Diatype",
+   "size": 54,
+   "weight": "400",
+   "tracking": "-1.62px"
+  },
+  "fonts": [
+   "diatype"
+  ],
+  "borders": [
+   "#E2E2E2 1px x23",
+   "rgba(0,0,0,0) 1px x4"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 16,
+   "oklch": 0,
+   "customProps": 135
+  },
+  "phone": {
+   "bodySize": 14.119
+  },
+  "reachable": true
+ },
+ "27": {
+  "n": 27,
+  "name": "Linear",
+  "url": "https://linear.app",
+  "at": "2026-12-19T13:43:39.229Z",
+  "status": 200,
+  "finalUrl": "https://linear.app/",
+  "title": "Linear – Plan, build, and review software",
+  "pageBg": "#08090A",
+  "pageBgLum": 0.0027,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#08090A": 1,
+   "#090A0B": 0.35,
+   "#101112": 0.35,
+   "#0F1011": 0.27,
+   "#131415": 0.07,
+   "#1A1A1B": 0.04
+  },
+  "read": {
+   "font": "Inter Variable",
+   "size": 15,
+   "lineHeight": 1.6,
+   "charsPerLine": 80,
+   "widthPx": 744,
+   "color": "#F7F8F8",
+   "bg": "#0F1011",
+   "contrast": 17.91
+  },
+  "heading": {
+   "font": "Inter Variable",
+   "size": 44,
+   "weight": "590",
+   "tracking": "-0.44px"
+  },
+  "fonts": [
+   "Inter Variable",
+   "Berkeley Mono"
+  ],
+  "borders": [
+   "rgba(255,255,255,0.08) 1px x8",
+   "#23252A 1px x8",
+   "#E5E5E6 1px x6",
+   "rgba(255,255,255,0.02) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 1174
+  },
+  "phone": {
+   "bodySize": 10.08
+  },
+  "reachable": true
+ },
+ "28": {
+  "n": 28,
+  "name": "Raycast",
+  "url": "https://raycast.com",
+  "at": "2026-12-19T13:43:41.635Z",
+  "status": 200,
+  "finalUrl": "https://www.raycast.com/",
+  "title": "Raycast - Your shortcut to everything",
+  "pageBg": "#07080A",
+  "pageBgLum": 0.0024,
+  "surfaces": {
+   "#07080A": 1
+  },
+  "read": {
+   "font": "Inter",
+   "size": 18,
+   "lineHeight": 1.5,
+   "charsPerLine": 53,
+   "widthPx": 786,
+   "color": "#FFFFFF",
+   "bg": "#07080A",
+   "contrast": 20.04
+  },
+  "heading": {
+   "font": "Inter",
+   "size": 64,
+   "weight": "600",
+   "tracking": "-1.28px"
+  },
+  "fonts": [
+   "Inter",
+   "GeistMono",
+   "jetBrainsMono"
+  ],
+  "borders": [
+   "rgba(255,255,255,0.1) 1px x26",
+   "rgba(0,0,0,0) 1px x23",
+   "rgba(255,255,255,0.06) 1px x12",
+   "#FF6363 1.25px x6"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": "186",
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 3,
+   "oklch": 1,
+   "customProps": 322
+  },
+  "phone": {
+   "bodySize": 14
+  },
+  "reachable": true
+ },
+ "29": {
+  "n": 29,
+  "name": "Active Theory",
+  "url": "https://activetheory.net",
+  "at": "2026-12-19T13:43:52.438Z",
+  "status": 200,
+  "finalUrl": "https://activetheory.net/unsupported",
+  "title": "Not Supported",
+  "pageBg": "#000000",
+  "pageBgLum": 0,
+  "surfaces": {
+   "#000000": 1
+  },
+  "read": null,
+  "heading": {
+   "font": "nbarchitekt",
+   "size": 18,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "nbarchitekt"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "30": {
+  "n": 30,
+  "name": "Resn",
+  "url": "https://resn.co.nz",
+  "at": "2026-12-19T13:54:50.381Z",
+  "status": 200,
+  "finalUrl": "https://resn.co.nz/",
+  "title": "Resn - Creative Digital Agency | Ideation, Design, and Development",
+  "pageBg": "#000000",
+  "pageBgLum": 0,
+  "surfaces": {
+   "#000000": 1,
+   "#141214": 1
+  },
+  "read": null,
+  "heading": null,
+  "fonts": [
+   "Fort-Extralight",
+   "Fort-Light",
+   "Fort-Book",
+   "Fort-Medium"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": "84",
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 2
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "31": {
+  "n": 31,
+  "name": "Lusion",
+  "url": "https://lusion.co",
+  "at": "2026-12-19T13:43:53.017Z",
+  "status": 200,
+  "finalUrl": "https://lusion.co/",
+  "title": "Lusion - Award Winning 3D and Interactive Web Studio",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1
+  },
+  "read": null,
+  "heading": {
+   "font": "Aeonik",
+   "size": 36,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Aeonik",
+   "IBMPlexMono",
+   "LusionMono"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": "158",
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 28,
+   "oklch": 0,
+   "customProps": 53
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "32": {
+  "n": 32,
+  "name": "Monopo",
+  "url": "https://monopo.london",
+  "at": "2026-12-19T13:44:02.316Z",
+  "status": 200,
+  "finalUrl": "https://monopo.london/",
+  "title": "monopo london | Tokyo-born design-driven creative agency.",
+  "pageBg": "#000000",
+  "pageBgLum": 0,
+  "surfaces": {
+   "#000000": 1,
+   "rgba(0,0,0,0.5)": 1
+  },
+  "read": null,
+  "heading": null,
+  "fonts": [
+   "Roobert",
+   "Noto Sans CJK JP"
+  ],
+  "borders": [
+   "#FFFFFF 1px x3",
+   "rgba(0,0,0,0) 3px x1",
+   "#FFFFFF 2px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": true,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 17
+  },
+  "phone": {
+   "bodySize": 14.56
+  },
+  "reachable": true
+ },
+ "33": {
+  "n": 33,
+  "name": "Bruno Simon",
+  "url": "https://bruno-simon.com",
+  "at": "2026-12-19T13:44:02.556Z",
+  "status": 200,
+  "finalUrl": "https://bruno-simon.com/",
+  "title": "Bruno's",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": null,
+  "heading": null,
+  "fonts": [
+   "Amatic SC",
+   "Nunito",
+   "Pally-Medium"
+  ],
+  "borders": [
+   "rgba(255,255,255,0.2) 1px x34",
+   "#FFCECA 1px x14",
+   "rgba(255,255,255,0.8) 1px x11",
+   "#555555 1px x6"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": "187",
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 12
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "34": {
+  "n": 34,
+  "name": "Dogstudio / Dept",
+  "url": "https://dogstudio.co",
+  "at": "2026-12-19T13:44:05.963Z",
+  "status": 200,
+  "finalUrl": "https://dogstudio.co/",
+  "title": "Dogstudio. Multidisciplinary Creative Studio.",
+  "pageBg": "#131419",
+  "pageBgLum": 0.0071,
+  "surfaces": {
+   "#131419": 1,
+   "#0E101A": 1,
+   "rgba(19,20,25,0.8)": 1,
+   "#000000": 0.73
+  },
+  "read": {
+   "font": "GT Sectra Display",
+   "size": 120,
+   "lineHeight": 0.89,
+   "charsPerLine": 74,
+   "widthPx": 269,
+   "color": "#FFFFFF",
+   "bg": "#131419",
+   "contrast": 18.39
+  },
+  "heading": {
+   "font": "Heebo",
+   "size": 14,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Heebo",
+   "GT Sectra Display",
+   "Gilroy"
+  ],
+  "borders": [
+   "rgba(182,193,250,0.1) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 89
+  },
+  "phone": {
+   "bodySize": 80
+  },
+  "reachable": true
+ },
+ "35": {
+  "n": 35,
+  "name": "Makemepulse",
+  "url": "https://makemepulse.com",
+  "at": "2026-12-19T13:44:06.322Z",
+  "status": 200,
+  "finalUrl": "https://www.makemepulse.com/",
+  "title": "makemepulse — Global Creative Studio",
+  "pageBg": "#000000",
+  "pageBgLum": 0,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "rgba(0,0,0,0.5)": 1,
+   "#000000": 1,
+   "rgba(0,0,0,0.05)": 0.18,
+   "#F2F2F2": 0.45,
+   "rgba(0,0,0,0.85)": 1
+  },
+  "read": null,
+  "heading": {
+   "font": "Beatrice Display",
+   "size": 105,
+   "weight": "300",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Biotif",
+   "Beatrice Display"
+  ],
+  "borders": [
+   "#FFFFFF 1px x96",
+   "rgba(255,255,255,0.2) 1px x3"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": true,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 1,
+   "oklch": 0,
+   "customProps": 296
+  },
+  "phone": {
+   "bodySize": 12
+  },
+  "reachable": true
+ },
+ "36": {
+  "n": 36,
+  "name": "Hello Monday",
+  "url": "https://hellomonday.com",
+  "at": "2026-12-19T13:44:06.356Z",
+  "status": 200,
+  "finalUrl": "https://hellomonday.com/",
+  "title": "Hello Monday",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#DB7093": 0.11
+  },
+  "read": null,
+  "heading": {
+   "font": "ClarendonBTWXX-Light",
+   "size": 80,
+   "weight": "300",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "ClarendonBTWXX-Light",
+   "nb_internationalprolight",
+   "nb_internationalproregular"
+  ],
+  "borders": [
+   "#FFFFFF 1px x36",
+   "rgba(0,0,0,0.3) 1px x6",
+   "#CACACA 1px x4"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": true,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 2,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "37": {
+  "n": 37,
+  "name": "Jam3",
+  "url": "https://jam3.com",
+  "at": "2026-12-19T13:44:18.980Z",
+  "status": 200,
+  "finalUrl": "https://www.monks.com/",
+  "title": "Monks",
+  "pageBg": "#EAE8E4",
+  "pageBgLum": 0.8081,
+  "surfaces": {
+   "#EAE8E4": 1,
+   "#191715": 0.07,
+   "#000000": 0.93,
+   "#2D2D2D": 0.93
+  },
+  "read": {
+   "font": "Helvetica Now",
+   "size": 15.3333,
+   "lineHeight": 1.15,
+   "charsPerLine": 62,
+   "widthPx": 499,
+   "color": "#001D38",
+   "bg": "#FFB2E8",
+   "contrast": 10.38
+  },
+  "heading": {
+   "font": "Helvetica Now",
+   "size": 66.6667,
+   "weight": "500",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Helvetica Now Extended",
+   "Helvetica Now",
+   "Morian Trial"
+  ],
+  "borders": [
+   "rgba(0,0,0,0) 1px x134",
+   "#2D2D2D 1px x11",
+   "#EAE8E4 1px x4",
+   "#767676 1px x3"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 43,
+   "oklch": 0,
+   "customProps": 139
+  },
+  "phone": {
+   "bodySize": 18
+  },
+  "reachable": true
+ },
+ "38": {
+  "n": 38,
+  "name": "Aquest",
+  "url": "https://aquest.it",
+  "at": "2026-12-19T13:49:35.807Z",
+  "status": 403,
+  "finalUrl": "https://www.aquest.it/",
+  "title": "Attention Required! | Cloudflare",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#EBEBEB": 0.57
+  },
+  "read": {
+   "font": "-apple-system",
+   "size": 15,
+   "lineHeight": 1.5,
+   "charsPerLine": 56,
+   "widthPx": 458,
+   "color": "#404040",
+   "bg": "#FFFFFF",
+   "contrast": 10.37
+  },
+  "heading": {
+   "font": "-apple-system",
+   "size": 60,
+   "weight": "300",
+   "tracking": "normal"
+  },
+  "fonts": [],
+  "borders": [
+   "#521010 1px x1",
+   "#EBEBEB 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 15
+  },
+  "reachable": false
+ },
+ "39": {
+  "n": 39,
+  "name": "Immersive Garden",
+  "url": "https://immersive-g.com",
+  "at": "2026-12-19T13:44:31.347Z",
+  "status": 200,
+  "finalUrl": "https://immersive-g.com/",
+  "title": "Immersive Garden",
+  "pageBg": "#E8E8E8",
+  "pageBgLum": 0.807,
+  "surfaces": {
+   "#E8E8E8": 1
+  },
+  "read": null,
+  "heading": {
+   "font": "PSTimes",
+   "size": 56,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "PSTimes",
+   "HelveticaNeueRegular"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": "151",
+   "locomotive": false
+  },
+  "canvases": 5,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 8
+  },
+  "phone": {
+   "bodySize": 28
+  },
+  "reachable": true
+ },
+ "40": {
+  "n": 40,
+  "name": "Exo Ape",
+  "url": "https://exoape.com",
+  "at": "2026-12-19T13:44:33.215Z",
+  "status": 200,
+  "finalUrl": "https://www.exoape.com/",
+  "title": "Exo Ape - Global Digital Design Studio",
+  "pageBg": "#0D0E13",
+  "pageBgLum": 0.0045,
+  "surfaces": {
+   "#0D0E13": 1
+  },
+  "read": {
+   "font": "Lausanne-300",
+   "size": 24,
+   "lineHeight": 1.33,
+   "charsPerLine": 38,
+   "widthPx": 481,
+   "color": "#FFFFFF",
+   "bg": "#0D0E13",
+   "contrast": 19.27
+  },
+  "heading": {
+   "font": "Lausanne-300",
+   "size": 250,
+   "weight": "400",
+   "tracking": "-11.5px"
+  },
+  "fonts": [
+   "Lausanne-300",
+   "Lausanne-400",
+   "Lausanne-500"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 2666
+  },
+  "phone": {
+   "bodySize": 18.72
+  },
+  "reachable": true
+ },
+ "41": {
+  "n": 41,
+  "name": "Rauno Freiberg",
+  "url": "https://rauno.me",
+  "at": "2026-12-19T13:44:33.568Z",
+  "status": 200,
+  "finalUrl": "https://rauno.me/",
+  "title": "Rauno Freiberg",
+  "pageBg": "#EDEDED",
+  "pageBgLum": 0.8469,
+  "surfaces": {
+   "#EDEDED": 1,
+   "#FFFFFF": 0.52,
+   "#FFFF02": 0.31
+  },
+  "read": {
+   "font": "X",
+   "size": 75,
+   "lineHeight": null,
+   "charsPerLine": 16,
+   "widthPx": 532,
+   "color": "#000000",
+   "bg": "#FFFF02",
+   "contrast": 19.56
+  },
+  "heading": {
+   "font": "X",
+   "size": 32,
+   "weight": "500",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "X"
+  ],
+  "borders": [
+   "#8F8F8F 1px x4"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 295
+  },
+  "phone": {
+   "bodySize": 75
+  },
+  "reachable": true
+ },
+ "42": {
+  "n": 42,
+  "name": "Paco Coursey",
+  "url": "https://paco.me",
+  "at": "2026-12-19T13:44:39.588Z",
+  "status": 200,
+  "finalUrl": "https://paco.me/",
+  "title": "Paco Coursey",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1
+  },
+  "read": {
+   "font": "Sohne",
+   "size": 16,
+   "lineHeight": 1.75,
+   "charsPerLine": 79,
+   "widthPx": 640,
+   "color": "#3A3A3A",
+   "bg": "#FFFFFF",
+   "contrast": 11.38
+  },
+  "heading": {
+   "font": "Inter",
+   "size": 16,
+   "weight": "500",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Inter",
+   "Newsreader",
+   "Sohne"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 471
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": true
+ },
+ "43": {
+  "n": 43,
+  "name": "Emil Kowalski",
+  "url": "https://emilkowal.ski",
+  "at": "2026-12-19T13:44:44.329Z",
+  "status": 200,
+  "finalUrl": "https://emilkowal.ski/",
+  "title": "Emil Kowalski",
+  "pageBg": "#FDFDFC",
+  "pageBgLum": 0.9816,
+  "surfaces": {
+   "#FDFDFC": 1
+  },
+  "read": {
+   "font": "Sans",
+   "size": 16,
+   "lineHeight": 1.65,
+   "charsPerLine": 77,
+   "widthPx": 644,
+   "color": "#63635E",
+   "bg": "#FDFDFC",
+   "contrast": 5.94
+  },
+  "heading": null,
+  "fonts": [
+   "Sans"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 566
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": true
+ },
+ "44": {
+  "n": 44,
+  "name": "Jhey Tompkins",
+  "url": "https://jhey.dev",
+  "at": "2026-12-19T13:53:27.925Z",
+  "status": 200,
+  "finalUrl": "https://www.jhey.dev/",
+  "title": "Jhey Tompkins",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1
+  },
+  "read": {
+   "font": "ui-sans-serif",
+   "size": 18,
+   "lineHeight": 1.33,
+   "charsPerLine": 58,
+   "widthPx": 528,
+   "color": "lch(29.9996 0.00565137 none)",
+   "bg": "#FFFFFF",
+   "contrast": null
+  },
+  "heading": {
+   "font": "ui-sans-serif",
+   "size": 71.7344,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 1,
+   "oklch": 9,
+   "customProps": 211
+  },
+  "phone": {
+   "bodySize": 18
+  },
+  "reachable": true
+ },
+ "45": {
+  "n": 45,
+  "name": "Codrops",
+  "url": "https://tympanus.net/codrops",
+  "at": "2026-12-19T13:49:46.275Z",
+  "status": 403,
+  "finalUrl": "https://tympanus.net/codrops",
+  "title": "Just a moment...",
+  "pageBg": "#F7F7F7",
+  "pageBgLum": 0.9301,
+  "surfaces": {
+   "#F7F7F7": 1
+  },
+  "read": null,
+  "heading": {
+   "font": "InterVariable",
+   "size": 22,
+   "weight": "600",
+   "tracking": "normal"
+  },
+  "fonts": [],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "46": {
+  "n": 46,
+  "name": "Yuri Artiukh / Akella",
+  "url": "https://akella.dev",
+  "at": "2026-12-19T13:49:56.064Z",
+  "desktopError": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://akella.dev/",
+  "phoneError": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://akella.dev/",
+  "reachable": false
+ },
+ "47": {
+  "n": 47,
+  "name": "Jesper Landberg",
+  "url": "https://jesperlandberg.dev",
+  "at": "2026-12-19T13:49:56.444Z",
+  "status": 502,
+  "finalUrl": "https://jesperlandberg.dev/",
+  "title": "",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": null,
+  "heading": null,
+  "fonts": [],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "48": {
+  "n": 48,
+  "name": "Robin Mastromarino",
+  "url": "https://robinmastromarino.com",
+  "at": "2026-12-19T13:44:54.526Z",
+  "status": 200,
+  "finalUrl": "http://robinmastromarino.com/",
+  "title": "Robin Mastromarino - Interactive Designer",
+  "pageBg": "#000000",
+  "pageBgLum": 0,
+  "surfaces": {
+   "#000000": 1
+  },
+  "read": {
+   "font": "M",
+   "size": 16,
+   "lineHeight": 2,
+   "charsPerLine": 88,
+   "widthPx": 910,
+   "color": "#FFFFFF",
+   "bg": "#000000",
+   "contrast": 21
+  },
+  "heading": {
+   "font": "M",
+   "size": 13,
+   "weight": "500",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "A",
+   "M"
+  ],
+  "borders": [
+   "#FFFFFF 1px x6",
+   "#595959 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 5
+  },
+  "phone": {
+   "bodySize": 15
+  },
+  "reachable": true
+ },
+ "49": {
+  "n": 49,
+  "name": "Fabio Carretti",
+  "url": "https://fabiocarretti.com",
+  "at": "2026-12-19T13:50:06.626Z",
+  "desktopError": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://fabiocarretti.com/",
+  "phoneError": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://fabiocarretti.com/",
+  "reachable": false
+ },
+ "50": {
+  "n": 50,
+  "name": "Etienne Godiard",
+  "url": "https://etiennegodiard.com",
+  "at": "2026-12-19T13:50:07.228Z",
+  "status": 502,
+  "finalUrl": "https://etiennegodiard.com/",
+  "title": "",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": null,
+  "heading": null,
+  "fonts": [],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "51": {
+  "n": 51,
+  "name": "Aesop",
+  "url": "https://aesop.com",
+  "at": "2026-12-19T13:50:17.964Z",
+  "status": 403,
+  "finalUrl": "https://www.aesop.com/",
+  "title": "Just a moment...",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": {
+   "font": "system-ui",
+   "size": 16,
+   "lineHeight": 1.5,
+   "charsPerLine": 70,
+   "widthPx": 896,
+   "color": "#313131",
+   "bg": "#FFFFFF",
+   "contrast": 13.01
+  },
+  "heading": {
+   "font": "system-ui",
+   "size": 40,
+   "weight": "600",
+   "tracking": "normal"
+  },
+  "fonts": [],
+  "borders": [
+   "#313131 4px x4",
+   "#D9D9D9 1px x2"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": false
+ },
+ "52": {
+  "n": 52,
+  "name": "Kinfolk",
+  "url": "https://kinfolk.com",
+  "at": "2026-12-19T13:45:01.701Z",
+  "status": 200,
+  "finalUrl": "https://www.kinfolk.com/",
+  "title": "Home - Kinfolk",
+  "pageBg": "rgba(255,255,255,0.75)",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "rgba(255,255,255,0.75)": 0.32,
+   "#DBDED5": 1,
+   "#F7F7F7": 1,
+   "#000000": 1
+  },
+  "read": null,
+  "heading": {
+   "font": "Kinfolk-Serif-Deck",
+   "size": 50,
+   "weight": "400",
+   "tracking": "-0.5px"
+  },
+  "fonts": [
+   "Kinfolk-Sans",
+   "Kinfolk-Serif-Deck",
+   "Kinfolk-Serif-Display",
+   "Kinfolk-Serif-Text"
+  ],
+  "borders": [
+   "#FFFFFF 1px x3",
+   "#000000 1px x2",
+   "#767676 2px x1",
+   "#FFFFFF 2px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": true,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 5,
+   "oklch": 0,
+   "customProps": 567
+  },
+  "phone": {
+   "bodySize": 25
+  },
+  "reachable": true
+ },
+ "53": {
+  "n": 53,
+  "name": "Cereal Magazine",
+  "url": "https://readcereal.com",
+  "at": "2026-12-19T13:45:03.946Z",
+  "status": 200,
+  "finalUrl": "https://www.readcereal.com/",
+  "title": "Cereal - An Online Archive",
+  "pageBg": "#F7F6EF",
+  "pageBgLum": 0.9192,
+  "surfaces": {
+   "#F7F6EF": 1
+  },
+  "read": {
+   "font": "adobe-text-pro",
+   "size": 12,
+   "lineHeight": 1.42,
+   "charsPerLine": 66,
+   "widthPx": 350,
+   "color": "#363531",
+   "bg": "#F7F6EF",
+   "contrast": 11.34
+  },
+  "heading": null,
+  "fonts": [
+   "adobe-text-pro",
+   "NeueHaasUnicaPro-Regular"
+  ],
+  "borders": [
+   "rgba(0,0,0,0) 1px x54",
+   "#000000 6px x1",
+   "#363531 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 16
+  },
+  "phone": {
+   "bodySize": 12
+  },
+  "reachable": true
+ },
+ "54": {
+  "n": 54,
+  "name": "Notion",
+  "url": "https://notion.so",
+  "at": "2026-12-19T13:53:27.926Z",
+  "status": 200,
+  "finalUrl": "https://www.notion.com/",
+  "title": "A shared brain for your team and agents | Notion",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#F6F5F4": 0.05,
+   "oklch(1 0.0001 263.28)": 0.27
+  },
+  "read": null,
+  "heading": {
+   "font": "Die Grotesk",
+   "size": 80,
+   "weight": "500",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "NotionInter",
+   "Die Grotesk",
+   "Termoli"
+  ],
+  "borders": [
+   "rgba(0,0,0,0.1) 1px x10",
+   "rgba(255,255,255,0) 1px x8",
+   "oklch(0.9523 0.0028 84.6) 1px x6",
+   "rgba(0,0,0,0.1) 1.65495px x6"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 2480,
+   "customProps": 15090
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": true
+ },
+ "55": {
+  "n": 55,
+  "name": "iA Writer",
+  "url": "https://ia.net/writer",
+  "at": "2026-12-19T13:45:09.583Z",
+  "status": 200,
+  "finalUrl": "https://ia.net/writer",
+  "title": "iA Writer: The Focused Markdown Editor and Writing App",
+  "pageBg": "#F7F7F7",
+  "pageBgLum": 0.9301,
+  "surfaces": {
+   "#F9F9F9": 1,
+   "#FFFFFF": 0.12,
+   "#F7F7F7": 0.36
+  },
+  "read": null,
+  "heading": {
+   "font": "iASansDay",
+   "size": 57,
+   "weight": "700",
+   "tracking": "-0.855px"
+  },
+  "fonts": [
+   "iASansDay",
+   "iASansNight",
+   "iAWriterDuo",
+   "IBMPlexSerif",
+   "iAIconic"
+  ],
+  "borders": [
+   "rgba(0,3,5,0.08) 1px x7",
+   "rgba(0,3,5,0.08) 2px x4",
+   "color(srgb0.1019610.1019610.101961/0.14) 1px x2",
+   "color(srgb000/0.12) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 17.2974
+  },
+  "reachable": true
+ },
+ "56": {
+  "n": 56,
+  "name": "Arc Browser",
+  "url": "https://arc.net",
+  "at": "2026-12-19T13:45:11.658Z",
+  "status": 200,
+  "finalUrl": "https://arc.net/",
+  "title": "A farewell to Arc",
+  "pageBg": "#0B0B0B",
+  "pageBgLum": 0.0033,
+  "surfaces": {
+   "#0B0B0B": 1,
+   "#FFFFFF": 1
+  },
+  "read": {
+   "font": "ABC Oracle",
+   "size": 20,
+   "lineHeight": 1.42,
+   "charsPerLine": 66,
+   "widthPx": 652,
+   "color": "#FFFFFF",
+   "bg": "#0B0B0B",
+   "contrast": 19.7
+  },
+  "heading": {
+   "font": "Exposure VAR",
+   "size": 76,
+   "weight": "600",
+   "tracking": "-4.332px"
+  },
+  "fonts": [
+   "Marlin",
+   "ABC Favorit Mono",
+   "ABC Oracle",
+   "Exposure VAR"
+  ],
+  "borders": [
+   "rgba(0,0,0,0.05) 1px x32",
+   "rgba(60,60,67,0.29) 1px x7",
+   "#D2D2D2 1px x7",
+   "rgba(0,0,0,0.1) 1px x3"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 1,
+   "oklch": 0,
+   "customProps": 219
+  },
+  "phone": {
+   "bodySize": 17
+  },
+  "reachable": true
+ },
+ "57": {
+  "n": 57,
+  "name": "Headspace",
+  "url": "https://headspace.com",
+  "at": "2026-12-19T13:45:14.545Z",
+  "status": 200,
+  "finalUrl": "https://www.headspace.com/",
+  "title": "Mental Health App for Meditation & Sleep - Headspace",
+  "pageBg": "#F9F4F2",
+  "pageBgLum": 0.9125,
+  "surfaces": {
+   "#FFFFFF": 0.66,
+   "#F9F4F2": 0.38
+  },
+  "read": null,
+  "heading": {
+   "font": "Headspace Apercu",
+   "size": 52,
+   "weight": "700",
+   "tracking": "-1.56px"
+  },
+  "fonts": [
+   "Headspace Apercu"
+  ],
+  "borders": [
+   "rgba(0,0,0,0) 2px x35",
+   "#E2DED9 2px x6",
+   "#0061EF 1px x6",
+   "#FFFFFF 2px x4"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": true
+ },
+ "58": {
+  "n": 58,
+  "name": "Calm",
+  "url": "https://calm.com",
+  "at": "2026-12-19T13:50:28.134Z",
+  "status": 403,
+  "finalUrl": "https://www.calm.com/",
+  "title": "Access to this page has been denied",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": null,
+  "heading": null,
+  "fonts": [],
+  "borders": [
+   "#000000 2px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "59": {
+  "n": 59,
+  "name": "Are.na",
+  "url": "https://are.na",
+  "at": "2026-12-19T13:45:20.201Z",
+  "status": 200,
+  "finalUrl": "https://www.are.na/",
+  "title": "Are.na",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#F7F7F7": 0.12
+  },
+  "read": {
+   "font": "areal",
+   "size": 12.5,
+   "lineHeight": 1.35,
+   "charsPerLine": 31,
+   "widthPx": 230,
+   "color": "#000000",
+   "bg": "#FFFFFF",
+   "contrast": 21
+  },
+  "heading": {
+   "font": "areal",
+   "size": 19.2,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "areal"
+  ],
+  "borders": [
+   "rgba(0,0,0,0) 1px x63",
+   "#EDEDED 1px x6",
+   "#DEDEDE 1px x4"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 225
+  },
+  "phone": {
+   "bodySize": 12.5
+  },
+  "reachable": true
+ },
+ "60": {
+  "n": 60,
+  "name": "Read.cv",
+  "url": "https://read.cv",
+  "at": "2026-12-19T13:50:38.357Z",
+  "status": 402,
+  "finalUrl": "https://read.cv/",
+  "title": "Deployment Paused",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": null,
+  "heading": null,
+  "fonts": [],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 6
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "61": {
+  "n": 61,
+  "name": "Apple",
+  "url": "https://apple.com",
+  "at": "2026-12-19T13:45:24.616Z",
+  "status": 200,
+  "finalUrl": "https://www.apple.com/",
+  "title": "Apple",
+  "pageBg": "#F5F5F7",
+  "pageBgLum": 0.9143,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "rgba(255,255,255,0.8)": 0.05,
+   "rgba(232,232,237,0.4)": 1,
+   "#F5F5F7": 0.77
+  },
+  "read": null,
+  "heading": {
+   "font": "SF Pro Text",
+   "size": 34,
+   "weight": "600",
+   "tracking": "-0.374px"
+  },
+  "fonts": [
+   "SF Pro Display",
+   "SF Pro Text"
+  ],
+  "borders": [
+   "rgba(0,0,0,0) 1px x27",
+   "#0066CC 1px x6",
+   "#2997FF 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 2051
+  },
+  "phone": {
+   "bodySize": 12
+  },
+  "reachable": true
+ },
+ "62": {
+  "n": 62,
+  "name": "Things 3",
+  "url": "https://culturedcode.com",
+  "at": "2026-12-19T13:45:26.268Z",
+  "status": 200,
+  "finalUrl": "https://culturedcode.com/things/",
+  "title": "Things - To-Do List App for Mac & iOS",
+  "pageBg": "#F2F5F7",
+  "pageBgLum": 0.909,
+  "surfaces": {
+   "#F2F5F7": 1
+  },
+  "read": {
+   "font": "ui-sans-serif",
+   "size": 20.25,
+   "lineHeight": 1.3,
+   "charsPerLine": 39,
+   "widthPx": 440,
+   "color": "#44474B",
+   "bg": "#FBFCFE",
+   "contrast": 9.1
+  },
+  "heading": {
+   "font": "ui-sans-serif",
+   "size": 23.994,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [],
+  "borders": [
+   "rgba(0,0,0,0) 1px x2",
+   "#DFE3E8 1px x1",
+   "rgba(0,28,70,0.12) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 20.25
+  },
+  "reachable": true
+ },
+ "63": {
+  "n": 63,
+  "name": "Bear",
+  "url": "https://bear.app",
+  "at": "2026-12-19T13:45:28.618Z",
+  "status": 200,
+  "finalUrl": "https://bear.app/",
+  "title": "Bear: Markdown Notes App for Mac, iPhone & iPad",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 0.07
+  },
+  "read": null,
+  "heading": {
+   "font": "bearsansheadline",
+   "size": 51.2,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "bearsans",
+   "bearsansheadline"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 13
+  },
+  "phone": {
+   "bodySize": 20
+  },
+  "reachable": true
+ },
+ "64": {
+  "n": 64,
+  "name": "Craft Docs",
+  "url": "https://craft.do",
+  "at": "2026-12-19T13:53:27.926Z",
+  "status": 200,
+  "finalUrl": "https://www.craft.do/",
+  "title": "Craft — Productivity App for Notes, Tasks, and Docs",
+  "pageBg": "#FCF9F7",
+  "pageBgLum": 0.9516,
+  "surfaces": {
+   "#FCF9F7": 1,
+   "rgba(3,3,2,0.25)": 0.3,
+   "#F7F7F7": 0.59,
+   "#B8CAF5": 0.3,
+   "#FFFFFF": 0.48,
+   "oklch(0.92 0.004 286.32)": 0.38,
+   "oklab(1 0 5.96046e-8 / 0.8)": 0.24
+  },
+  "read": null,
+  "heading": {
+   "font": "Untitled Serif-d2ef79802246ca3a",
+   "size": 66,
+   "weight": "400",
+   "tracking": "-1.98px"
+  },
+  "fonts": [
+   "Untitled Sans-39d75ea677d0e81c",
+   "Untitled Serif-d2ef79802246ca3a",
+   "Inter-d0c7129a07ebe9f6"
+  ],
+  "borders": [
+   "rgba(3,3,2,0.09) 1px x6",
+   "oklab(0.0959089 -0.00155481 0.00499368 / 0.09) 1px x4",
+   "rgba(0,0,0,0.12) 2px x4",
+   "oklab(1 0 5.96046e-8 / 0.3) 1px x4"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 110,
+   "customProps": 874
+  },
+  "phone": {
+   "bodySize": 14
+  },
+  "reachable": true
+ },
+ "65": {
+  "n": 65,
+  "name": "Day One",
+  "url": "https://dayoneapp.com",
+  "at": "2026-12-19T13:45:33.243Z",
+  "status": 200,
+  "finalUrl": "https://dayoneapp.com/",
+  "title": "Day One Journal App | Your Journal For Life",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#F1F4F6": 1
+  },
+  "read": {
+   "font": "Avenir Next",
+   "size": 20,
+   "lineHeight": 1.9,
+   "charsPerLine": 72,
+   "widthPx": 820,
+   "color": "#333B40",
+   "bg": "#F1F4F6",
+   "contrast": 10.33
+  },
+  "heading": {
+   "font": "Avenir Next",
+   "size": 72,
+   "weight": "700",
+   "tracking": "0.24px"
+  },
+  "fonts": [],
+  "borders": [
+   "#CCCCCC 1px x6",
+   "#1E75AE 1px x1",
+   "#F1F4F6 1px x1",
+   "#FBFCFE 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 1,
+   "oklch": 0,
+   "customProps": 592
+  },
+  "phone": {
+   "bodySize": 18
+  },
+  "reachable": true
+ },
+ "66": {
+  "n": 66,
+  "name": "Flighty",
+  "url": "https://flighty.com",
+  "at": "2026-12-19T13:45:36.643Z",
+  "status": 200,
+  "finalUrl": "https://flighty.com/",
+  "title": "Flighty — Live Flight Tracker: Get flight alerts faster than the airlines",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#0C1F54": 0.04,
+   "rgba(255,255,255,0)": 0.04
+  },
+  "read": {
+   "font": "system-ui",
+   "size": 17,
+   "lineHeight": 1.5,
+   "charsPerLine": 87,
+   "widthPx": 737,
+   "color": "rgba(0,0,0,0.65)",
+   "bg": "#FFFFFF",
+   "contrast": 21
+  },
+  "heading": {
+   "font": "system-ui",
+   "size": 65,
+   "weight": "700",
+   "tracking": "-1px"
+  },
+  "fonts": [
+   "EB Garamond",
+   "Indie Flower",
+   "SF Pro Text Regular",
+   "SF Pro Text Semibold",
+   "Inter"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": "160",
+   "locomotive": false
+  },
+  "canvases": 3,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 219
+  },
+  "phone": {
+   "bodySize": 17
+  },
+  "reachable": true
+ },
+ "67": {
+  "n": 67,
+  "name": "Gentler Streak",
+  "url": "https://gentler.app",
+  "at": "2026-12-19T13:45:36.823Z",
+  "status": 200,
+  "finalUrl": "https://gentlerstories.com/gentlerstreak",
+  "title": "Gentler Stories・Gentler Streak: Workout Tracker App That Puts Well-being First",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "rgba(255,255,255,0)": 0.07
+  },
+  "read": null,
+  "heading": {
+   "font": "Inter",
+   "size": 60,
+   "weight": "700",
+   "tracking": "-1.8px"
+  },
+  "fonts": [
+   "Inter"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 1019
+  },
+  "phone": {
+   "bodySize": 15
+  },
+  "reachable": true
+ },
+ "68": {
+  "n": 68,
+  "name": "Amie",
+  "url": "https://amie.so",
+  "at": "2026-12-19T13:45:40.840Z",
+  "status": 200,
+  "finalUrl": "https://amie.so/",
+  "title": "Amie - AI Note Taker",
+  "pageBg": "#FAFAFA",
+  "pageBgLum": 0.956,
+  "surfaces": {
+   "#FAFAFA": 1,
+   "rgba(250,250,250,0.8)": 0.07
+  },
+  "read": {
+   "font": "Inter",
+   "size": 20,
+   "lineHeight": 1.4,
+   "charsPerLine": 45,
+   "widthPx": 672,
+   "color": "#5C5C5C",
+   "bg": "#FAFAFA",
+   "contrast": 6.41
+  },
+  "heading": null,
+  "fonts": [
+   "Inter"
+  ],
+  "borders": [
+   "rgba(0,0,0,0.04) 1px x7",
+   "#B5B5B7 2px x1",
+   "#2E2E2E 5px x1",
+   "#000000 16px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 794
+  },
+  "phone": {
+   "bodySize": 18
+  },
+  "reachable": true
+ },
+ "69": {
+  "n": 69,
+  "name": "Family",
+  "url": "https://family.co",
+  "at": "2026-12-19T13:45:44.566Z",
+  "status": 200,
+  "finalUrl": "https://family.co/",
+  "title": "Family",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 0.11
+  },
+  "read": {
+   "font": "Inter",
+   "size": 17,
+   "lineHeight": 1.53,
+   "charsPerLine": 48,
+   "widthPx": 408,
+   "color": "#474645",
+   "bg": "#FFFFFF",
+   "contrast": 9.42
+  },
+  "heading": {
+   "font": "Family",
+   "size": 68,
+   "weight": "500",
+   "tracking": "-1.36px"
+  },
+  "fonts": [
+   "Family",
+   "LFE Sans",
+   "Inter"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 106
+  },
+  "phone": {
+   "bodySize": 17
+  },
+  "reachable": true
+ },
+ "70": {
+  "n": 70,
+  "name": "Dynamic Island / iOS Live Activities",
+  "url": "https://apple.com",
+  "at": "2026-12-19T13:45:45.597Z",
+  "status": 200,
+  "finalUrl": "https://www.apple.com/",
+  "title": "Apple",
+  "pageBg": "#F5F5F7",
+  "pageBgLum": 0.9143,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "rgba(255,255,255,0.8)": 0.05,
+   "rgba(232,232,237,0.4)": 1,
+   "#F5F5F7": 0.77
+  },
+  "read": null,
+  "heading": {
+   "font": "SF Pro Text",
+   "size": 34,
+   "weight": "600",
+   "tracking": "-0.374px"
+  },
+  "fonts": [
+   "SF Pro Display",
+   "SF Pro Text"
+  ],
+  "borders": [
+   "rgba(0,0,0,0) 1px x27",
+   "#0066CC 1px x6",
+   "#2997FF 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 2051
+  },
+  "phone": {
+   "bodySize": 12
+  },
+  "reachable": true
+ },
+ "71": {
+  "n": 71,
+  "name": "The Metropolitan Museum of Art",
+  "url": "https://metmuseum.org",
+  "at": "2026-12-19T13:50:47.913Z",
+  "status": 429,
+  "finalUrl": "https://metmuseum.org/",
+  "title": "Vercel Security Checkpoint",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1
+  },
+  "read": null,
+  "heading": null,
+  "fonts": [],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 8
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "72": {
+  "n": 72,
+  "name": "Rijksmuseum",
+  "url": "https://rijksmuseum.nl",
+  "at": "2026-12-19T13:45:48.943Z",
+  "status": 200,
+  "finalUrl": "https://www.rijksmuseum.nl/nl",
+  "title": "Rijksmuseum, hét museum van Nederland",
+  "pageBg": "rgba(0,0,0,0.6)",
+  "pageBgLum": 0,
+  "surfaces": {
+   "#40474F": 1,
+   "rgba(0,0,0,0.6)": 1
+  },
+  "read": {
+   "font": "RijksText",
+   "size": 17.4,
+   "lineHeight": 1.38,
+   "charsPerLine": 50,
+   "widthPx": 483,
+   "color": "#FFFFFF",
+   "bg": "#40474F",
+   "contrast": 9.41
+  },
+  "heading": {
+   "font": "RijksText",
+   "size": 17.4,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "RijksText"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 54
+  },
+  "phone": {
+   "bodySize": 16.0875
+  },
+  "reachable": true
+ },
+ "73": {
+  "n": 73,
+  "name": "MoMA",
+  "url": "https://moma.org",
+  "at": "2026-12-19T13:50:57.482Z",
+  "status": 403,
+  "finalUrl": "https://moma.org/",
+  "title": "Just a moment...",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": {
+   "font": "system-ui",
+   "size": 16,
+   "lineHeight": 1.5,
+   "charsPerLine": 70,
+   "widthPx": 896,
+   "color": "#313131",
+   "bg": "#FFFFFF",
+   "contrast": 13.01
+  },
+  "heading": {
+   "font": "system-ui",
+   "size": 40,
+   "weight": "600",
+   "tracking": "normal"
+  },
+  "fonts": [],
+  "borders": [
+   "#313131 4px x4",
+   "#D9D9D9 1px x2"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": false
+ },
+ "74": {
+  "n": 74,
+  "name": "Smithsonian Open Access",
+  "url": "https://si.edu",
+  "at": "2026-12-19T13:51:07.486Z",
+  "status": 403,
+  "finalUrl": "https://www.si.edu/",
+  "title": "Just a moment...",
+  "pageBg": "#F5F7F8",
+  "pageBgLum": 0.9271,
+  "surfaces": {
+   "#F5F7F8": 1,
+   "#FFFFFF": 0.07
+  },
+  "read": null,
+  "heading": {
+   "font": "Arial",
+   "size": 64,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [],
+  "borders": [
+   "#FFCD00 8px x1",
+   "#D7DDE3 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 2,
+   "oklch": 0,
+   "customProps": 8
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "75": {
+  "n": 75,
+  "name": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu",
+  "at": "2026-12-19T13:45:58.316Z",
+  "status": 200,
+  "finalUrl": "https://plato.stanford.edu/",
+  "title": "Stanford Encyclopedia of Philosophy",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 0.12
+  },
+  "read": {
+   "font": "Source Sans Pro",
+   "size": 13.5,
+   "lineHeight": 1.5,
+   "charsPerLine": 120,
+   "widthPx": 960,
+   "color": "#1A1A1A",
+   "bg": "#FFFFFF",
+   "contrast": 17.41
+  },
+  "heading": {
+   "font": "Source Sans Pro",
+   "size": 30,
+   "weight": "300",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Source Sans Pro",
+   "FontAwesome"
+  ],
+  "borders": [
+   "#D7D5D3 1px x5",
+   "#D8D8D8 1px x4",
+   "rgba(0,0,0,0) 1px x3",
+   "rgba(0,0,0,0.2) 1px x3"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 18
+  },
+  "reachable": true
+ },
+ "76": {
+  "n": 76,
+  "name": "Gwern.net",
+  "url": "https://gwern.net",
+  "at": "2026-12-19T13:45:58.894Z",
+  "status": 200,
+  "finalUrl": "https://gwern.net/",
+  "title": "Essays · Gwern.net",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": {
+   "font": "Source Serif 4",
+   "size": 20,
+   "lineHeight": 1.6,
+   "charsPerLine": 75,
+   "widthPx": 895,
+   "color": "#000000",
+   "bg": "#FFFFFF",
+   "contrast": 21
+  },
+  "heading": {
+   "font": "Source Serif 4",
+   "size": 30,
+   "weight": "700",
+   "tracking": "-0.75px"
+  },
+  "fonts": [
+   "Source Serif 4",
+   "Source Sans 3",
+   "IBM Plex Mono"
+  ],
+  "borders": [
+   "#000000 1px x7",
+   "#CCCCCC 1px x2",
+   "#C8C8C8 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 1331
+  },
+  "phone": {
+   "bodySize": 18
+  },
+  "reachable": true
+ },
+ "77": {
+  "n": 77,
+  "name": "Tufte CSS",
+  "url": "https://edwardtufte.github.io/tufte-css",
+  "at": "2026-12-19T13:46:02.209Z",
+  "status": 200,
+  "finalUrl": "https://edwardtufte.github.io/tufte-css/",
+  "title": "Tufte CSS",
+  "pageBg": "#FFFFF8",
+  "pageBgLum": 0.9956,
+  "surfaces": {
+   "#FFFFF8": 0.99
+  },
+  "read": {
+   "font": "et-book",
+   "size": 21,
+   "lineHeight": 1.43,
+   "charsPerLine": 73,
+   "widthPx": 693,
+   "color": "#111111",
+   "bg": "#FFFFF8",
+   "contrast": 18.81
+  },
+  "heading": {
+   "font": "et-book",
+   "size": 48,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "et-book",
+   "et-book-roman-old-style"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 21
+  },
+  "reachable": true
+ },
+ "78": {
+  "n": 78,
+  "name": "Practical Typography",
+  "url": "https://practicaltypography.com",
+  "at": "2026-12-19T13:46:02.555Z",
+  "status": 200,
+  "finalUrl": "https://practicaltypography.com/",
+  "title": "Butterick’s Practical Typography",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": null,
+  "heading": {
+   "font": "valkyrie-text",
+   "size": 24.024,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "valkyrie-text",
+   "concourse-caps",
+   "heliotrope-caps",
+   "feather",
+   "triplicate",
+   "advocate-c41"
+  ],
+  "borders": [
+   "#000000 6px x3",
+   "#DDDDDD 1px x1",
+   "#D2D8EA 1px x1",
+   "#FFFFFF 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 14.742
+  },
+  "reachable": true
+ },
+ "79": {
+  "n": 79,
+  "name": "Standard Ebooks",
+  "url": "https://standardebooks.org",
+  "at": "2026-12-19T13:46:07.022Z",
+  "status": 200,
+  "finalUrl": "https://standardebooks.org/",
+  "title": "Standard Ebooks: Free and liberated ebooks, carefully produced for the true book",
+  "pageBg": "#29292B",
+  "pageBgLum": 0.0223,
+  "surfaces": {
+   "#394451": 0.16,
+   "#29292B": 0.54
+  },
+  "read": {
+   "font": "Crimson Pro",
+   "size": 19.36,
+   "lineHeight": 1.5,
+   "charsPerLine": 86,
+   "widthPx": 880,
+   "color": "#222222",
+   "bg": "#E9E7E0",
+   "contrast": 12.86
+  },
+  "heading": {
+   "font": "League Spartan",
+   "size": 61.6,
+   "weight": "700",
+   "tracking": "1px"
+  },
+  "fonts": [
+   "Fork Awesome",
+   "League Spartan",
+   "Crimson Pro"
+  ],
+  "borders": [
+   "#222222 1px x8",
+   "#666666 3px x2",
+   "rgba(0,0,0,0.5) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 65
+  },
+  "phone": {
+   "bodySize": 19.36
+  },
+  "reachable": true
+ },
+ "80": {
+  "n": 80,
+  "name": "Craig Mod",
+  "url": "https://craigmod.com",
+  "at": "2026-12-19T13:46:09.087Z",
+  "status": 200,
+  "finalUrl": "https://craigmod.com/",
+  "title": "Craig Mod — Writer + Photographer",
+  "pageBg": "#2969FF",
+  "pageBgLum": 0.1779,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#000000": 1,
+   "rgba(0,0,0,0.45)": 1
+  },
+  "read": {
+   "font": "ff-meta-serif-web-pro-1",
+   "size": 15,
+   "lineHeight": 1.6,
+   "charsPerLine": 66,
+   "widthPx": 450,
+   "color": "#333333",
+   "bg": "#FFFFFF",
+   "contrast": 12.64
+  },
+  "heading": null,
+  "fonts": [
+   "ff-meta-web-pro-1",
+   "ff-meta-serif-web-pro-1"
+  ],
+  "borders": [
+   "#EFEFEF 1px x5",
+   "#DDDDDD 1px x4",
+   "#EFEFEF 2px x2",
+   "#333333 1px x2"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 78
+  },
+  "phone": {
+   "bodySize": 15.84
+  },
+  "reachable": true
+ },
+ "81": {
+  "n": 81,
+  "name": "Observable",
+  "url": "https://observablehq.com",
+  "at": "2026-12-19T13:51:17.712Z",
+  "status": 429,
+  "finalUrl": "https://observablehq.com/",
+  "title": "Vercel Security Checkpoint",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1
+  },
+  "read": null,
+  "heading": null,
+  "fonts": [],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 8
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "82": {
+  "n": 82,
+  "name": "Our World in Data",
+  "url": "https://ourworldindata.org",
+  "at": "2026-12-19T13:46:11.952Z",
+  "status": 200,
+  "finalUrl": "https://ourworldindata.org/",
+  "title": "Our World in Data",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#002147": 0.35,
+   "#DBE5F0": 0.05,
+   "#F7F7F7": 0.1,
+   "#E7F2FF": 0.1,
+   "#F7C020": 0.16
+  },
+  "read": {
+   "font": "Lato",
+   "size": 13,
+   "lineHeight": 1.23,
+   "charsPerLine": 176,
+   "widthPx": 1280,
+   "color": "#112E4F",
+   "bg": "#F7C020",
+   "contrast": 8.19
+  },
+  "heading": {
+   "font": "Playfair Display",
+   "size": 32,
+   "weight": "600",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Lato",
+   "Playfair Display"
+  ],
+  "borders": [
+   "rgba(0,0,0,0) 1px x22",
+   "#EBEEF2 1px x15",
+   "#DBE5F0 1px x9",
+   "#CE261E 1px x7"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 1,
+   "oklch": 0,
+   "customProps": 383
+  },
+  "phone": {
+   "bodySize": 14
+  },
+  "reachable": true
+ },
+ "83": {
+  "n": 83,
+  "name": "Information is Beautiful",
+  "url": "https://informationisbeautiful.net",
+  "at": "2026-12-19T13:46:13.886Z",
+  "status": 200,
+  "finalUrl": "https://informationisbeautiful.net/",
+  "title": "Information is Beautiful",
+  "pageBg": "#F9F9F9",
+  "pageBgLum": 0.9473,
+  "surfaces": {
+   "#F9F9F9": 1,
+   "#FAFAFA": 0.09
+  },
+  "read": null,
+  "heading": {
+   "font": "Quicksand",
+   "size": 32,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "icons",
+   "IBM Plex Sans",
+   "Quicksand"
+  ],
+  "borders": [
+   "#F06292 1px x1",
+   "#F06292 10px x1",
+   "#CCCCCC 1px x1",
+   "#FFFFFF 10px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 1
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": true
+ },
+ "84": {
+  "n": 84,
+  "name": "Seeing Theory",
+  "url": "https://seeing-theory.brown.edu",
+  "at": "2026-12-19T13:46:16.654Z",
+  "status": 200,
+  "finalUrl": "https://seeing-theory.brown.edu/",
+  "title": "Seeing Theory",
+  "pageBg": "#2A2738",
+  "pageBgLum": 0.0223,
+  "surfaces": {
+   "#2A2738": 1,
+   "rgba(0,0,0,0.6)": 0.08
+  },
+  "read": {
+   "font": "Assistant",
+   "size": 18,
+   "lineHeight": 1.3,
+   "charsPerLine": 40,
+   "widthPx": 360,
+   "color": "#FFFFFF",
+   "bg": "rgba(42,39,56,0.8)",
+   "contrast": 14.52
+  },
+  "heading": {
+   "font": "Assistant",
+   "size": 40,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "FontAwesome",
+   "Assistant"
+  ],
+  "borders": [
+   "#FFFFFF 2px x7",
+   "rgba(255,255,255,0.2) 2px x4",
+   "#FFFFFF 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 14
+  },
+  "reachable": true
+ },
+ "85": {
+  "n": 85,
+  "name": "Bret Victor",
+  "url": "https://worrydream.com",
+  "at": "2026-12-19T13:46:19.575Z",
+  "status": 200,
+  "finalUrl": "https://worrydream.com/",
+  "title": "Bret Victor, human being",
+  "pageBg": "#10183A",
+  "pageBgLum": 0.0107,
+  "surfaces": {
+   "#10183A": 1
+  },
+  "read": null,
+  "heading": {
+   "font": "Avenir",
+   "size": 19,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Avenir"
+  ],
+  "borders": [
+   "#334466 1px x5"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 13
+  },
+  "reachable": true
+ },
+ "86": {
+  "n": 86,
+  "name": "Miro / FigJam canvas patterns",
+  "url": "https://figma.com",
+  "at": "2026-12-19T13:46:20.019Z",
+  "status": 200,
+  "finalUrl": "https://www.figma.com/",
+  "title": "Figma: The collaborative canvas for design, code, and AI",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "rgba(0,0,0,0.16)": 0.18,
+   "#E6E6E6": 0.14
+  },
+  "read": {
+   "font": "figmaSans",
+   "size": 30,
+   "lineHeight": 1.2,
+   "charsPerLine": 58,
+   "widthPx": 901,
+   "color": "#000000",
+   "bg": "#FFFFFF",
+   "contrast": 21
+  },
+  "heading": {
+   "font": "figmaSans",
+   "size": 72,
+   "weight": "400",
+   "tracking": "-1.44px"
+  },
+  "fonts": [
+   "figmaSans",
+   "figmaMono"
+  ],
+  "borders": [
+   "rgba(255,255,255,0.16) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 368
+  },
+  "phone": {
+   "bodySize": 24
+  },
+  "reachable": true
+ },
+ "87": {
+  "n": 87,
+  "name": "Kumu",
+  "url": "https://kumu.io",
+  "at": "2026-12-19T13:46:23.114Z",
+  "status": 200,
+  "finalUrl": "https://kumu.io/",
+  "title": "Kumu",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1
+  },
+  "read": {
+   "font": "proxima-nova",
+   "size": 24,
+   "lineHeight": 1.2,
+   "charsPerLine": 63,
+   "widthPx": 700,
+   "color": "#333333",
+   "bg": "#FFFFFF",
+   "contrast": 12.64
+  },
+  "heading": {
+   "font": "proxima-nova",
+   "size": 36,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "FontAwesome",
+   "proxima-nova",
+   "freight-text-pro",
+   "jaf-bernino-sans"
+  ],
+  "borders": [
+   "#CCCCCC 1px x1",
+   "rgba(255,255,255,0.2) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 20
+  },
+  "reachable": true
+ },
+ "88": {
+  "n": 88,
+  "name": "Explorable Explanations directory",
+  "url": "https://explorabl.es",
+  "at": "2026-12-19T13:46:24.426Z",
+  "status": 200,
+  "finalUrl": "https://explorabl.es/",
+  "title": "Explorable Explanations",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#222222": 0.43
+  },
+  "read": {
+   "font": "Open Sans",
+   "size": 22,
+   "lineHeight": 1.5,
+   "charsPerLine": 62,
+   "widthPx": 640,
+   "color": "#222222",
+   "bg": "#FFFFFF",
+   "contrast": 15.91
+  },
+  "heading": null,
+  "fonts": [
+   "Open Sans"
+  ],
+  "borders": [
+   "#EEEEEE 1px x3",
+   "#FFFFFF 1px x3",
+   "rgba(0,0,0,0) 50px x1",
+   "#000000 2px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 30
+  },
+  "reachable": true
+ },
+ "89": {
+  "n": 89,
+  "name": "Patatap",
+  "url": "https://patatap.com",
+  "at": "2026-12-19T13:46:28.070Z",
+  "status": 200,
+  "finalUrl": "https://patatap.com/",
+  "title": "Patatap",
+  "pageBg": "#B5B5B5",
+  "pageBgLum": 0.4621,
+  "surfaces": {
+   "#B5B5B5": 1,
+   "#666666": 0.07,
+   "#FFFFFF": 1
+  },
+  "read": null,
+  "heading": null,
+  "fonts": [],
+  "borders": [
+   "#C8C8C8 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "90": {
+  "n": 90,
+  "name": "Radio Garden",
+  "url": "https://radio.garden",
+  "at": "2026-12-19T13:46:29.817Z",
+  "status": 200,
+  "finalUrl": "https://radio.garden/",
+  "title": "Radio Garden – Explore live radio by rotating the globe",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#2319FF": 1,
+   "rgba(255,255,255,0.1)": 0.07
+  },
+  "read": null,
+  "heading": {
+   "font": "Atlas Grotesk Web",
+   "size": 24.5,
+   "weight": "400",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Atlas Grotesk Web"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 778
+  },
+  "phone": {},
+  "reachable": true
+ },
+ "91": {
+  "n": 91,
+  "name": "Pitchfork cover stories",
+  "url": "https://pitchfork.com",
+  "at": "2026-12-19T13:46:34.775Z",
+  "status": 200,
+  "finalUrl": "https://pitchfork.com/",
+  "title": "Pitchfork | The Most Trusted Voice in Music. | Pitchfork",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#1A1A1A": 0.18,
+   "rgba(255,255,255,0)": 0.12
+  },
+  "read": null,
+  "heading": {
+   "font": "Walfork",
+   "size": 14,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Walfork",
+   "PTSerif",
+   "FeatureFlatDisplay"
+  ],
+  "borders": [
+   "#000000 2px x25",
+   "#CCCCCC 1px x12",
+   "#2B2E35 1px x1",
+   "#000000 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 1205
+  },
+  "phone": {
+   "bodySize": 12
+  },
+  "reachable": true
+ },
+ "92": {
+  "n": 92,
+  "name": "The Verge features",
+  "url": "https://theverge.com",
+  "at": "2026-12-19T13:46:35.562Z",
+  "status": 200,
+  "finalUrl": "https://www.theverge.com/",
+  "title": "The Verge",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#F6F6F6": 0.28,
+   "#1A1A1A": 0.16
+  },
+  "read": {
+   "font": "polySans",
+   "size": 13,
+   "lineHeight": 1.5,
+   "charsPerLine": 146,
+   "widthPx": 1064,
+   "color": "#FFFFFF",
+   "bg": "#1A1A1A",
+   "contrast": 17.41
+  },
+  "heading": null,
+  "fonts": [
+   "fkRomanStandard",
+   "manuka",
+   "polySans",
+   "polySansMono"
+  ],
+  "borders": [
+   "#E9E9E9 1px x60",
+   "rgba(82,0,255,0.35) 1px x36",
+   "#3D00BF 1px x18",
+   "rgba(250,250,250,0) 1px x13"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 5705
+  },
+  "phone": {
+   "bodySize": 20
+  },
+  "reachable": true
+ },
+ "93": {
+  "n": 93,
+  "name": "Bloomberg Businessweek features",
+  "url": "https://bloomberg.com",
+  "at": "2026-12-19T13:51:27.195Z",
+  "status": 403,
+  "finalUrl": "https://www.bloomberg.com/",
+  "desktopError": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'top')",
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": false
+ },
+ "94": {
+  "n": 94,
+  "name": "McKinsey Quarterly interactive",
+  "url": "https://mckinsey.com",
+  "at": "2026-12-19T13:51:37.272Z",
+  "status": 502,
+  "finalUrl": "https://www.mckinsey.com/",
+  "title": "",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {},
+  "read": null,
+  "heading": null,
+  "fonts": [],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {},
+  "reachable": false
+ },
+ "95": {
+  "n": 95,
+  "name": "GOV.UK Design System",
+  "url": "https://design-system.service.gov.uk",
+  "at": "2026-12-19T13:46:41.869Z",
+  "status": 200,
+  "finalUrl": "https://design-system.service.gov.uk/",
+  "title": "Home – GOV.UK Design System",
+  "pageBg": "#1D70B8",
+  "pageBgLum": 0.1531,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#F4F8FB": 0.28,
+   "#1D70B8": 0.45
+  },
+  "read": {
+   "font": "GDS Transport",
+   "size": 19,
+   "lineHeight": 1.32,
+   "charsPerLine": 63,
+   "widthPx": 723,
+   "color": "#0B0C0C",
+   "bg": "#FFFFFF",
+   "contrast": 19.59
+  },
+  "heading": {
+   "font": "GDS Transport",
+   "size": 24,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "GDS Transport"
+  ],
+  "borders": [
+   "#8EB8DC 1px x7",
+   "rgba(0,0,0,0) 2px x5",
+   "#FFFFFF 2px x1",
+   "#FFFFFF 5px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 93
+  },
+  "phone": {
+   "bodySize": 19
+  },
+  "reachable": true
+ },
+ "96": {
+  "n": 96,
+  "name": "Inclusive Components",
+  "url": "https://inclusive-components.design",
+  "at": "2026-12-19T13:46:47.420Z",
+  "status": 200,
+  "finalUrl": "https://inclusive-components.design/",
+  "title": "Inclusive Components",
+  "pageBg": "#222222",
+  "pageBgLum": 0.016,
+  "surfaces": {
+   "#222222": 0.9
+  },
+  "read": {
+   "font": "Asap",
+   "size": 19.72,
+   "lineHeight": 1.5,
+   "charsPerLine": 37,
+   "widthPx": 418,
+   "color": "#222222",
+   "bg": "#FEFEFE",
+   "contrast": 15.77
+  },
+  "heading": {
+   "font": "Miriam Libre",
+   "size": 92.8,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Miriam Libre",
+   "Asap"
+  ],
+  "borders": [
+   "#222222 3px x11",
+   "#222222 2px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 17.95
+  },
+  "reachable": true
+ },
+ "97": {
+  "n": 97,
+  "name": "Smashing Magazine",
+  "url": "https://smashingmagazine.com",
+  "at": "2026-12-19T13:46:50.867Z",
+  "status": 200,
+  "finalUrl": "https://www.smashingmagazine.com/",
+  "title": "Smashing Magazine — For Web Designers And Developers",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1,
+   "#D33A2C": 0.11,
+   "#E7F8FF": 0.17
+  },
+  "read": {
+   "font": "Elena",
+   "size": 20.4086,
+   "lineHeight": 1.64,
+   "charsPerLine": 82,
+   "widthPx": 701,
+   "color": "#333333",
+   "bg": "#FFFFFF",
+   "contrast": 12.64
+  },
+  "heading": {
+   "font": "Mija",
+   "size": 20.4086,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Elena",
+   "Mija"
+  ],
+  "borders": [
+   "#FEE0E0 1px x16",
+   "#D33A2C 5px x16",
+   "#D33A2C 8px x2",
+   "rgba(0,0,0,0.05) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 199
+  },
+  "phone": {
+   "bodySize": 18
+  },
+  "reachable": true
+ },
+ "98": {
+  "n": 98,
+  "name": "Josh W. Comeau",
+  "url": "https://joshwcomeau.com",
+  "at": "2026-12-19T13:46:51.831Z",
+  "status": 200,
+  "finalUrl": "https://www.joshwcomeau.com/",
+  "title": "Josh W. Comeau",
+  "pageBg": "#A0D4EE",
+  "pageBgLum": 0.6073,
+  "surfaces": {
+   "#FFFFFF": 0.99,
+   "#A0D4EE": 0.59,
+   "rgba(255,255,255,0.9)": 0.06
+  },
+  "read": {
+   "font": "Wotfard",
+   "size": 16,
+   "lineHeight": 1.5,
+   "charsPerLine": 72,
+   "widthPx": 627,
+   "color": "#0A0C10",
+   "bg": "#FFFFFF",
+   "contrast": 19.59
+  },
+  "heading": {
+   "font": "Wotfard",
+   "size": 32,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Wotfard",
+   "Cartograph CF"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 1,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 23,
+   "customProps": 528
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": true
+ },
+ "99": {
+  "n": 99,
+  "name": "Evil Martians",
+  "url": "https://evilmartians.com",
+  "at": "2026-12-19T13:53:27.926Z",
+  "status": 200,
+  "finalUrl": "https://evilmartians.com/",
+  "title": "Evil Martians: the frontier design and engineering team for AI transformation at",
+  "pageBg": "oklch(0.1359 0.064819 343.412)",
+  "pageBgLum": null,
+  "surfaces": {
+   "#18000F": 0.99,
+   "oklch(0.1359 0.064819 343.412)": 0.99
+  },
+  "read": null,
+  "heading": {
+   "font": "Martian Mono",
+   "size": 30,
+   "weight": "700",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "Martian Grotesk",
+   "Martian Mono"
+  ],
+  "borders": [
+   "oklch(0.3223 0.0505 341.66) 1px x22",
+   "oklch(0.8976 0.0515 337.49) 1px x10",
+   "oklch(0.677 0.267806 30.3917) 1px x5"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 126,
+   "customProps": 159
+  },
+  "phone": {
+   "bodySize": 12.5
+  },
+  "reachable": true
+ },
+ "100": {
+  "n": 100,
+  "name": "Refactoring UI",
+  "url": "https://refactoringui.com",
+  "at": "2026-12-19T13:53:27.926Z",
+  "status": 200,
+  "finalUrl": "https://refactoringui.com/",
+  "title": "Refactoring UI",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 1
+  },
+  "read": {
+   "font": "Inter var",
+   "size": 24,
+   "lineHeight": 1.67,
+   "charsPerLine": 59,
+   "widthPx": 800,
+   "color": "oklch(0.208 0.042 265.755)",
+   "bg": "#FFFFFF",
+   "contrast": null
+  },
+  "heading": {
+   "font": "Inter var",
+   "size": 64,
+   "weight": "400",
+   "tracking": "-3.2px"
+  },
+  "fonts": [
+   "Inter var",
+   "Fira Code VF"
+  ],
+  "borders": [
+   "oklch(0.929 0.013 255.508) 1px x4",
+   "oklab(0.999994 0.0000455678 0.0000200868 / 0.1) 1px x3",
+   "oklch(0.746 0.16 232.661) 2px x2",
+   "oklab(0.999994 0.0000455678 0.0000200868 / 0.05) 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 79,
+   "customProps": 313
+  },
+  "phone": {
+   "bodySize": 24
+  },
+  "reachable": true
+ },
+ "1-page": {
+  "n": "1-page",
+  "name": "The Pudding (inner page)",
+  "url": "https://pudding.cool/2018/08/wiki-death/",
+  "at": "2026-12-19T13:53:42.629Z",
+  "status": 200,
+  "finalUrl": "https://pudding.cool/2018/08/wiki-death/",
+  "title": "Life After Death on Wikipedia",
+  "pageBg": "#E9E9E9",
+  "pageBgLum": 0.8148,
+  "surfaces": {
+   "#E9E9E9": 1
+  },
+  "read": {
+   "font": "Atlas Grotesk Web",
+   "size": 21,
+   "lineHeight": 1.7,
+   "charsPerLine": 48,
+   "widthPx": 560,
+   "color": "#3F3F3F",
+   "bg": "#E9E9E9",
+   "contrast": 8.67
+  },
+  "heading": null,
+  "fonts": [
+   "Atlas Grotesk Web"
+  ],
+  "borders": [
+   "#B6B6B6 1px x4",
+   "#D0D0D0 1px x4",
+   "#282828 1px x4",
+   "#9932CC 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 16
+  },
+  "reachable": true
+ },
+ "19-page": {
+  "n": "19-page",
+  "name": "Studio Freight / Darkroom (inner page)",
+  "url": "https://darkroom.engineering/",
+  "at": "2026-12-19T13:53:42.629Z",
+  "status": 200,
+  "finalUrl": "https://darkroom.engineering/",
+  "title": "where things get developed - darkroom.engineering",
+  "pageBg": "#000000",
+  "pageBgLum": 0,
+  "surfaces": {
+   "#000000": 0.75
+  },
+  "read": {
+   "font": "Replica Mono",
+   "size": 14,
+   "lineHeight": 1.2,
+   "charsPerLine": 36,
+   "widthPx": 340,
+   "color": "oklch(0.635 0.2334 27.96)",
+   "bg": "#000000",
+   "contrast": null
+  },
+  "heading": {
+   "font": "AS Therma",
+   "size": 200,
+   "weight": "700",
+   "tracking": "-10px"
+  },
+  "fonts": [
+   "AS Therma",
+   "Replica Mono",
+   "AS Module"
+  ],
+  "borders": [
+   "oklch(0.2203 0.0849 24.47) 1px x39"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 8,
+   "customProps": 93
+  },
+  "phone": {
+   "bodySize": 12.48
+  },
+  "reachable": true
+ },
+ "78-page": {
+  "n": "78-page",
+  "name": "Practical Typography (inner page)",
+  "url": "https://practicaltypography.com/line-length.html",
+  "at": "2026-12-19T13:53:42.629Z",
+  "status": 200,
+  "finalUrl": "https://practicaltypography.com/line-length.html",
+  "title": "Line length | Butterick’s Practical Typography",
+  "pageBg": "#FFFFFF",
+  "pageBgLum": 1,
+  "surfaces": {
+   "#FFFFFF": 0.1
+  },
+  "read": {
+   "font": "valkyrie-text",
+   "size": 21.84,
+   "lineHeight": 1.45,
+   "charsPerLine": 71,
+   "widthPx": 652,
+   "color": "#000000",
+   "bg": "#FFFFFF",
+   "contrast": 21
+  },
+  "heading": null,
+  "fonts": [
+   "valkyrie-text",
+   "valkyrie-caps",
+   "concourse-caps",
+   "heliotrope-caps",
+   "feather",
+   "concourse-t3",
+   "heliotrope-t3",
+   "concourse-t3-index"
+  ],
+  "borders": [
+   "#333333 3px x1",
+   "#CCCCCC 1px x1",
+   "#FFFFFF 1px x1",
+   "#808080 1px x1"
+  ],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 0,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 16.38
+  },
+  "reachable": true
+ },
+ "2-page": {
+  "n": "2-page",
+  "name": "Bartosz Ciechanowski (inner page)",
+  "url": "https://ciechanow.ski/mechanical-watch/",
+  "at": "2026-12-19T13:53:42.629Z",
+  "status": 200,
+  "finalUrl": "https://ciechanow.ski/mechanical-watch/",
+  "title": "Mechanical Watch – Bartosz Ciechanowski",
+  "pageBg": "#F8F8F8",
+  "pageBgLum": 0.9387,
+  "surfaces": {
+   "#F8F8F8": 1,
+   "#2052BB": 0.19
+  },
+  "read": {
+   "font": "IBM Plex Sans",
+   "size": 19.2,
+   "lineHeight": 1.6,
+   "charsPerLine": 118,
+   "widthPx": 704,
+   "color": "#444444",
+   "bg": "#F8F8F8",
+   "contrast": 9.17
+  },
+  "heading": {
+   "font": "Inter",
+   "size": 38.4,
+   "weight": "600",
+   "tracking": "normal"
+  },
+  "fonts": [
+   "IBM Plex Sans",
+   "Inter"
+  ],
+  "borders": [],
+  "libs": {
+   "gsap": null,
+   "scrollTrigger": false,
+   "lenis": false,
+   "three": null,
+   "locomotive": false
+  },
+  "canvases": 93,
+  "css": {
+   "clampFontSizes": 0,
+   "oklch": 0,
+   "customProps": 0
+  },
+  "phone": {
+   "bodySize": 19.2
+  },
+  "reachable": true
+ }
+}

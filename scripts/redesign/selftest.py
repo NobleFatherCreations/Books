@@ -85,4 +85,15 @@ case("19 the report starts with NOT done and never says approved by itself", "##
 r = subprocess.run(["git", "diff", "--stat", "origin/main", "--", "scripts/book/build_book.py"], cwd=HERE, capture_output=True, text=True)
 case("20 scripts/book/build_book.py has zero diff against origin/main", r.returncode == 0 and r.stdout.strip() == "", r.stdout + r.stderr)
 
+FX = HERE / "scripts/redesign/fixtures"; STD = HERE / "scripts/redesign/standards.mjs"
+def std(name):
+    r = subprocess.run(["node", str(STD), "file://" + str(FX / f"standards-{name}.html"), str(Path(tempfile.mkdtemp()) / name)], cwd=HERE, capture_output=True, text=True)
+    return r.returncode, r.stdout + r.stderr
+c, o = std("good");                                   case("21 a page meeting the four standards passes standards.mjs", c == 0 and "STANDARDS PASS" in o, o)
+c, o = std("bad")
+case("22 preloader, hidden text, system font, no exit/signature/thread all fail", c != 0 and all(k in o for k in ("preloader", "JavaScript off", "self-hosted", "[data-exit]", "[data-signature]", "[data-thread]")), o)
+c, o = std("lenis");                                  case("23 smooth-scroll on reading text fails", c != 0 and "scrolls natively" in o and o.count("FAIL [") == 1, o)
+r = subprocess.run(["node", str(HERE / "tools/vendor/smoke.mjs")], cwd=HERE, capture_output=True, text=True)
+case("24 vendored GSAP, ScrollTrigger, Lenis and Three.js start offline", r.returncode == 0 and "PASS" in r.stdout, r.stdout + r.stderr)
+
 print(f"\n{sum(results)} of {len(results)} passed"); sys.exit(0 if all(results) else 1)

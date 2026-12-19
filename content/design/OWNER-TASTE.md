@@ -104,6 +104,11 @@ See `docs/design-catalogue/templates/OWNER-TASTE.md` for the table to fill; add 
 | Resn | tactile surface and X-ray reveals |
 
 Also named as favourites: Lusion, Basement Studio, Monopo, Aristide Benoist, AREA 17.
+
+Screenshots and measured values of all seven (19 Dec 2026): `references/benchmarks/` folders 001, 002, 009, 010, 019,
+029, 030, and `docs/design-catalogue/TOP-100-MEASURED.md`. What the capture showed: Obys and Resn sit behind an intro
+animation for more than 14 seconds on desktop, and Active Theory refuses a browser without WebGL. Take their
+technique, never their intro: standard 2 forbids a blocking preloader.
 For every redesign pick 3 to 4 benchmarks from `docs/design-catalogue/TOP-100-BENCHMARKS.md` across different
 roles (colour, motion, UI, navigation, interaction, typography), mix these studios with fresh references from the
 catalogue or any link or screenshot the owner sends, and never repeat the same set on two projects.

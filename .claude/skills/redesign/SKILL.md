@@ -61,6 +61,8 @@ Next turn: `rd.py owner <slug> pick <a|b|c|mix|none> "<exact words>"`. **None** 
 - `## Budget`: one lead idea, one signature move, one type system (display serif, reading face, mono for annotations), one accent, at most three effects per screen.
 - `## Signature interaction`: what the hand does, what answers, how it works with reduced motion, its GPU cost. Prefer a custom shader, procedural SVG filter or spring physics built for this subject over a stock CSS effect, when it earns its cost.
 - `## First paint and exit`: text readable before any script, font or WebGL; no preloader; where the exit and navigation sit on a phone, always tappable.
+- **Markers** (named in DESIGN.md, checked on the hero and the build by `scripts/redesign/standards.mjs`): `data-exit` on the always-visible exit control, `data-signature` on the signature interaction, `data-thread` on the cross-book thread (links to the library and the Pattern Decoder).
+- **Allowed tools** on disk in `tools/vendor/` (see its README): GSAP 3.13 + ScrollTrigger, Lenis 1.3.32 (showcase surfaces only), Three.js r187 (190 KB gzipped: only when the hero truly needs 3D; a single shader needs raw WebGL, not the library).
 `STRUCTURE.md`: `label: redesign` or `restyle`, honestly; a text wireframe per page type, phone and desktop; `## Rebuilt` (four or more structures for a redesign); `## Kept`.
 **Banned mechanics** (each shipped a fault): images inside a scaled or `will-change` parent · `will-change` or filters on many small elements · canvases sized by percentage · re-layout on every resize · text positioned by script along the scroll · smooth-scroll on reading text · values that snap back under a damped follower · reduced motion as a stripped page · more than one WebGL canvas, or one that keeps drawing off-screen.
 
@@ -74,7 +76,7 @@ Send `hero/side-by-side.jpg` and the "still weak" list. `rd.py wait <slug> herop
 `rd.py build <slug>` (refused until the owner approved the hero). Staging only: never a live folder, never the shared engine. Order: structure, type, space, colour, motion, detail. Frozen words are checked by the script.
 
 ## 11. Verify
-`rd.py verify <slug>` takes every picture. Serve the staging build and run `rd.py gates <slug> <url> [click]` (`design-gates.mjs` with its pixel checks; `film-gate.sh` too for scroll films). Fix, rebuild, run again. Open **every** sheet and write `verify/<fingerprint>/READ.md`. Run `better-accessibility`, `web-perf` and, for words you wrote, `no-ai-slop`: findings in `verify/<fingerprint>/AUDITS.md`.
+`rd.py verify <slug>` takes every picture. Serve the staging build and run `rd.py gates <slug> <url> [click]` (`design-gates.mjs` with its pixel checks, `standards.mjs` for the four permanent standards, and `film-gate.sh` too for scroll films). Fix, rebuild, run again. Open **every** sheet and write `verify/<fingerprint>/READ.md`. Run `better-accessibility`, `web-perf` and, for words you wrote, `no-ai-slop`: findings in `verify/<fingerprint>/AUDITS.md`.
 
 ## 12. Critic (faults only)
 One fresh critic with `scripts/redesign/JURY.md` word for word. Do its whole list in one batch, rebuild, verify, new critic. Three rounds at most.
